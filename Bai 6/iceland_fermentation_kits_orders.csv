@@ -1,0 +1,1001 @@
+OrderID,OrderDate,CustomerID,Region,ProductName,AcquisitionChannel,UnitPrice_ISK,Quantity,DiscountRate,ShippingCost_ISK,TotalRevenue_ISK,Profit_ISK
+IC20250435,2023-09-01,C11856,Akureyri,Fermentation Jar + Lid,Email,1924,2,0.034,917.0,4634,2082
+IC20250753,2023-09-02,C11936,Reykjavik,Fermentation Jar + Lid,Facebook Ads,1931,1,0.098,728.0,676,-845
+IC20250419,2023-09-03,C12276,Selfoss,Handcrafted Wooden Spoon,Local Market,1275,1,0.13,805.0,1914,734
+IC20250555,2023-09-03,C19308,Reykjavik,Smoky Sea Salt Pack,Referral,2476,1,0.085,675.0,2941,1020
+IC20250398,2023-09-03,C10527,Egilsstadir,Arctic Herb Infusion Set,Facebook Ads,3502,1,0.273,1445.0,3991,538
+IC20250632,2023-09-04,C12031,Reykjavik,Smoky Sea Salt Pack,Email,2537,1,0.13,590.0,2797,842
+IC20250128,2023-09-04,C18058,Selfoss,Nordic Sauerkraut Kit,Instagram,3939,1,0.058,1124.0,4835,914
+IC20250022,2023-09-05,C19572,Reykjavik,Fermentation Jar + Lid,Instagram,2183,1,0.059,635.0,2689,1015
+IC20250463,2023-09-06,C14325,Selfoss,Icelandic Mead Starter,Organic Search,8323,1,0.0,915.0,9238,3378
+IC20250131,2023-09-06,C18749,Akureyri,Icelandic Mead Starter,Referral,8827,1,0.027,944.0,9533,2271
+IC20250102,2023-09-07,C11791,Selfoss,Fermentation Jar + Lid,Instagram,2010,2,0.214,716.0,3876,1333
+IC20250438,2023-09-08,C17826,Selfoss,Handcrafted Wooden Spoon,Facebook Ads,1293,1,0.147,784.0,1887,704
+IC20250983,2023-09-09,C11470,Reykjavik,Icelandic Mead Starter,Facebook Ads,9622,1,0.119,763.0,9240,2502
+IC20250177,2023-09-09,C17353,Isafjordur,Seasonal Spice Sampler,Organic Search,1724,2,0.052,1498.0,4767,1627
+IC20250816,2023-09-09,C16616,Isafjordur,Nordic Sauerkraut Kit,Facebook Ads,3827,1,0.127,1514.0,2477,-1206
+IC20250818,2023-09-09,C10411,Egilsstadir,Seasonal Spice Sampler,Facebook Ads,1555,1,0.087,1602.0,3022,995
+IC20250241,2023-09-10,C17596,Egilsstadir,Wild Mushroom Ferment Kit,Facebook Ads,6011,1,0.15,1405.0,6514,1403
+IC20250976,2023-09-10,C13235,Egilsstadir,Fermentation Jar + Lid,Facebook Ads,2124,1,0.159,1322.0,3108,1044
+IC20250774,2023-09-11,C11226,Egilsstadir,Smoky Sea Salt Pack,Organic Search,2439,1,0.0,0.0,2439,749
+IC20250101,2023-09-12,C10005,Reykjavik,Icelandic Mead Starter,Local Market,9124,1,0.073,624.0,9082,1955
+IC20250381,2023-09-13,C11386,Akureyri,Icelandic Mead Starter,Local Market,9252,1,0.04,1097.0,9979,2909
+IC20250174,2023-09-17,C15102,Akureyri,Smoky Sea Salt Pack,Instagram,2419,3,0.148,969.0,7152,2337
+IC20250961,2023-09-19,C15174,Reykjavik,Smoky Sea Salt Pack,Facebook Ads,2350,3,0.138,625.0,6702,2702
+IC20250625,2023-09-19,C14838,Reykjavik,Nordic Sauerkraut Kit,Organic Search,4009,2,0.016,761.0,8651,2064
+IC20250217,2023-09-22,C17639,Reykjavik,Fermentation Jar + Lid,Email,1997,1,0.03,650.0,2587,1043
+IC20250787,2023-09-22,C12590,Reykjavik,Wild Mushroom Ferment Kit,Facebook Ads,6252,1,0.136,607.0,2596,-2288
+IC20250400,2023-09-23,C17016,Akureyri,Arctic Herb Infusion Set,Referral,3689,3,0.04,1168.0,11792,2764
+IC20250716,2023-09-24,C16794,Reykjavik,Handcrafted Wooden Spoon,Local Market,1232,1,0.114,740.0,1832,664
+IC20250612,2023-09-25,C17283,Reykjavik,Smoky Sea Salt Pack,Organic Search,2631,1,0.047,713.0,3220,1139
+IC20250579,2023-09-25,C18196,Reykjavik,Nordic Sauerkraut Kit,Facebook Ads,3922,1,0.126,647.0,4075,1025
+IC20250597,2023-09-27,C17877,Reykjavik,Arctic Herb Infusion Set,Organic Search,3329,1,0.054,769.0,3918,1100
+IC20250875,2023-09-28,C11457,Egilsstadir,Handcrafted Wooden Spoon,Instagram,1300,1,0.103,1380.0,2546,958
+IC20250538,2023-09-28,C12024,Akureyri,Smoky Sea Salt Pack,Instagram,2507,1,0.077,924.0,3238,1126
+IC20250114,2023-09-30,C19649,Isafjordur,Icelandic Mead Starter,Organic Search,9279,1,0.071,1548.0,10168,2558
+IC20250298,2023-09-30,C17829,Akureyri,Fermentation Jar + Lid,Organic Search,1937,2,0.021,912.0,4705,1936
+IC20250362,2023-10-01,C12832,Selfoss,Seasonal Spice Sampler,Organic Search,1737,1,0.041,831.0,2497,861
+IC20250115,2023-10-01,C14624,Akureyri,Smoky Sea Salt Pack,Email,2408,1,0.044,1001.0,1360,-751
+IC20250326,2023-10-01,C16193,Reykjavik,Wild Mushroom Ferment Kit,Instagram,6345,1,0.082,595.0,6420,1235
+IC20250951,2023-10-02,C14681,Reykjavik,Seasonal Spice Sampler,Instagram,1480,1,0.111,744.0,2060,649
+IC20250293,2023-10-03,C18186,Reykjavik,Nordic Sauerkraut Kit,Instagram,4171,1,0.095,597.0,4372,519
+IC20250731,2023-10-03,C13993,Reykjavik,Icelandic Mead Starter,Email,8697,2,0.063,630.0,16928,4247
+IC20250451,2023-10-04,C11478,Keflavik,Nordic Sauerkraut Kit,Organic Search,4068,2,0.007,863.0,8942,3036
+IC20250821,2023-10-04,C15253,Egilsstadir,Wild Mushroom Ferment Kit,Organic Search,6128,1,0.0,1314.0,7442,2319
+IC20250496,2023-10-05,C12734,Reykjavik,Fermentation Jar + Lid,Instagram,2060,1,0.092,964.0,1141,-644
+IC20250986,2023-10-08,C17312,Keflavik,Handcrafted Wooden Spoon,Email,1347,2,0.088,990.0,3447,1487
+IC20250930,2023-10-09,C19916,Reykjavik,Fermentation Jar + Lid,Instagram,2099,1,0.091,682.0,2590,935
+IC20250489,2023-10-11,C14029,Egilsstadir,Nordic Sauerkraut Kit,Facebook Ads,4195,1,0.144,0.0,3591,348
+IC20250730,2023-10-12,C13165,Reykjavik,Nordic Sauerkraut Kit,Organic Search,4022,2,0.073,685.0,8142,1557
+IC20250121,2023-10-13,C10917,Keflavik,Wild Mushroom Ferment Kit,Email,6189,1,0.078,955.0,6661,1732
+IC20250214,2023-10-13,C16565,Keflavik,Icelandic Mead Starter,Email,8781,1,0.05,803.0,9145,2531
+IC20250441,2023-10-13,C18077,Selfoss,Nordic Sauerkraut Kit,Organic Search,3805,1,0.06,834.0,4411,1256
+IC20250092,2023-10-13,C14814,Keflavik,Arctic Herb Infusion Set,Organic Search,3287,1,0.059,920.0,4013,1220
+IC20250880,2023-10-13,C16903,Keflavik,Wild Mushroom Ferment Kit,Email,6633,1,0.073,0.0,6149,1051
+IC20250907,2023-10-13,C11299,Egilsstadir,Seasonal Spice Sampler,Local Market,1733,2,0.089,1407.0,4565,1540
+IC20250288,2023-10-13,C12931,Isafjordur,Smoky Sea Salt Pack,Email,2690,1,0.034,1573.0,4172,1779
+IC20250714,2023-10-14,C13390,Akureyri,Nordic Sauerkraut Kit,Facebook Ads,3924,1,0.092,1055.0,4618,723
+IC20250261,2023-10-15,C15779,Reykjavik,Wild Mushroom Ferment Kit,Referral,5847,1,0.077,707.0,6104,1363
+IC20250283,2023-10-16,C14279,Reykjavik,Arctic Herb Infusion Set,Referral,3555,1,0.067,774.0,4091,976
+IC20250512,2023-10-17,C14335,Egilsstadir,Wild Mushroom Ferment Kit,Facebook Ads,5987,1,0.165,1389.0,6388,1551
+IC20250252,2023-10-17,C19551,Egilsstadir,Icelandic Mead Starter,Organic Search,7709,3,0.025,1340.0,23889,7347
+IC20250244,2023-10-18,C19475,Reykjavik,Smoky Sea Salt Pack,Referral,2548,1,0.072,778.0,3143,1150
+IC20250666,2023-10-19,C16646,Isafjordur,Arctic Herb Infusion Set,Instagram,3396,1,0.054,1679.0,4892,1266
+IC20250084,2023-10-19,C12366,Reykjavik,Nordic Sauerkraut Kit,Local Market,3827,3,0.087,607.0,11089,2410
+IC20250964,2023-10-19,C12571,Reykjavik,Handcrafted Wooden Spoon,Email,1331,1,0.027,609.0,1904,757
+IC20250365,2023-10-19,C10160,Akureyri,Arctic Herb Infusion Set,Organic Search,3700,1,0.0,926.0,4626,1276
+IC20250106,2023-10-19,C15408,Egilsstadir,Smoky Sea Salt Pack,Organic Search,2682,1,0.008,1297.0,3958,1557
+IC20250118,2023-10-20,C13173,Reykjavik,Arctic Herb Infusion Set,Facebook Ads,3722,1,0.136,617.0,3833,715
+IC20250901,2023-10-21,C18606,Selfoss,Smoky Sea Salt Pack,Instagram,2361,2,0.081,720.0,5060,1854
+IC20250709,2023-10-21,C12368,Reykjavik,Nordic Sauerkraut Kit,Referral,3867,1,0.052,660.0,4326,890
+IC20250200,2023-10-22,C10803,Akureyri,Wild Mushroom Ferment Kit,Facebook Ads,5607,2,0.117,1025.0,10927,2376
+IC20250988,2023-10-22,C19258,Akureyri,Seasonal Spice Sampler,Instagram,1658,1,0.062,996.0,2551,813
+IC20250763,2023-10-24,C15803,Selfoss,Wild Mushroom Ferment Kit,Referral,6311,1,0.029,745.0,6873,2055
+IC20250559,2023-10-25,C14702,Akureyri,Seasonal Spice Sampler,Email,1569,2,0.052,1003.0,3978,1361
+IC20250946,2023-10-25,C19157,Keflavik,Nordic Sauerkraut Kit,Instagram,3720,1,0.098,980.0,4335,854
+IC20250952,2023-10-26,C16376,Reykjavik,Smoky Sea Salt Pack,Referral,2327,1,0.112,669.0,2735,854
+IC20250008,2023-10-26,C19219,Reykjavik,Handcrafted Wooden Spoon,Organic Search,1270,1,0.01,868.0,2125,876
+IC20250193,2023-10-26,C10058,Selfoss,Nordic Sauerkraut Kit,Referral,4059,1,0.09,718.0,4412,743
+IC20250567,2023-10-27,C18040,Reykjavik,Icelandic Mead Starter,Instagram,9206,1,0.082,631.0,9082,1903
+IC20250750,2023-10-27,C11868,Reykjavik,Smoky Sea Salt Pack,Instagram,2537,1,0.088,674.0,2988,1072
+IC20250170,2023-10-27,C11264,Reykjavik,Smoky Sea Salt Pack,Local Market,2585,2,0.067,633.0,5457,2087
+IC20250010,2023-10-28,C19138,Reykjavik,Fermentation Jar + Lid,Instagram,1872,2,0.147,717.0,1857,-548
+IC20250394,2023-10-28,C10832,Reykjavik,Arctic Herb Infusion Set,Facebook Ads,3445,1,0.132,665.0,3655,747
+IC20250706,2023-10-30,C13764,Akureyri,Arctic Herb Infusion Set,Organic Search,3471,1,0.011,959.0,4392,1151
+IC20250892,2023-10-30,C13275,Isafjordur,Icelandic Mead Starter,Organic Search,8668,1,0.072,1569.0,9613,2384
+IC20250209,2023-10-31,C17633,Reykjavik,Fermentation Jar + Lid,Organic Search,2034,3,0.003,0.0,6084,2593
+IC20250722,2023-10-31,C10627,Egilsstadir,Smoky Sea Salt Pack,Email,2552,1,0.045,1493.0,3930,1558
+IC20250600,2023-11-01,C16232,Reykjavik,Nordic Sauerkraut Kit,Instagram,3853,1,0.13,656.0,4008,912
+IC20250854,2023-11-02,C11237,Akureyri,Wild Mushroom Ferment Kit,Organic Search,5961,3,0.056,900.0,17782,4984
+IC20250199,2023-11-02,C16026,Egilsstadir,Smoky Sea Salt Pack,Local Market,2460,1,0.069,1378.0,3668,1341
+IC20250552,2023-11-02,C17077,Egilsstadir,Arctic Herb Infusion Set,Facebook Ads,3497,1,0.211,1562.0,4321,1044
+IC20250752,2023-11-03,C16763,Reykjavik,Wild Mushroom Ferment Kit,Organic Search,5962,1,0.055,821.0,6455,1622
+IC20250140,2023-11-05,C11991,Reykjavik,Icelandic Mead Starter,Organic Search,9013,1,0.0,595.0,9608,2233
+IC20250593,2023-11-05,C16956,Reykjavik,Arctic Herb Infusion Set,Local Market,3322,1,0.09,642.0,3665,846
+IC20250991,2023-11-05,C13148,Reykjavik,Smoky Sea Salt Pack,Organic Search,2505,2,0.092,658.0,5207,2046
+IC20250794,2023-11-06,C13802,Keflavik,Fermentation Jar + Lid,Instagram,2105,1,0.115,0.0,1863,824
+IC20250363,2023-11-07,C17976,Reykjavik,Arctic Herb Infusion Set,Instagram,3427,1,0.143,657.0,3594,722
+IC20250267,2023-11-07,C13402,Egilsstadir,Handcrafted Wooden Spoon,Organic Search,1390,1,0.001,1304.0,2693,1176
+IC20250698,2023-11-08,C15501,Akureyri,Arctic Herb Infusion Set,Facebook Ads,3514,1,0.112,907.0,4027,1140
+IC20250287,2023-11-08,C15786,Akureyri,Wild Mushroom Ferment Kit,Facebook Ads,5441,1,0.238,1109.0,5255,629
+IC20250067,2023-11-09,C16499,Selfoss,Seasonal Spice Sampler,Facebook Ads,1715,1,0.108,821.0,2351,708
+IC20250909,2023-11-10,C18830,Keflavik,Seasonal Spice Sampler,Organic Search,1802,1,0.043,800.0,2525,762
+IC20250741,2023-11-13,C14517,Reykjavik,Fermentation Jar + Lid,Email,2171,3,0.085,625.0,6584,2793
+IC20250300,2023-11-13,C11762,Keflavik,Smoky Sea Salt Pack,Organic Search,2600,1,0.02,860.0,3408,1518
+IC20250233,2023-11-13,C19529,Reykjavik,Wild Mushroom Ferment Kit,Facebook Ads,6328,2,0.129,0.0,-914,-9464
+IC20250477,2023-11-13,C12530,Egilsstadir,Fermentation Jar + Lid,Organic Search,1969,1,0.029,1418.0,3330,1312
+IC20250745,2023-11-14,C15812,Isafjordur,Handcrafted Wooden Spoon,Organic Search,1228,2,0.052,1509.0,3837,1613
+IC20250847,2023-11-14,C12297,Reykjavik,Nordic Sauerkraut Kit,Email,4087,1,0.028,638.0,4611,1063
+IC20250026,2023-11-16,C16406,Reykjavik,Smoky Sea Salt Pack,Organic Search,2563,3,0.022,916.0,8436,3687
+IC20250003,2023-11-16,C16740,Reykjavik,Wild Mushroom Ferment Kit,Instagram,5678,1,0.075,1028.0,6280,1856
+IC20250309,2023-11-16,C14673,Egilsstadir,Smoky Sea Salt Pack,Local Market,2426,1,0.101,1305.0,3486,1259
+IC20250619,2023-11-18,C10213,Akureyri,Smoky Sea Salt Pack,Facebook Ads,2482,1,0.136,1030.0,3174,1171
+IC20250045,2023-11-19,C19692,Reykjavik,Wild Mushroom Ferment Kit,Organic Search,5236,2,0.0,783.0,11255,3497
+IC20250113,2023-11-20,C16243,Keflavik,Nordic Sauerkraut Kit,Instagram,4017,1,0.08,796.0,4492,890
+IC20250560,2023-11-20,C17588,Selfoss,Arctic Herb Infusion Set,Referral,3294,1,0.095,711.0,3692,913
+IC20250336,2023-11-20,C18070,Reykjavik,Seasonal Spice Sampler,Facebook Ads,1575,3,0.127,715.0,4840,1312
+IC20250454,2023-11-20,C17339,Reykjavik,Arctic Herb Infusion Set,Organic Search,3483,2,0.0,593.0,7559,2808
+IC20250636,2023-11-21,C13034,Egilsstadir,Wild Mushroom Ferment Kit,Organic Search,5891,1,0.0,1338.0,7229,2224
+IC20250968,2023-11-21,C14611,Akureyri,Fermentation Jar + Lid,Organic Search,1934,2,0.103,906.0,4376,1761
+IC20250681,2023-11-22,C12896,Reykjavik,Smoky Sea Salt Pack,Organic Search,2518,2,0.0,621.0,5657,2662
+IC20250396,2023-11-22,C18378,Reykjavik,Smoky Sea Salt Pack,Instagram,2599,1,0.081,774.0,3162,1107
+IC20250848,2023-11-23,C11568,Egilsstadir,Seasonal Spice Sampler,Instagram,1641,2,0.102,0.0,2947,880
+IC20250602,2023-11-24,C17202,Reykjavik,Icelandic Mead Starter,Referral,8325,1,0.056,674.0,8533,2406
+IC20250478,2023-11-24,C13592,Reykjavik,Nordic Sauerkraut Kit,Facebook Ads,3852,1,0.152,604.0,3870,676
+IC20250971,2023-11-25,C15882,Egilsstadir,Nordic Sauerkraut Kit,Organic Search,3896,1,0.013,1327.0,2744,-1111
+IC20250759,2023-11-27,C14024,Egilsstadir,Fermentation Jar + Lid,Local Market,2029,2,0.1,1364.0,5016,2049
+IC20250178,2023-11-28,C14977,Akureyri,Wild Mushroom Ferment Kit,Referral,6273,1,0.069,949.0,6789,1989
+IC20250565,2023-11-28,C10779,Reykjavik,Nordic Sauerkraut Kit,Instagram,3888,1,0.081,717.0,4290,829
+IC20250642,2023-11-28,C10261,Reykjavik,Nordic Sauerkraut Kit,Instagram,4056,1,0.15,697.0,4145,392
+IC20250105,2023-11-28,C14268,Egilsstadir,Arctic Herb Infusion Set,Email,3477,1,0.057,1322.0,4601,1444
+IC20250169,2023-11-30,C14079,Egilsstadir,Arctic Herb Infusion Set,Facebook Ads,3596,1,0.135,1426.0,4537,958
+IC20250443,2023-11-30,C18453,Egilsstadir,Seasonal Spice Sampler,Email,1715,2,0.066,1472.0,4676,1425
+IC20250034,2023-12-01,C14547,Isafjordur,Nordic Sauerkraut Kit,Facebook Ads,4154,1,0.125,1624.0,5259,1323
+IC20250415,2023-12-02,C10962,Reykjavik,Fermentation Jar + Lid,Local Market,2046,2,0.099,745.0,4432,1900
+IC20250249,2023-12-02,C17398,Akureyri,Fermentation Jar + Lid,Instagram,1822,1,0.068,904.0,2602,1048
+IC20250432,2023-12-03,C19330,Isafjordur,Nordic Sauerkraut Kit,Organic Search,3873,1,0.065,1497.0,5118,1300
+IC20250103,2023-12-03,C13084,Reykjavik,Handcrafted Wooden Spoon,Organic Search,1322,1,0.032,628.0,1908,822
+IC20250262,2023-12-04,C11827,Reykjavik,Wild Mushroom Ferment Kit,Email,6108,1,0.004,622.0,6706,2017
+IC20250453,2023-12-04,C12338,Selfoss,Smoky Sea Salt Pack,Instagram,2310,1,0.071,736.0,2882,776
+IC20250542,2023-12-04,C19039,Akureyri,Nordic Sauerkraut Kit,Organic Search,4047,1,0.002,938.0,4977,1269
+IC20250728,2023-12-05,C16970,Reykjavik,Smoky Sea Salt Pack,Instagram,2540,1,0.079,676.0,3015,1107
+IC20250104,2023-12-06,C18679,Reykjavik,Smoky Sea Salt Pack,Organic Search,2518,1,0.022,777.0,3240,1234
+IC20250328,2023-12-07,C17468,Reykjavik,Wild Mushroom Ferment Kit,Instagram,5498,1,0.087,822.0,5842,1504
+IC20250803,2023-12-07,C12093,Reykjavik,Smoky Sea Salt Pack,Instagram,2437,1,0.105,789.0,2970,934
+IC20250044,2023-12-08,C11956,Reykjavik,Handcrafted Wooden Spoon,Local Market,1297,2,0.097,621.0,2963,1240
+IC20250989,2023-12-08,C19189,Reykjavik,Fermentation Jar + Lid,Instagram,1950,4,0.116,591.0,7486,3176
+IC20250426,2023-12-08,C19789,Akureyri,Seasonal Spice Sampler,Organic Search,1751,2,0.077,926.0,4158,1282
+IC20250207,2023-12-09,C12460,Reykjavik,Arctic Herb Infusion Set,Local Market,3501,2,0.066,668.0,7208,2485
+IC20250916,2023-12-09,C15762,Isafjordur,Arctic Herb Infusion Set,Instagram,3719,2,0.075,1658.0,8538,2675
+IC20250075,2023-12-10,C15857,Isafjordur,Handcrafted Wooden Spoon,Referral,1254,2,0.062,1619.0,3972,1693
+IC20250923,2023-12-11,C15743,Reykjavik,Arctic Herb Infusion Set,Organic Search,3747,1,0.06,683.0,4205,1102
+IC20250407,2023-12-11,C19948,Egilsstadir,Smoky Sea Salt Pack,Instagram,2624,2,0.05,1337.0,6323,2465
+IC20250195,2023-12-12,C14121,Isafjordur,Icelandic Mead Starter,Facebook Ads,8502,1,0.101,1653.0,9296,1983
+IC20250032,2023-12-13,C12238,Reykjavik,Fermentation Jar + Lid,Facebook Ads,2201,3,0.123,620.0,6411,2439
+IC20250809,2023-12-13,C15965,Isafjordur,Icelandic Mead Starter,Organic Search,9018,1,0.0,1557.0,10575,2959
+IC20250671,2023-12-13,C11183,Reykjavik,Smoky Sea Salt Pack,Organic Search,2404,2,0.06,684.0,5204,1807
+IC20250686,2023-12-13,C14576,Isafjordur,Nordic Sauerkraut Kit,Instagram,3515,3,0.048,1500.0,11539,2261
+IC20250911,2023-12-14,C11296,Selfoss,Handcrafted Wooden Spoon,Email,1285,3,0.046,763.0,4441,2226
+IC20250784,2023-12-14,C13898,Reykjavik,Smoky Sea Salt Pack,Facebook Ads,2571,1,0.142,0.0,2206,646
+IC20250646,2023-12-15,C14423,Reykjavik,Wild Mushroom Ferment Kit,Organic Search,5665,1,0.049,672.0,2844,-1449
+IC20250788,2023-12-15,C19412,Egilsstadir,Fermentation Jar + Lid,Facebook Ads,1989,1,0.079,1300.0,3132,1140
+IC20250388,2023-12-16,C11586,Reykjavik,Nordic Sauerkraut Kit,Organic Search,3802,1,0.048,631.0,1301,-1945
+IC20250057,2023-12-16,C10526,Reykjavik,Nordic Sauerkraut Kit,Facebook Ads,3583,1,0.142,866.0,3940,692
+IC20250180,2023-12-19,C19530,Akureyri,Handcrafted Wooden Spoon,Facebook Ads,1330,2,0.098,937.0,3336,1377
+IC20250595,2023-12-19,C11277,Reykjavik,Fermentation Jar + Lid,Facebook Ads,2059,1,0.151,728.0,2476,869
+IC20250294,2023-12-19,C18468,Egilsstadir,Fermentation Jar + Lid,Organic Search,2076,1,0.036,1341.0,3342,1351
+IC20250013,2023-12-20,C17265,Egilsstadir,Seasonal Spice Sampler,Organic Search,1639,1,0.087,1309.0,2805,949
+IC20250817,2023-12-22,C13162,Reykjavik,Nordic Sauerkraut Kit,Email,3777,1,0.031,612.0,4272,975
+IC20250970,2023-12-22,C16854,Akureyri,Seasonal Spice Sampler,Email,1754,1,0.101,925.0,2502,798
+IC20250492,2023-12-23,C18104,Selfoss,Arctic Herb Infusion Set,Local Market,3504,1,0.042,764.0,4121,1146
+IC20250905,2023-12-24,C18405,Reykjavik,Fermentation Jar + Lid,Local Market,1893,1,0.053,628.0,2421,891
+IC20250710,2023-12-24,C14334,Selfoss,Wild Mushroom Ferment Kit,Local Market,5594,2,0.061,843.0,11349,3615
+IC20250617,2023-12-24,C14231,Egilsstadir,Wild Mushroom Ferment Kit,Local Market,6335,1,0.079,0.0,5835,1440
+IC20250878,2023-12-25,C16523,Reykjavik,Wild Mushroom Ferment Kit,Local Market,6029,1,0.091,0.0,5480,1390
+IC20250850,2023-12-26,C12156,Reykjavik,Fermentation Jar + Lid,Facebook Ads,2034,2,0.062,768.0,4584,1787
+IC20250132,2023-12-27,C14117,Isafjordur,Nordic Sauerkraut Kit,Instagram,4179,2,0.203,1643.0,8304,999
+IC20250984,2023-12-27,C17404,Reykjavik,Arctic Herb Infusion Set,Local Market,3741,1,0.124,697.0,3974,888
+IC20250274,2023-12-27,C16810,Akureyri,Nordic Sauerkraut Kit,Email,4062,1,0.033,1136.0,5064,1243
+IC20250039,2023-12-28,C11831,Reykjavik,Smoky Sea Salt Pack,Email,2600,1,0.082,604.0,2991,1041
+IC20250457,2023-12-30,C10122,Reykjavik,Handcrafted Wooden Spoon,Referral,1279,1,0.115,632.0,1764,636
+IC20250464,2023-12-31,C18322,Reykjavik,Fermentation Jar + Lid,Facebook Ads,1769,3,0.121,0.0,4665,1732
+IC20250965,2023-12-31,C16802,Selfoss,Arctic Herb Infusion Set,Organic Search,3413,2,0.028,788.0,7423,2118
+IC20250806,2024-01-01,C10622,Akureyri,Arctic Herb Infusion Set,Facebook Ads,3540,1,0.143,897.0,3931,788
+IC20250213,2024-01-02,C14003,Reykjavik,Nordic Sauerkraut Kit,Facebook Ads,4039,1,0.172,799.0,4143,981
+IC20250473,2024-01-02,C17486,Reykjavik,Seasonal Spice Sampler,Organic Search,1572,1,0.0,614.0,2186,806
+IC20250738,2024-01-02,C10323,Reykjavik,Wild Mushroom Ferment Kit,Instagram,6231,1,0.078,0.0,5745,1600
+IC20250295,2024-01-02,C19226,Reykjavik,Nordic Sauerkraut Kit,Local Market,4279,1,0.027,667.0,4830,1056
+IC20250987,2024-01-03,C18387,Akureyri,Seasonal Spice Sampler,Facebook Ads,1736,1,0.13,1278.0,2788,803
+IC20250514,2024-01-03,C10710,Keflavik,Arctic Herb Infusion Set,Organic Search,3742,1,0.0,808.0,4550,1550
+IC20250413,2024-01-04,C18560,Reykjavik,Smoky Sea Salt Pack,Instagram,2472,1,0.072,593.0,2887,1031
+IC20250117,2024-01-04,C10207,Reykjavik,Wild Mushroom Ferment Kit,Referral,6248,1,0.027,642.0,6721,1859
+IC20250276,2024-01-05,C18610,Reykjavik,Handcrafted Wooden Spoon,Instagram,1341,3,0.089,614.0,4279,2011
+IC20250216,2024-01-07,C15915,Egilsstadir,Seasonal Spice Sampler,Organic Search,1726,1,0.032,1402.0,3073,1044
+IC20250995,2024-01-07,C16236,Reykjavik,Wild Mushroom Ferment Kit,Facebook Ads,6317,1,0.113,635.0,6238,1482
+IC20250248,2024-01-08,C15303,Reykjavik,Smoky Sea Salt Pack,Referral,2472,1,0.127,714.0,2872,955
+IC20250828,2024-01-08,C17271,Reykjavik,Wild Mushroom Ferment Kit,Organic Search,6381,1,0.042,645.0,6758,1531
+IC20250860,2024-01-08,C12663,Egilsstadir,Wild Mushroom Ferment Kit,Instagram,6057,1,0.099,1361.0,6818,1375
+IC20250533,2024-01-09,C12582,Akureyri,Arctic Herb Infusion Set,Organic Search,4057,1,0.0,932.0,4989,1323
+IC20250778,2024-01-11,C12584,Selfoss,Icelandic Mead Starter,Organic Search,8515,2,0.074,725.0,16495,2819
+IC20250838,2024-01-12,C10379,Egilsstadir,Seasonal Spice Sampler,Facebook Ads,1681,4,0.116,1351.0,7295,2572
+IC20250749,2024-01-12,C12815,Isafjordur,Fermentation Jar + Lid,Facebook Ads,2015,3,0.206,1545.0,6345,2356
+IC20250235,2024-01-13,C19592,Reykjavik,Fermentation Jar + Lid,Email,2065,1,0.059,644.0,2587,1026
+IC20250887,2024-01-13,C19929,Reykjavik,Smoky Sea Salt Pack,Instagram,2390,2,0.096,786.0,5107,1658
+IC20250756,2024-01-14,C19733,Selfoss,Seasonal Spice Sampler,Organic Search,1638,1,0.007,751.0,2378,704
+IC20250844,2024-01-17,C19304,Reykjavik,Seasonal Spice Sampler,Organic Search,1613,1,0.043,949.0,2493,777
+IC20250331,2024-01-17,C17675,Akureyri,Wild Mushroom Ferment Kit,Organic Search,6109,1,0.023,982.0,6950,2136
+IC20250078,2024-01-19,C17071,Reykjavik,Arctic Herb Infusion Set,Instagram,3575,1,0.092,770.0,4016,898
+IC20250176,2024-01-19,C16880,Egilsstadir,Arctic Herb Infusion Set,Organic Search,3563,1,0.087,1768.0,5021,1367
+IC20250425,2024-01-19,C16790,Keflavik,Arctic Herb Infusion Set,Local Market,3456,1,0.048,901.0,4191,1125
+IC20250688,2024-01-20,C19511,Reykjavik,Handcrafted Wooden Spoon,Referral,1263,2,0.001,688.0,3211,1546
+IC20250033,2024-01-21,C13299,Reykjavik,Fermentation Jar + Lid,Organic Search,2067,2,0.003,626.0,4748,2121
+IC20250598,2024-01-21,C17832,Selfoss,Nordic Sauerkraut Kit,Email,4040,2,0.077,0.0,7458,1418
+IC20250611,2024-01-22,C11822,Egilsstadir,Nordic Sauerkraut Kit,Instagram,3857,1,0.134,1376.0,4716,1039
+IC20250204,2024-01-25,C13100,Reykjavik,Arctic Herb Infusion Set,Instagram,3298,1,0.097,624.0,3602,964
+IC20250798,2024-01-25,C11714,Reykjavik,Arctic Herb Infusion Set,Instagram,3515,2,0.145,606.0,6617,1232
+IC20250467,2024-01-26,C18534,Selfoss,Seasonal Spice Sampler,Facebook Ads,1727,2,0.124,773.0,479,-2309
+IC20250843,2024-01-26,C18436,Isafjordur,Smoky Sea Salt Pack,Organic Search,2513,1,0.062,1509.0,3866,1600
+IC20250516,2024-01-30,C12135,Egilsstadir,Smoky Sea Salt Pack,Organic Search,2463,2,0.001,1403.0,6324,2821
+IC20250406,2024-01-31,C16634,Reykjavik,Nordic Sauerkraut Kit,Facebook Ads,3486,1,0.088,605.0,3784,677
+IC20250931,2024-01-31,C14954,Egilsstadir,Smoky Sea Salt Pack,Facebook Ads,2577,1,0.11,1291.0,3585,1346
+IC20250159,2024-02-03,C13055,Selfoss,Fermentation Jar + Lid,Facebook Ads,1985,2,0.15,710.0,4084,1591
+IC20250303,2024-02-04,C15139,Akureyri,Wild Mushroom Ferment Kit,Instagram,6035,1,0.099,1418.0,6856,1653
+IC20250043,2024-02-05,C17797,Akureyri,Arctic Herb Infusion Set,Instagram,3503,1,0.082,928.0,4144,1103
+IC20250422,2024-02-05,C18163,Egilsstadir,Wild Mushroom Ferment Kit,Facebook Ads,5794,1,0.13,1631.0,6672,1500
+IC20250167,2024-02-07,C19063,Reykjavik,Wild Mushroom Ferment Kit,Facebook Ads,5897,3,0.147,601.0,15691,2890
+IC20250475,2024-02-08,C15985,Egilsstadir,Smoky Sea Salt Pack,Organic Search,2717,2,0.055,1346.0,6481,2544
+IC20250076,2024-02-08,C19187,Egilsstadir,Handcrafted Wooden Spoon,Organic Search,1317,1,0.031,1548.0,2824,1133
+IC20250047,2024-02-10,C19794,Reykjavik,Icelandic Mead Starter,Instagram,8401,2,0.142,630.0,15046,2064
+IC20250720,2024-02-11,C18379,Keflavik,Arctic Herb Infusion Set,Organic Search,3190,1,0.047,840.0,3880,1145
+IC20250224,2024-02-11,C15539,Egilsstadir,Wild Mushroom Ferment Kit,Instagram,5940,1,0.202,1386.0,6126,1281
+IC20250228,2024-02-12,C18710,Egilsstadir,Wild Mushroom Ferment Kit,Local Market,5732,1,0.116,1292.0,6359,1170
+IC20250427,2024-02-12,C17031,Egilsstadir,Fermentation Jar + Lid,Local Market,1909,2,0.031,1424.0,5124,2217
+IC20250094,2024-02-13,C16651,Keflavik,Nordic Sauerkraut Kit,Email,3949,1,0.064,791.0,4487,1155
+IC20250703,2024-02-14,C17193,Selfoss,Nordic Sauerkraut Kit,Facebook Ads,4101,1,0.117,0.0,3621,516
+IC20250230,2024-02-14,C14621,Selfoss,Fermentation Jar + Lid,Referral,2023,3,0.08,911.0,6494,2633
+IC20250723,2024-02-15,C13239,Reykjavik,Smoky Sea Salt Pack,Email,2441,1,0.103,692.0,2882,933
+IC20250908,2024-02-16,C18939,Reykjavik,Icelandic Mead Starter,Facebook Ads,8806,1,0.187,659.0,7818,833
+IC20250319,2024-02-16,C18872,Reykjavik,Wild Mushroom Ferment Kit,Instagram,5703,1,0.072,711.0,6003,1610
+IC20250616,2024-02-16,C12260,Keflavik,Smoky Sea Salt Pack,Email,2359,1,0.031,961.0,3247,1191
+IC20250147,2024-02-17,C14544,Reykjavik,Arctic Herb Infusion Set,Email,3544,1,0.062,690.0,4014,1147
+IC20250605,2024-02-17,C11290,Akureyri,Nordic Sauerkraut Kit,Organic Search,4051,1,0.062,927.0,4727,978
+IC20250748,2024-02-17,C16916,Reykjavik,Icelandic Mead Starter,Local Market,8125,1,0.141,623.0,7602,1367
+IC20250474,2024-02-18,C19402,Egilsstadir,Fermentation Jar + Lid,Local Market,2109,1,0.051,1296.0,3297,1347
+IC20250502,2024-02-20,C11442,Egilsstadir,Smoky Sea Salt Pack,Instagram,2323,1,0.058,1345.0,3533,1206
+IC20250958,2024-02-20,C10995,Isafjordur,Arctic Herb Infusion Set,Organic Search,3686,1,0.037,0.0,3550,916
+IC20250317,2024-02-20,C15065,Reykjavik,Icelandic Mead Starter,Instagram,9498,1,0.072,627.0,9441,2124
+IC20250130,2024-02-20,C12676,Isafjordur,Icelandic Mead Starter,Instagram,9216,1,0.078,1498.0,9995,2432
+IC20250098,2024-02-21,C11452,Egilsstadir,Seasonal Spice Sampler,Referral,1610,3,0.068,1325.0,5827,1691
+IC20250630,2024-02-21,C12371,Egilsstadir,Handcrafted Wooden Spoon,Organic Search,1329,1,0.005,1311.0,2633,1138
+IC20250461,2024-02-22,C10187,Akureyri,Wild Mushroom Ferment Kit,Facebook Ads,6009,1,0.088,1019.0,6499,1445
+IC20250694,2024-02-23,C16396,Akureyri,Seasonal Spice Sampler,Email,1685,2,0.055,971.0,4156,1543
+IC20250589,2024-02-23,C11042,Reykjavik,Seasonal Spice Sampler,Local Market,1672,1,0.056,620.0,2198,739
+IC20250772,2024-02-24,C10581,Reykjavik,Seasonal Spice Sampler,Local Market,1736,2,0.035,675.0,4025,1548
+IC20250342,2024-02-26,C11893,Isafjordur,Arctic Herb Infusion Set,Organic Search,3560,2,0.009,1621.0,8677,2974
+IC20250777,2024-02-26,C15579,Egilsstadir,Arctic Herb Infusion Set,Local Market,3684,1,0.091,1390.0,4739,1227
+IC20250588,2024-02-26,C17671,Reykjavik,Nordic Sauerkraut Kit,Organic Search,3968,1,0.038,844.0,4661,975
+IC20250851,2024-02-26,C17550,Reykjavik,Icelandic Mead Starter,Local Market,8036,1,0.054,603.0,8205,2094
+IC20250418,2024-02-26,C15248,Akureyri,Fermentation Jar + Lid,Email,2013,4,0.052,947.0,3453,-1126
+IC20250974,2024-02-26,C15766,Reykjavik,Seasonal Spice Sampler,Organic Search,1625,3,0.007,676.0,5517,1804
+IC20250867,2024-02-27,C10304,Egilsstadir,Arctic Herb Infusion Set,Local Market,3536,1,0.081,1352.0,4602,1502
+IC20250358,2024-02-28,C15181,Reykjavik,Arctic Herb Infusion Set,Organic Search,3525,1,0.002,662.0,4180,1227
+IC20250222,2024-03-01,C13235,Reykjavik,Wild Mushroom Ferment Kit,Organic Search,6038,1,0.104,784.0,6194,1891
+IC20250782,2024-03-01,C15063,Keflavik,Handcrafted Wooden Spoon,Facebook Ads,1339,1,0.074,824.0,2064,815
+IC20250368,2024-03-01,C15141,Egilsstadir,Wild Mushroom Ferment Kit,Organic Search,6502,1,0.023,1377.0,7729,2615
+IC20250323,2024-03-01,C11650,Egilsstadir,Handcrafted Wooden Spoon,Email,1369,1,0.106,1386.0,2610,1023
+IC20250704,2024-03-05,C10338,Egilsstadir,Fermentation Jar + Lid,Organic Search,1976,2,0.0,1392.0,5344,2366
+IC20250856,2024-03-06,C18573,Akureyri,Nordic Sauerkraut Kit,Facebook Ads,4122,1,0.125,0.0,3607,463
+IC20250341,2024-03-07,C11940,Reykjavik,Wild Mushroom Ferment Kit,Instagram,6284,1,0.047,721.0,6710,1758
+IC20250009,2024-03-08,C15640,Reykjavik,Arctic Herb Infusion Set,Facebook Ads,3640,1,0.084,1013.0,4347,928
+IC20250882,2024-03-09,C10100,Isafjordur,Wild Mushroom Ferment Kit,Referral,5829,2,0.027,1562.0,12905,3998
+IC20250012,2024-03-09,C15029,Keflavik,Arctic Herb Infusion Set,Instagram,3322,1,0.088,800.0,3830,986
+IC20250020,2024-03-11,C19867,Reykjavik,Handcrafted Wooden Spoon,Facebook Ads,1278,1,0.105,744.0,1888,720
+IC20250845,2024-03-12,C18769,Selfoss,Icelandic Mead Starter,Local Market,9522,1,0.094,717.0,9344,2136
+IC20250091,2024-03-14,C13423,Reykjavik,Seasonal Spice Sampler,Referral,1685,1,0.018,0.0,1655,486
+IC20250153,2024-03-15,C15047,Isafjordur,Icelandic Mead Starter,Organic Search,8383,1,0.039,1769.0,9825,3396
+IC20250247,2024-03-15,C15855,Akureyri,Wild Mushroom Ferment Kit,Local Market,6109,2,0.056,936.0,12470,3472
+IC20250183,2024-03-16,C14474,Selfoss,Seasonal Spice Sampler,Referral,1666,1,0.056,740.0,2313,745
+IC20250664,2024-03-19,C14510,Reykjavik,Arctic Herb Infusion Set,Email,3354,2,0.049,647.0,7026,1894
+IC20250486,2024-03-19,C17219,Keflavik,Icelandic Mead Starter,Email,8936,1,0.045,1137.0,9671,2513
+IC20250495,2024-03-19,C10609,Reykjavik,Fermentation Jar + Lid,Organic Search,1802,1,0.0,749.0,2551,1086
+IC20250253,2024-03-21,C13739,Reykjavik,Seasonal Spice Sampler,Local Market,1722,1,0.087,669.0,2241,725
+IC20250566,2024-03-23,C15454,Reykjavik,Fermentation Jar + Lid,Facebook Ads,2144,2,0.121,654.0,4423,1645
+IC20250122,2024-03-23,C19731,Isafjordur,Nordic Sauerkraut Kit,Local Market,4164,1,0.103,1533.0,5268,1128
+IC20250623,2024-03-23,C14277,Isafjordur,Icelandic Mead Starter,Facebook Ads,9619,1,0.095,1561.0,10266,2083
+IC20250335,2024-03-24,C16216,Keflavik,Fermentation Jar + Lid,Organic Search,1901,1,0.037,896.0,2727,1102
+IC20250024,2024-03-24,C15208,Reykjavik,Nordic Sauerkraut Kit,Instagram,3962,1,0.064,697.0,4405,837
+IC20250997,2024-03-26,C18084,Reykjavik,Icelandic Mead Starter,Email,8539,1,0.041,611.0,8800,2644
+IC20250917,2024-03-27,C19619,Reykjavik,Fermentation Jar + Lid,Facebook Ads,2006,2,0.093,941.0,4580,1873
+IC20250332,2024-03-27,C14960,Egilsstadir,Nordic Sauerkraut Kit,Instagram,3523,1,0.045,1311.0,4675,995
+IC20250956,2024-03-28,C17035,Selfoss,Wild Mushroom Ferment Kit,Organic Search,5841,1,0.051,824.0,6367,1414
+IC20250861,2024-03-29,C10234,Reykjavik,Wild Mushroom Ferment Kit,Organic Search,5976,1,0.07,684.0,6242,1598
+IC20250737,2024-03-31,C19267,Keflavik,Nordic Sauerkraut Kit,Instagram,4210,3,0.198,997.0,11126,1047
+IC20250344,2024-04-01,C19162,Reykjavik,Fermentation Jar + Lid,Email,1958,1,0.0,619.0,2577,1013
+IC20250448,2024-04-01,C17879,Selfoss,Wild Mushroom Ferment Kit,Organic Search,6190,1,0.039,853.0,6802,1585
+IC20250072,2024-04-01,C18576,Egilsstadir,Wild Mushroom Ferment Kit,Facebook Ads,6331,2,0.112,1335.0,12579,2835
+IC20250633,2024-04-02,C10712,Selfoss,Wild Mushroom Ferment Kit,Referral,5871,1,0.084,1102.0,6480,1891
+IC20250120,2024-04-02,C18485,Isafjordur,Nordic Sauerkraut Kit,Local Market,3668,1,0.056,1655.0,5118,1514
+IC20250574,2024-04-05,C14407,Egilsstadir,Seasonal Spice Sampler,Organic Search,1686,2,0.022,1333.0,4631,1677
+IC20250056,2024-04-05,C10652,Egilsstadir,Handcrafted Wooden Spoon,Organic Search,1237,1,0.042,1390.0,2575,1060
+IC20250902,2024-04-06,C19909,Selfoss,Wild Mushroom Ferment Kit,Organic Search,6223,1,0.088,767.0,6442,1769
+IC20250378,2024-04-07,C15708,Keflavik,Fermentation Jar + Lid,Facebook Ads,2146,2,0.12,909.0,4686,1819
+IC20250692,2024-04-08,C18527,Reykjavik,Nordic Sauerkraut Kit,Instagram,3816,1,0.107,804.0,4212,811
+IC20250569,2024-04-09,C19356,Selfoss,Arctic Herb Infusion Set,Instagram,3425,1,0.06,733.0,3952,1157
+IC20250146,2024-04-09,C15488,Reykjavik,Nordic Sauerkraut Kit,Local Market,3749,1,0.115,788.0,4106,729
+IC20250863,2024-04-09,C18790,Reykjavik,Smoky Sea Salt Pack,Instagram,2494,1,0.107,704.0,2931,990
+IC20250027,2024-04-10,C11446,Isafjordur,Handcrafted Wooden Spoon,Referral,1252,1,0.094,1588.0,2722,1072
+IC20250037,2024-04-10,C10251,Reykjavik,Wild Mushroom Ferment Kit,Organic Search,5383,2,0.04,0.0,10335,2648
+IC20250791,2024-04-11,C13071,Reykjavik,Arctic Herb Infusion Set,Referral,3395,1,0.095,675.0,3747,883
+IC20250727,2024-04-11,C11350,Egilsstadir,Nordic Sauerkraut Kit,Referral,4203,1,0.036,1409.0,5461,1448
+IC20250416,2024-04-11,C18121,Egilsstadir,Arctic Herb Infusion Set,Facebook Ads,3445,1,0.147,1347.0,4286,879
+IC20250886,2024-04-11,C13228,Reykjavik,Nordic Sauerkraut Kit,Email,3985,1,0.085,591.0,4237,771
+IC20250792,2024-04-12,C14793,Akureyri,Smoky Sea Salt Pack,Instagram,2497,2,0.114,1050.0,5475,2154
+IC20250227,2024-04-13,C13131,Reykjavik,Handcrafted Wooden Spoon,Email,1235,3,0.066,685.0,4145,1868
+IC20250165,2024-04-13,C17970,Egilsstadir,Handcrafted Wooden Spoon,Instagram,1350,1,0.124,1361.0,2544,986
+IC20250808,2024-04-13,C12783,Reykjavik,Seasonal Spice Sampler,Email,1616,2,0.02,760.0,3927,1313
+IC20250510,2024-04-13,C14801,Reykjavik,Nordic Sauerkraut Kit,Organic Search,3878,1,0.006,699.0,4554,1184
+IC20250500,2024-04-14,C17759,Egilsstadir,Smoky Sea Salt Pack,Organic Search,2660,2,0.007,1348.0,6631,3048
+IC20250097,2024-04-14,C17541,Reykjavik,Nordic Sauerkraut Kit,Organic Search,3711,2,0.039,616.0,7749,1700
+IC20250996,2024-04-16,C18796,Selfoss,Smoky Sea Salt Pack,Local Market,2515,1,0.051,693.0,3080,1199
+IC20250659,2024-04-17,C15659,Keflavik,Nordic Sauerkraut Kit,Instagram,4177,2,0.094,902.0,8471,2389
+IC20250762,2024-04-17,C11716,Egilsstadir,Nordic Sauerkraut Kit,Organic Search,3830,1,0.053,1315.0,4942,1109
+IC20250634,2024-04-18,C12479,Isafjordur,Handcrafted Wooden Spoon,Email,1210,2,0.018,1615.0,1887,-428
+IC20250660,2024-04-19,C19762,Reykjavik,Nordic Sauerkraut Kit,Organic Search,3858,1,0.016,645.0,4441,1016
+IC20250073,2024-04-20,C12141,Egilsstadir,Nordic Sauerkraut Kit,Facebook Ads,4214,1,0.123,1704.0,5400,1268
+IC20250404,2024-04-20,C10057,Egilsstadir,Arctic Herb Infusion Set,Referral,3737,1,0.072,1304.0,4772,1273
+IC20250246,2024-04-22,C16551,Reykjavik,Handcrafted Wooden Spoon,Local Market,1276,1,0.065,723.0,1916,761
+IC20250320,2024-04-22,C12822,Reykjavik,Fermentation Jar + Lid,Email,2138,2,0.018,609.0,4808,2043
+IC20250031,2024-04-22,C17131,Reykjavik,Handcrafted Wooden Spoon,Facebook Ads,1260,1,0.185,854.0,1881,635
+IC20250509,2024-04-23,C12149,Keflavik,Seasonal Spice Sampler,Facebook Ads,1763,1,0.126,800.0,2341,741
+IC20250307,2024-04-24,C18275,Reykjavik,Seasonal Spice Sampler,Local Market,1685,3,0.061,688.0,5435,1894
+IC20250862,2024-04-24,C10335,Keflavik,Nordic Sauerkraut Kit,Organic Search,3692,1,0.058,842.0,4320,798
+IC20250166,2024-04-24,C11185,Egilsstadir,Fermentation Jar + Lid,Organic Search,2013,2,0.02,1329.0,5274,2377
+IC20250849,2024-04-24,C15443,Reykjavik,Nordic Sauerkraut Kit,Instagram,4222,1,0.09,609.0,4451,1016
+IC20250350,2024-04-25,C13632,Isafjordur,Wild Mushroom Ferment Kit,Organic Search,6461,1,0.0,1531.0,7992,2271
+IC20250518,2024-04-26,C11443,Reykjavik,Icelandic Mead Starter,Instagram,8436,1,0.136,724.0,8013,1575
+IC20250351,2024-04-27,C13752,Keflavik,Icelandic Mead Starter,Organic Search,9272,1,0.0,826.0,10098,3060
+IC20250581,2024-04-28,C13240,Akureyri,Fermentation Jar + Lid,Local Market,1971,2,0.071,902.0,4564,1850
+IC20250126,2024-04-29,C19898,Reykjavik,Icelandic Mead Starter,Referral,8493,1,0.066,600.0,8532,1979
+IC20250835,2024-04-29,C11921,Akureyri,Icelandic Mead Starter,Organic Search,9330,1,0.018,1059.0,10221,2353
+IC20250876,2024-04-29,C19252,Reykjavik,Icelandic Mead Starter,Email,8551,1,0.0,637.0,9188,2448
+IC20250677,2024-04-29,C16997,Reykjavik,Smoky Sea Salt Pack,Email,2348,1,0.05,746.0,2977,1011
+IC20250041,2024-04-30,C12566,Akureyri,Seasonal Spice Sampler,Facebook Ads,1593,2,0.146,895.0,3616,1059
+IC20250928,2024-05-01,C10795,Reykjavik,Seasonal Spice Sampler,Instagram,1728,1,0.233,0.0,1325,257
+IC20250141,2024-05-03,C17389,Egilsstadir,Icelandic Mead Starter,Email,9194,1,0.03,1548.0,10466,2712
+IC20250077,2024-05-03,C10157,Reykjavik,Arctic Herb Infusion Set,Organic Search,3621,1,0.0,652.0,4273,1055
+IC20250133,2024-05-06,C13254,Reykjavik,Nordic Sauerkraut Kit,Facebook Ads,3372,1,0.139,734.0,3637,686
+IC20250277,2024-05-06,C14147,Reykjavik,Smoky Sea Salt Pack,Organic Search,2566,1,0.0,615.0,3181,1338
+IC20250580,2024-05-07,C14888,Egilsstadir,Handcrafted Wooden Spoon,Email,1321,1,0.053,1356.0,2607,1036
+IC20250922,2024-05-09,C13773,Reykjavik,Wild Mushroom Ferment Kit,Referral,5332,1,0.1,808.0,5607,1083
+IC20250119,2024-05-09,C17319,Keflavik,Icelandic Mead Starter,Instagram,9485,2,0.103,993.0,18009,3339
+IC20250933,2024-05-09,C14903,Reykjavik,Nordic Sauerkraut Kit,Organic Search,3726,1,0.0,709.0,4435,979
+IC20250311,2024-05-10,C12235,Isafjordur,Seasonal Spice Sampler,Referral,1694,3,0.098,1599.0,6183,1849
+IC20250561,2024-05-11,C14632,Reykjavik,Handcrafted Wooden Spoon,Local Market,1359,1,0.091,654.0,1889,736
+IC20250279,2024-05-11,C18240,Keflavik,Fermentation Jar + Lid,Email,2056,1,0.016,1001.0,3024,1187
+IC20250218,2024-05-12,C10149,Isafjordur,Fermentation Jar + Lid,Referral,1860,3,0.09,1493.0,6571,2723
+IC20250648,2024-05-13,C14619,Egilsstadir,Fermentation Jar + Lid,Email,1920,3,0.006,1320.0,7045,3399
+IC20250352,2024-05-13,C17324,Reykjavik,Seasonal Spice Sampler,Organic Search,1897,1,0.003,0.0,1891,653
+IC20250929,2024-05-13,C10872,Reykjavik,Icelandic Mead Starter,Email,9074,1,0.054,647.0,9231,2902
+IC20250304,2024-05-14,C15132,Reykjavik,Seasonal Spice Sampler,Local Market,1761,2,0.083,590.0,3820,1354
+IC20250855,2024-05-15,C15047,Reykjavik,Smoky Sea Salt Pack,Facebook Ads,2653,1,0.105,621.0,2995,939
+IC20250251,2024-05-16,C10913,Reykjavik,Nordic Sauerkraut Kit,Organic Search,4329,1,0.019,671.0,4918,1261
+IC20250884,2024-05-16,C10152,Reykjavik,Wild Mushroom Ferment Kit,Organic Search,6029,1,0.0,608.0,6637,2047
+IC20250668,2024-05-20,C16305,Reykjavik,Smoky Sea Salt Pack,Local Market,2652,2,0.072,718.0,5640,2145
+IC20250157,2024-05-20,C12596,Egilsstadir,Arctic Herb Infusion Set,Instagram,2995,1,0.138,1353.0,3935,987
+IC20250864,2024-05-21,C19839,Egilsstadir,Seasonal Spice Sampler,Instagram,1599,1,0.08,1301.0,2772,874
+IC20250744,2024-05-22,C19150,Reykjavik,Nordic Sauerkraut Kit,Organic Search,4074,1,0.124,680.0,4249,751
+IC20250164,2024-05-23,C13203,Keflavik,Smoky Sea Salt Pack,Referral,2407,1,0.071,883.0,3119,1017
+IC20250654,2024-05-24,C16931,Isafjordur,Nordic Sauerkraut Kit,Referral,4066,1,0.058,1514.0,5344,1558
+IC20250785,2024-05-25,C15098,Reykjavik,Arctic Herb Infusion Set,Instagram,3425,3,0.085,622.0,10024,2649
+IC20250757,2024-05-25,C17322,Reykjavik,Icelandic Mead Starter,Referral,9785,1,0.061,729.0,2670,-4307
+IC20250211,2024-05-27,C16790,Reykjavik,Arctic Herb Infusion Set,Organic Search,3207,1,0.066,624.0,3619,1013
+IC20250719,2024-05-29,C10326,Selfoss,Arctic Herb Infusion Set,Email,3570,1,0.028,851.0,4321,1178
+IC20250086,2024-05-29,C17864,Reykjavik,Handcrafted Wooden Spoon,Local Market,1244,1,0.06,600.0,1769,679
+IC20250397,2024-05-30,C10098,Selfoss,Handcrafted Wooden Spoon,Email,1156,1,0.082,757.0,1818,660
+IC20250717,2024-05-30,C18790,Reykjavik,Handcrafted Wooden Spoon,Organic Search,1339,1,0.062,0.0,1256,550
+IC20250635,2024-05-31,C17503,Egilsstadir,Nordic Sauerkraut Kit,Facebook Ads,3783,2,0.168,1487.0,7782,1581
+IC20250530,2024-06-03,C18394,Reykjavik,Arctic Herb Infusion Set,Local Market,3398,1,0.079,604.0,3734,1055
+IC20250018,2024-06-03,C16051,Akureyri,Smoky Sea Salt Pack,Referral,2218,2,0.055,921.0,5113,1945
+IC20250910,2024-06-03,C18895,Reykjavik,Handcrafted Wooden Spoon,Facebook Ads,1288,1,0.142,726.0,1831,654
+IC20250760,2024-06-04,C18545,Keflavik,Fermentation Jar + Lid,Facebook Ads,2060,2,0.09,798.0,4547,1879
+IC20250361,2024-06-04,C13646,Reykjavik,Wild Mushroom Ferment Kit,Email,5792,1,0.006,804.0,6561,1989
+IC20250712,2024-06-05,C18770,Keflavik,Handcrafted Wooden Spoon,Instagram,1399,3,0.096,808.0,4602,2106
+IC20250460,2024-06-05,C17481,Isafjordur,Fermentation Jar + Lid,Facebook Ads,1995,2,0.112,1614.0,5157,2089
+IC20250190,2024-06-05,C13934,Reykjavik,Arctic Herb Infusion Set,Email,3538,1,0.04,741.0,4137,1167
+IC20250060,2024-06-06,C17442,Reykjavik,Smoky Sea Salt Pack,Referral,2514,1,0.097,803.0,3073,1048
+IC20250700,2024-06-06,C16581,Reykjavik,Icelandic Mead Starter,Organic Search,9552,1,0.031,669.0,9925,2956
+IC20250775,2024-06-06,C18572,Keflavik,Nordic Sauerkraut Kit,Instagram,3919,2,0.088,0.0,7148,1007
+IC20250424,2024-06-08,C17182,Reykjavik,Arctic Herb Infusion Set,Organic Search,3369,1,0.031,977.0,4242,1145
+IC20250088,2024-06-09,C16905,Selfoss,Nordic Sauerkraut Kit,Email,4142,1,0.064,709.0,4586,1047
+IC20250729,2024-06-10,C10712,Keflavik,Handcrafted Wooden Spoon,Instagram,1310,1,0.084,1066.0,2266,877
+IC20250904,2024-06-12,C14927,Egilsstadir,Arctic Herb Infusion Set,Local Market,3420,2,0.074,1544.0,7878,2274
+IC20250866,2024-06-12,C11931,Selfoss,Nordic Sauerkraut Kit,Instagram,3979,1,0.123,730.0,4220,659
+IC20250393,2024-06-12,C13362,Keflavik,Fermentation Jar + Lid,Local Market,1886,1,0.074,810.0,2556,941
+IC20250079,2024-06-12,C10073,Reykjavik,Smoky Sea Salt Pack,Organic Search,2586,1,0.0,660.0,3246,1401
+IC20250220,2024-06-13,C18260,Selfoss,Smoky Sea Salt Pack,Facebook Ads,2379,1,0.159,817.0,2818,954
+IC20250551,2024-06-14,C16444,Reykjavik,Wild Mushroom Ferment Kit,Organic Search,5478,1,0.066,617.0,5733,1588
+IC20250150,2024-06-16,C14143,Reykjavik,Arctic Herb Infusion Set,Facebook Ads,3432,1,0.266,0.0,2519,-102
+IC20250357,2024-06-17,C14817,Keflavik,Fermentation Jar + Lid,Instagram,2047,1,0.177,942.0,2627,973
+IC20250151,2024-06-17,C11863,Reykjavik,Nordic Sauerkraut Kit,Facebook Ads,3918,1,0.192,663.0,3829,432
+IC20250673,2024-06-18,C13655,Egilsstadir,Smoky Sea Salt Pack,Facebook Ads,2603,1,0.126,0.0,2275,741
+IC20250321,2024-06-18,C10079,Reykjavik,Wild Mushroom Ferment Kit,Instagram,5750,1,0.185,675.0,514,-4027
+IC20250735,2024-06-18,C16145,Reykjavik,Wild Mushroom Ferment Kit,Organic Search,6274,2,0.027,886.0,13095,4052
+IC20250631,2024-06-18,C13445,Isafjordur,Smoky Sea Salt Pack,Organic Search,2475,1,0.048,1549.0,3905,1564
+IC20250522,2024-06-19,C14946,Reykjavik,Fermentation Jar + Lid,Organic Search,1913,1,0.0,757.0,2670,1156
+IC20250943,2024-06-20,C19695,Selfoss,Fermentation Jar + Lid,Organic Search,1926,2,0.091,0.0,3501,1422
+IC20250781,2024-06-21,C19504,Keflavik,Fermentation Jar + Lid,Local Market,1796,1,0.101,932.0,2547,1007
+IC20250967,2024-06-21,C11570,Reykjavik,Nordic Sauerkraut Kit,Organic Search,3893,1,0.052,613.0,4304,1009
+IC20250594,2024-06-22,C16155,Reykjavik,Smoky Sea Salt Pack,Instagram,2451,2,0.144,679.0,4875,1669
+IC20250143,2024-06-23,C14048,Isafjordur,Icelandic Mead Starter,Instagram,8734,1,0.092,1568.0,9498,1664
+IC20250572,2024-06-26,C10801,Reykjavik,Seasonal Spice Sampler,Organic Search,1710,1,0.033,634.0,2288,746
+IC20250586,2024-06-26,C12945,Egilsstadir,Nordic Sauerkraut Kit,Local Market,4102,2,0.063,1323.0,9010,2258
+IC20250036,2024-06-29,C10099,Reykjavik,Nordic Sauerkraut Kit,Organic Search,3912,2,0.054,613.0,8015,1540
+IC20250312,2024-06-29,C19722,Reykjavik,Smoky Sea Salt Pack,Email,2548,1,0.083,622.0,2959,1061
+IC20250329,2024-06-30,C11994,Keflavik,Handcrafted Wooden Spoon,Organic Search,1340,2,0.002,876.0,3551,1580
+IC20250240,2024-06-30,C14001,Egilsstadir,Arctic Herb Infusion Set,Instagram,3559,1,0.109,1366.0,4537,1328
+IC20250221,2024-07-02,C19271,Reykjavik,Nordic Sauerkraut Kit,Facebook Ads,3903,1,0.064,614.0,4267,829
+IC20250529,2024-07-05,C15864,Reykjavik,Nordic Sauerkraut Kit,Facebook Ads,4006,2,0.19,613.0,7103,498
+IC20250814,2024-07-07,C17803,Reykjavik,Seasonal Spice Sampler,Organic Search,1577,3,0.018,826.0,5472,2223
+IC20250912,2024-07-07,C11739,Akureyri,Handcrafted Wooden Spoon,Referral,1328,1,0.052,988.0,2247,890
+IC20250421,2024-07-07,C18881,Reykjavik,Arctic Herb Infusion Set,Local Market,3497,1,0.076,617.0,3848,1169
+IC20250550,2024-07-08,C15632,Reykjavik,Arctic Herb Infusion Set,Email,3347,1,0.015,850.0,4147,1314
+IC20250066,2024-07-09,C14090,Reykjavik,Nordic Sauerkraut Kit,Organic Search,3899,1,0.017,605.0,4438,1229
+IC20250215,2024-07-09,C17524,Reykjavik,Nordic Sauerkraut Kit,Email,4131,2,0.049,699.0,8556,2232
+IC20250734,2024-07-12,C17450,Reykjavik,Handcrafted Wooden Spoon,Referral,1261,3,0.009,675.0,4424,1957
+IC20250346,2024-07-12,C14892,Selfoss,Smoky Sea Salt Pack,Instagram,2387,1,0.107,709.0,2841,902
+IC20250179,2024-07-13,C19459,Keflavik,Wild Mushroom Ferment Kit,Local Market,6119,1,0.078,829.0,6471,1675
+IC20250564,2024-07-14,C12458,Reykjavik,Handcrafted Wooden Spoon,Facebook Ads,1301,1,0.103,645.0,1088,-35
+IC20250795,2024-07-15,C12179,Reykjavik,Nordic Sauerkraut Kit,Facebook Ads,3885,1,0.164,0.0,3248,492
+IC20250603,2024-07-16,C19450,Egilsstadir,Nordic Sauerkraut Kit,Facebook Ads,4022,2,0.098,1334.0,8590,1434
+IC20250191,2024-07-16,C19987,Reykjavik,Nordic Sauerkraut Kit,Facebook Ads,3944,1,0.143,626.0,4006,683
+IC20250711,2024-07-17,C17632,Isafjordur,Fermentation Jar + Lid,Email,1947,2,0.058,1540.0,5208,2326
+IC20250040,2024-07-17,C18131,Reykjavik,Smoky Sea Salt Pack,Instagram,2489,1,0.085,908.0,3185,1138
+IC20250061,2024-07-18,C19579,Reykjavik,Wild Mushroom Ferment Kit,Email,5855,1,0.118,724.0,5888,1300
+IC20250219,2024-07-18,C11746,Reykjavik,Wild Mushroom Ferment Kit,Facebook Ads,6109,1,0.272,630.0,5077,354
+IC20250624,2024-07-19,C12930,Keflavik,Handcrafted Wooden Spoon,Facebook Ads,1355,1,0.137,922.0,2091,799
+IC20250707,2024-07-19,C16379,Selfoss,Wild Mushroom Ferment Kit,Referral,5723,1,0.038,770.0,6276,1788
+IC20250459,2024-07-20,C10650,Akureyri,Wild Mushroom Ferment Kit,Referral,5785,1,0.033,890.0,6484,1815
+IC20250765,2024-07-20,C11022,Selfoss,Fermentation Jar + Lid,Facebook Ads,1943,2,0.104,942.0,4424,1838
+IC20250547,2024-07-20,C12270,Reykjavik,Wild Mushroom Ferment Kit,Referral,5842,1,0.099,593.0,5857,1213
+IC20250186,2024-07-21,C16602,Reykjavik,Wild Mushroom Ferment Kit,Facebook Ads,5595,1,0.115,799.0,5751,723
+IC20250070,2024-07-21,C10023,Reykjavik,Wild Mushroom Ferment Kit,Instagram,5581,3,0.145,740.0,15055,3136
+IC20250840,2024-07-21,C11068,Selfoss,Smoky Sea Salt Pack,Instagram,2666,1,0.085,894.0,3333,1167
+IC20250679,2024-07-22,C18195,Reykjavik,Icelandic Mead Starter,Organic Search,9152,1,0.045,728.0,9468,2753
+IC20250206,2024-07-22,C18703,Reykjavik,Icelandic Mead Starter,Instagram,8289,1,0.121,767.0,8053,1550
+IC20250827,2024-07-24,C12625,Selfoss,Handcrafted Wooden Spoon,Instagram,1397,3,0.138,871.0,4484,2046
+IC20250452,2024-07-24,C11633,Reykjavik,Wild Mushroom Ferment Kit,Local Market,6132,1,0.109,630.0,6094,1476
+IC20250471,2024-07-25,C13946,Keflavik,Nordic Sauerkraut Kit,Organic Search,3867,1,0.042,840.0,4545,1224
+IC20250409,2024-07-25,C14730,Reykjavik,Nordic Sauerkraut Kit,Facebook Ads,4194,1,0.149,637.0,4206,686
+IC20250503,2024-07-25,C10727,Egilsstadir,Nordic Sauerkraut Kit,Instagram,4312,1,0.14,1382.0,5090,1202
+IC20250272,2024-07-25,C16471,Selfoss,Nordic Sauerkraut Kit,Referral,3845,1,0.099,764.0,4228,962
+IC20250732,2024-07-28,C19468,Egilsstadir,Arctic Herb Infusion Set,Facebook Ads,3552,1,0.178,1481.0,4401,1186
+IC20250587,2024-07-28,C15825,Reykjavik,Fermentation Jar + Lid,Organic Search,2036,1,0.074,656.0,2541,1000
+IC20250154,2024-07-29,C19490,Reykjavik,Smoky Sea Salt Pack,Facebook Ads,2403,1,0.237,770.0,2603,598
+IC20250192,2024-07-30,C16993,Reykjavik,Icelandic Mead Starter,Facebook Ads,8992,1,0.12,607.0,8520,1263
+IC20250554,2024-07-31,C14326,Egilsstadir,Fermentation Jar + Lid,Organic Search,1999,1,0.033,1314.0,3247,1305
+IC20250973,2024-07-31,C19220,Reykjavik,Icelandic Mead Starter,Local Market,8866,1,0.055,0.0,8378,1913
+IC20250771,2024-07-31,C11515,Egilsstadir,Icelandic Mead Starter,Instagram,8502,1,0.085,1509.0,9288,1890
+IC20250724,2024-08-01,C18812,Reykjavik,Smoky Sea Salt Pack,Organic Search,2495,1,0.008,664.0,3139,1292
+IC20250014,2024-08-02,C13201,Egilsstadir,Seasonal Spice Sampler,Local Market,1615,1,0.122,1503.0,2921,932
+IC20250208,2024-08-02,C13521,Reykjavik,Nordic Sauerkraut Kit,Email,4074,1,0.037,590.0,4513,1262
+IC20250832,2024-08-02,C18240,Egilsstadir,Icelandic Mead Starter,Email,9619,2,0.086,1296.0,18880,5063
+IC20250256,2024-08-02,C18859,Isafjordur,Seasonal Spice Sampler,Instagram,1901,1,0.146,1685.0,3308,1100
+IC20250747,2024-08-03,C11074,Egilsstadir,Smoky Sea Salt Pack,Local Market,2498,1,0.093,1295.0,3561,1223
+IC20250913,2024-08-05,C19392,Reykjavik,Fermentation Jar + Lid,Facebook Ads,1843,1,0.164,630.0,2171,774
+IC20250366,2024-08-06,C19143,Egilsstadir,Arctic Herb Infusion Set,Instagram,3457,1,0.074,1320.0,4521,1129
+IC20250540,2024-08-06,C15881,Reykjavik,Handcrafted Wooden Spoon,Organic Search,1307,2,0.0,596.0,3210,1595
+IC20250585,2024-08-06,C19150,Egilsstadir,Arctic Herb Infusion Set,Referral,3619,1,0.049,1323.0,4765,1435
+IC20250921,2024-08-08,C14457,Keflavik,Handcrafted Wooden Spoon,Local Market,1391,1,0.0,889.0,2280,1009
+IC20250168,2024-08-09,C19588,Reykjavik,Smoky Sea Salt Pack,Referral,2447,1,0.048,607.0,2937,1019
+IC20250800,2024-08-09,C14671,Egilsstadir,Arctic Herb Infusion Set,Organic Search,3177,1,0.034,1580.0,4649,1269
+IC20250469,2024-08-10,C11129,Akureyri,Nordic Sauerkraut Kit,Email,3831,1,0.0,941.0,4772,1404
+IC20251000,2024-08-11,C14360,Akureyri,Handcrafted Wooden Spoon,Organic Search,1294,2,0.013,1028.0,3582,1720
+IC20250372,2024-08-11,C15686,Egilsstadir,Icelandic Mead Starter,Instagram,9149,1,0.114,1337.0,9443,1971
+IC20250918,2024-08-12,C11993,Akureyri,Nordic Sauerkraut Kit,Local Market,4333,1,0.121,1232.0,5041,908
+IC20250571,2024-08-13,C10836,Reykjavik,Arctic Herb Infusion Set,Organic Search,3608,1,0.055,597.0,4007,921
+IC20250016,2024-08-15,C13020,Reykjavik,Arctic Herb Infusion Set,Organic Search,3760,1,0.079,685.0,4148,1235
+IC20250992,2024-08-15,C11126,Isafjordur,Fermentation Jar + Lid,Email,2141,2,0.034,1829.0,5965,2449
+IC20250799,2024-08-15,C12282,Egilsstadir,Seasonal Spice Sampler,Referral,1519,3,0.0,1447.0,6004,2271
+IC20250318,2024-08-17,C13025,Reykjavik,Arctic Herb Infusion Set,Organic Search,3355,1,0.037,598.0,3829,1200
+IC20250333,2024-08-18,C19599,Reykjavik,Seasonal Spice Sampler,Email,1752,2,0.021,654.0,1157,-1388
+IC20250599,2024-08-18,C14016,Egilsstadir,Handcrafted Wooden Spoon,Instagram,1215,2,0.089,1304.0,3518,1521
+IC20250655,2024-08-19,C12135,Reykjavik,Nordic Sauerkraut Kit,Facebook Ads,3968,1,0.139,605.0,4021,933
+IC20250804,2024-08-19,C18053,Isafjordur,Smoky Sea Salt Pack,Facebook Ads,2584,1,0.134,1492.0,3730,1344
+IC20250437,2024-08-21,C17882,Reykjavik,Nordic Sauerkraut Kit,Instagram,4075,1,0.107,676.0,4315,720
+IC20250853,2024-08-21,C16695,Reykjavik,Nordic Sauerkraut Kit,Organic Search,3811,1,0.066,754.0,4313,1037
+IC20250497,2024-08-21,C13034,Egilsstadir,Seasonal Spice Sampler,Instagram,1593,1,0.046,1465.0,2985,1026
+IC20250201,2024-08-21,C13230,Reykjavik,Fermentation Jar + Lid,Instagram,1949,1,0.121,623.0,2336,795
+IC20250942,2024-08-21,C19746,Reykjavik,Fermentation Jar + Lid,Instagram,2059,2,0.041,957.0,4906,2106
+IC20250643,2024-08-22,C14216,Reykjavik,Icelandic Mead Starter,Local Market,8864,2,0.076,909.0,17290,3873
+IC20250282,2024-08-22,C17522,Reykjavik,Smoky Sea Salt Pack,Facebook Ads,2416,1,0.147,597.0,2658,840
+IC20250652,2024-08-24,C14751,Keflavik,Fermentation Jar + Lid,Instagram,2127,2,0.073,1100.0,5043,2070
+IC20250546,2024-08-25,C13018,Reykjavik,Seasonal Spice Sampler,Organic Search,1493,2,0.0,596.0,3582,1340
+IC20250811,2024-08-26,C16847,Keflavik,Nordic Sauerkraut Kit,Instagram,4177,1,0.071,902.0,4782,1084
+IC20250959,2024-08-27,C14438,Reykjavik,Seasonal Spice Sampler,Local Market,1694,2,0.092,684.0,3760,1261
+IC20250621,2024-09-01,C16681,Reykjavik,Arctic Herb Infusion Set,Instagram,3253,1,0.106,696.0,3604,834
+IC20250545,2024-09-01,C13398,Selfoss,Wild Mushroom Ferment Kit,Local Market,5778,2,0.148,926.0,10772,2925
+IC20250893,2024-09-01,C11831,Egilsstadir,Fermentation Jar + Lid,Instagram,2019,1,0.143,1378.0,3108,1066
+IC20250871,2024-09-02,C16583,Selfoss,Icelandic Mead Starter,Referral,9173,1,0.055,750.0,9418,2359
+IC20250212,2024-09-02,C13404,Keflavik,Arctic Herb Infusion Set,Email,3636,1,0.059,1329.0,4750,1110
+IC20250053,2024-09-03,C18215,Reykjavik,Smoky Sea Salt Pack,Organic Search,2540,1,0.004,602.0,3132,1176
+IC20250485,2024-09-03,C10370,Keflavik,Fermentation Jar + Lid,Facebook Ads,1936,1,0.096,934.0,2684,951
+IC20250226,2024-09-05,C13159,Akureyri,Nordic Sauerkraut Kit,Facebook Ads,3811,1,0.197,897.0,3957,547
+IC20250185,2024-09-07,C10476,Keflavik,Nordic Sauerkraut Kit,Instagram,4115,1,0.112,812.0,4466,641
+IC20250382,2024-09-07,C10467,Keflavik,Smoky Sea Salt Pack,Instagram,2468,1,0.11,829.0,3026,997
+IC20250548,2024-09-07,C15756,Reykjavik,Fermentation Jar + Lid,Facebook Ads,2041,1,0.103,667.0,2498,1005
+IC20250349,2024-09-10,C11578,Selfoss,Nordic Sauerkraut Kit,Instagram,4354,1,0.044,746.0,4908,1266
+IC20250532,2024-09-10,C17706,Selfoss,Wild Mushroom Ferment Kit,Facebook Ads,5851,2,0.131,927.0,11096,2324
+IC20250038,2024-09-10,C19577,Egilsstadir,Wild Mushroom Ferment Kit,Organic Search,5698,1,0.064,1450.0,6783,1928
+IC20250702,2024-09-11,C10274,Reykjavik,Nordic Sauerkraut Kit,Email,3848,1,0.054,843.0,4483,949
+IC20250657,2024-09-11,C11090,Reykjavik,Nordic Sauerkraut Kit,Facebook Ads,3901,1,0.096,762.0,4289,1117
+IC20250356,2024-09-12,C14613,Isafjordur,Icelandic Mead Starter,Organic Search,8349,1,0.011,1648.0,9905,3124
+IC20250812,2024-09-13,C14067,Egilsstadir,Seasonal Spice Sampler,Local Market,1989,3,0.145,1325.0,6427,1678
+IC20250810,2024-09-14,C12656,Reykjavik,Seasonal Spice Sampler,Facebook Ads,1704,1,0.12,608.0,2108,556
+IC20250299,2024-09-16,C14955,Selfoss,Icelandic Mead Starter,Facebook Ads,8713,2,0.064,749.0,17060,3927
+IC20250493,2024-09-16,C17269,Keflavik,Wild Mushroom Ferment Kit,Facebook Ads,6203,1,0.136,849.0,6208,1488
+IC20250494,2024-09-16,C10368,Reykjavik,Fermentation Jar + Lid,Local Market,2032,3,0.078,733.0,6354,2869
+IC20250111,2024-09-17,C19455,Reykjavik,Smoky Sea Salt Pack,Organic Search,2320,1,0.042,1002.0,3225,1117
+IC20250557,2024-09-18,C13331,Selfoss,Icelandic Mead Starter,Referral,9026,1,0.05,801.0,9376,2262
+IC20250637,2024-09-19,C16681,Reykjavik,Fermentation Jar + Lid,Instagram,2054,1,0.152,757.0,2499,850
+IC20250890,2024-09-19,C13257,Reykjavik,Nordic Sauerkraut Kit,Organic Search,3413,1,0.055,693.0,3918,827
+IC20250360,2024-09-20,C17211,Keflavik,Fermentation Jar + Lid,Referral,1861,2,0.092,866.0,4246,1659
+IC20250161,2024-09-20,C16909,Reykjavik,Seasonal Spice Sampler,Referral,1699,1,0.031,593.0,720,-880
+IC20250162,2024-09-20,C19721,Reykjavik,Nordic Sauerkraut Kit,Organic Search,4425,1,0.039,643.0,4895,1263
+IC20250123,2024-09-21,C14498,Reykjavik,Wild Mushroom Ferment Kit,Facebook Ads,5888,1,0.107,718.0,5976,1097
+IC20250683,2024-09-22,C15604,Reykjavik,Fermentation Jar + Lid,Facebook Ads,1836,2,0.085,772.0,4132,1678
+IC20250479,2024-09-23,C14264,Reykjavik,Arctic Herb Infusion Set,Local Market,3537,1,0.022,753.0,4212,1208
+IC20250836,2024-09-23,C19613,Egilsstadir,Icelandic Mead Starter,Organic Search,9153,1,0.0,1392.0,10545,3675
+IC20250669,2024-09-23,C10823,Egilsstadir,Nordic Sauerkraut Kit,Facebook Ads,3820,1,0.059,1327.0,4922,1282
+IC20250507,2024-09-23,C10314,Egilsstadir,Arctic Herb Infusion Set,Email,3647,1,0.053,1339.0,4793,1596
+IC20250433,2024-09-24,C10431,Akureyri,Nordic Sauerkraut Kit,Referral,3976,2,0.061,904.0,8371,1572
+IC20250622,2024-09-24,C11854,Egilsstadir,Icelandic Mead Starter,Organic Search,9350,1,0.058,1390.0,10198,2681
+IC20250869,2024-09-27,C16141,Reykjavik,Fermentation Jar + Lid,Local Market,1913,2,0.083,636.0,4144,1712
+IC20250914,2024-09-28,C11457,Isafjordur,Arctic Herb Infusion Set,Facebook Ads,3259,1,0.097,1661.0,4604,980
+IC20250966,2024-09-29,C18676,Keflavik,Fermentation Jar + Lid,Organic Search,1946,1,0.064,977.0,2798,1094
+IC20250254,2024-09-30,C11063,Keflavik,Handcrafted Wooden Spoon,Email,1416,4,0.069,814.0,6087,2848
+IC20250842,2024-10-01,C13945,Reykjavik,Arctic Herb Infusion Set,Instagram,3539,1,0.11,596.0,3746,904
+IC20250833,2024-10-01,C11410,Akureyri,Handcrafted Wooden Spoon,Local Market,1335,1,0.099,1186.0,2389,910
+IC20250813,2024-10-02,C11291,Akureyri,Arctic Herb Infusion Set,Local Market,3448,1,0.087,892.0,4040,1051
+IC20250924,2024-10-02,C12510,Egilsstadir,Arctic Herb Infusion Set,Facebook Ads,3537,1,0.166,1311.0,4261,926
+IC20250316,2024-10-02,C17851,Keflavik,Fermentation Jar + Lid,Local Market,2000,3,0.076,880.0,6424,2479
+IC20250465,2024-10-02,C12498,Egilsstadir,Nordic Sauerkraut Kit,Referral,4140,1,0.05,1316.0,5249,1276
+IC20250458,2024-10-02,C12666,Egilsstadir,Nordic Sauerkraut Kit,Email,3848,1,0.04,1327.0,5021,1176
+IC20250021,2024-10-03,C11193,Reykjavik,Nordic Sauerkraut Kit,Local Market,3880,1,0.083,751.0,4309,1050
+IC20250434,2024-10-05,C15555,Keflavik,Smoky Sea Salt Pack,Instagram,2489,1,0.089,0.0,2267,699
+IC20250708,2024-10-05,C10986,Reykjavik,Nordic Sauerkraut Kit,Organic Search,3611,1,0.021,654.0,4189,1149
+IC20250525,2024-10-06,C14274,Reykjavik,Seasonal Spice Sampler,Instagram,1567,2,0.132,0.0,2720,613
+IC20250334,2024-10-07,C18169,Keflavik,Handcrafted Wooden Spoon,Referral,1223,2,0.053,829.0,3145,1398
+IC20250915,2024-10-07,C18312,Isafjordur,Nordic Sauerkraut Kit,Facebook Ads,3649,1,0.096,1612.0,4911,1190
+IC20250440,2024-10-08,C15007,Reykjavik,Fermentation Jar + Lid,Organic Search,2000,1,0.042,616.0,2532,1048
+IC20250670,2024-10-08,C13253,Selfoss,Wild Mushroom Ferment Kit,Organic Search,6400,1,0.031,835.0,7037,1934
+IC20250805,2024-10-08,C13062,Selfoss,Icelandic Mead Starter,Instagram,8974,1,0.196,744.0,7959,1347
+IC20250148,2024-10-09,C15549,Reykjavik,Smoky Sea Salt Pack,Instagram,2446,1,0.084,656.0,2897,989
+IC20250531,2024-10-09,C12952,Egilsstadir,Nordic Sauerkraut Kit,Facebook Ads,3718,2,0.065,1344.0,8297,2188
+IC20250667,2024-10-09,C13013,Keflavik,Fermentation Jar + Lid,Instagram,2160,1,0.147,800.0,2642,909
+IC20250975,2024-10-09,C16134,Reykjavik,Nordic Sauerkraut Kit,Instagram,4305,1,0.086,986.0,4921,1097
+IC20250927,2024-10-09,C18165,Reykjavik,Fermentation Jar + Lid,Facebook Ads,1936,1,0.225,740.0,2240,603
+IC20250379,2024-10-10,C19149,Reykjavik,Nordic Sauerkraut Kit,Organic Search,3930,2,0.132,634.0,7456,871
+IC20250266,2024-10-11,C12198,Egilsstadir,Smoky Sea Salt Pack,Referral,2472,2,0.074,1504.0,6082,2473
+IC20250524,2024-10-12,C14133,Akureyri,Icelandic Mead Starter,Organic Search,8736,1,0.0,1194.0,9930,2902
+IC20250364,2024-10-12,C15550,Reykjavik,Nordic Sauerkraut Kit,Email,3961,1,0.025,674.0,4536,1295
+IC20250442,2024-10-13,C11059,Egilsstadir,Arctic Herb Infusion Set,Local Market,3269,1,0.102,1291.0,4227,946
+IC20250705,2024-10-14,C11536,Egilsstadir,Smoky Sea Salt Pack,Local Market,2563,2,0.098,1292.0,5916,1767
+IC20250979,2024-10-15,C14773,Selfoss,Icelandic Mead Starter,Facebook Ads,9449,1,0.132,862.0,9064,1516
+IC20250697,2024-10-16,C10307,Egilsstadir,Smoky Sea Salt Pack,Email,2470,2,0.006,1331.0,6241,2544
+IC20250268,2024-10-18,C13456,Keflavik,Seasonal Spice Sampler,Email,1641,2,0.011,875.0,4121,1453
+IC20250089,2024-10-18,C10070,Akureyri,Wild Mushroom Ferment Kit,Instagram,5829,3,0.097,906.0,3998,-9174
+IC20250237,2024-10-19,C15701,Akureyri,Arctic Herb Infusion Set,Referral,3522,1,0.09,895.0,4100,1119
+IC20250339,2024-10-20,C12972,Reykjavik,Nordic Sauerkraut Kit,Email,4035,2,0.028,624.0,8468,1943
+IC20250069,2024-10-20,C10659,Reykjavik,Nordic Sauerkraut Kit,Email,3825,1,0.086,819.0,4315,1150
+IC20250906,2024-10-21,C17502,Akureyri,Seasonal Spice Sampler,Local Market,1628,1,0.062,981.0,2508,796
+IC20250576,2024-10-21,C10753,Isafjordur,Fermentation Jar + Lid,Facebook Ads,2085,1,0.114,0.0,1847,665
+IC20250940,2024-10-22,C10609,Egilsstadir,Smoky Sea Salt Pack,Organic Search,2510,2,0.001,1294.0,6309,2318
+IC20250449,2024-10-22,C15626,Reykjavik,Nordic Sauerkraut Kit,Instagram,4251,1,0.1,613.0,4439,993
+IC20250476,2024-10-22,C12956,Isafjordur,Icelandic Mead Starter,Local Market,8965,1,0.101,1595.0,9655,2410
+IC20250447,2024-10-23,C12109,Isafjordur,Nordic Sauerkraut Kit,Facebook Ads,3953,1,0.128,1573.0,5020,1151
+IC20250384,2024-10-23,C16329,Reykjavik,Arctic Herb Infusion Set,Instagram,3478,1,0.102,608.0,3731,1156
+IC20250163,2024-10-23,C11824,Reykjavik,Arctic Herb Infusion Set,Email,3446,1,0.033,981.0,4313,1287
+IC20250257,2024-10-23,C10689,Reykjavik,Nordic Sauerkraut Kit,Local Market,3809,1,0.068,0.0,3550,613
+IC20250651,2024-10-24,C10526,Keflavik,Fermentation Jar + Lid,Facebook Ads,2146,1,0.101,817.0,2746,1048
+IC20250402,2024-10-25,C13732,Reykjavik,Icelandic Mead Starter,Instagram,8214,1,0.075,697.0,8295,2238
+IC20250405,2024-10-25,C15531,Reykjavik,Fermentation Jar + Lid,Organic Search,2041,1,0.006,614.0,2643,1096
+IC20250767,2024-10-26,C10483,Selfoss,Wild Mushroom Ferment Kit,Organic Search,6214,1,0.031,748.0,6769,2022
+IC20250779,2024-10-26,C17600,Keflavik,Fermentation Jar + Lid,Local Market,2019,3,0.073,808.0,6423,2657
+IC20250553,2024-10-26,C15657,Akureyri,Fermentation Jar + Lid,Local Market,2086,2,0.031,1046.0,5089,2058
+IC20250181,2024-10-26,C14049,Egilsstadir,Nordic Sauerkraut Kit,Facebook Ads,4420,1,0.144,1334.0,5118,1082
+IC20250515,2024-10-27,C15090,Reykjavik,Nordic Sauerkraut Kit,Email,3822,1,0.063,676.0,4257,653
+IC20250345,2024-10-27,C17203,Akureyri,Wild Mushroom Ferment Kit,Local Market,5810,1,0.085,931.0,6247,1341
+IC20250029,2024-10-27,C17530,Egilsstadir,Wild Mushroom Ferment Kit,Facebook Ads,5644,1,0.107,1307.0,6347,1777
+IC20250430,2024-10-27,C16126,Egilsstadir,Smoky Sea Salt Pack,Instagram,2555,1,0.134,1314.0,3527,1063
+IC20250591,2024-10-27,C15191,Keflavik,Fermentation Jar + Lid,Organic Search,1875,2,0.024,849.0,4509,2061
+IC20250577,2024-10-27,C13550,Reykjavik,Wild Mushroom Ferment Kit,Local Market,5800,1,0.11,884.0,6046,1496
+IC20250308,2024-10-28,C13394,Akureyri,Nordic Sauerkraut Kit,Organic Search,4044,1,0.02,1031.0,4994,1394
+IC20250124,2024-10-28,C13207,Selfoss,Fermentation Jar + Lid,Facebook Ads,1899,1,0.115,746.0,2427,940
+IC20250537,2024-10-29,C15746,Reykjavik,Arctic Herb Infusion Set,Email,3458,1,0.057,770.0,4031,1262
+IC20250721,2024-10-31,C15763,Egilsstadir,Nordic Sauerkraut Kit,Instagram,4142,1,0.141,1290.0,4848,843
+IC20250954,2024-11-01,C12790,Reykjavik,Fermentation Jar + Lid,Local Market,2106,1,0.128,635.0,2471,816
+IC20250526,2024-11-01,C10068,Selfoss,Seasonal Spice Sampler,Local Market,1709,1,0.05,741.0,2365,893
+IC20250563,2024-11-01,C18096,Reykjavik,Nordic Sauerkraut Kit,Email,4009,2,0.023,849.0,8683,2056
+IC20250695,2024-11-01,C18272,Reykjavik,Seasonal Spice Sampler,Email,1861,3,0.047,688.0,6009,2402
+IC20250676,2024-11-02,C15500,Reykjavik,Arctic Herb Infusion Set,Facebook Ads,3807,1,0.109,638.0,1289,-1743
+IC20250284,2024-11-04,C18389,Keflavik,Wild Mushroom Ferment Kit,Organic Search,6212,2,0.0,816.0,13240,4260
+IC20250001,2024-11-06,C11354,Keflavik,Arctic Herb Infusion Set,Organic Search,3474,1,0.052,0.0,3293,795
+IC20250839,2024-11-07,C19608,Isafjordur,Handcrafted Wooden Spoon,Organic Search,1251,1,0.049,1544.0,2734,1065
+IC20250608,2024-11-08,C11781,Egilsstadir,Arctic Herb Infusion Set,Organic Search,3747,1,0.0,1356.0,5103,1507
+IC20250872,2024-11-08,C15258,Keflavik,Arctic Herb Infusion Set,Email,3530,3,0.0,987.0,11577,3167
+IC20250275,2024-11-09,C11314,Reykjavik,Smoky Sea Salt Pack,Instagram,2499,1,0.104,632.0,2871,930
+IC20250789,2024-11-10,C12559,Reykjavik,Wild Mushroom Ferment Kit,Organic Search,5726,2,0.021,627.0,11839,3831
+IC20250998,2024-11-10,C13070,Egilsstadir,Smoky Sea Salt Pack,Email,2479,1,0.08,1413.0,3694,1280
+IC20250198,2024-11-12,C17590,Reykjavik,Nordic Sauerkraut Kit,Organic Search,3869,1,0.017,667.0,4470,1280
+IC20250713,2024-11-12,C12502,Egilsstadir,Fermentation Jar + Lid,Organic Search,2008,1,0.055,1344.0,3242,1228
+IC20250002,2024-11-15,C13801,Reykjavik,Smoky Sea Salt Pack,Organic Search,2664,1,0.024,737.0,3337,1221
+IC20250116,2024-11-15,C14501,Egilsstadir,Smoky Sea Salt Pack,Referral,2645,2,0.0,1302.0,6592,3016
+IC20250819,2024-11-15,C14468,Egilsstadir,Arctic Herb Infusion Set,Local Market,3487,2,0.051,1293.0,7911,2165
+IC20250353,2024-11-18,C13544,Reykjavik,Seasonal Spice Sampler,Referral,1564,2,0.058,654.0,3601,1160
+IC20250733,2024-11-18,C11947,Reykjavik,Wild Mushroom Ferment Kit,Local Market,6118,2,0.103,750.0,11726,2709
+IC20250815,2024-11-22,C10699,Reykjavik,Smoky Sea Salt Pack,Instagram,2551,1,0.173,612.0,2722,887
+IC20250978,2024-11-22,C12293,Akureyri,Fermentation Jar + Lid,Organic Search,2011,1,0.035,979.0,1203,-521
+IC20250981,2024-11-22,C13839,Reykjavik,Fermentation Jar + Lid,Email,1961,1,0.026,603.0,1268,-211
+IC20250558,2024-11-24,C18634,Keflavik,Handcrafted Wooden Spoon,Local Market,1334,2,0.028,1007.0,3600,1661
+IC20250570,2024-11-24,C17162,Keflavik,Nordic Sauerkraut Kit,Organic Search,3892,1,0.0,925.0,4817,1321
+IC20250945,2024-11-26,C14999,Isafjordur,Seasonal Spice Sampler,Organic Search,1738,1,0.051,1510.0,3159,1099
+IC20250837,2024-11-26,C12001,Keflavik,Seasonal Spice Sampler,Email,1725,1,0.093,1047.0,2612,861
+IC20250071,2024-11-27,C15007,Selfoss,Handcrafted Wooden Spoon,Instagram,1245,1,0.125,743.0,1832,696
+IC20250049,2024-11-29,C10842,Selfoss,Smoky Sea Salt Pack,Local Market,2717,1,0.11,816.0,3234,930
+IC20250859,2024-11-29,C10280,Reykjavik,Handcrafted Wooden Spoon,Facebook Ads,1163,2,0.071,686.0,2847,1205
+IC20250059,2024-11-30,C19281,Isafjordur,Icelandic Mead Starter,Referral,8711,1,0.03,1505.0,9955,2993
+IC20250330,2024-12-01,C17187,Keflavik,Fermentation Jar + Lid,Organic Search,1862,2,0.0,1096.0,4820,2376
+IC20250977,2024-12-01,C16646,Selfoss,Fermentation Jar + Lid,Facebook Ads,1840,2,0.123,753.0,3980,1630
+IC20250934,2024-12-01,C17938,Reykjavik,Arctic Herb Infusion Set,Facebook Ads,3382,1,0.223,603.0,3231,461
+IC20250373,2024-12-01,C13088,Reykjavik,Handcrafted Wooden Spoon,Instagram,1351,2,0.156,619.0,2899,1123
+IC20250136,2024-12-01,C11223,Keflavik,Wild Mushroom Ferment Kit,Local Market,6470,1,0.047,828.0,6994,2069
+IC20250289,2024-12-03,C15758,Isafjordur,Icelandic Mead Starter,Email,9481,1,0.0,1577.0,11058,3713
+IC20250095,2024-12-04,C14941,Reykjavik,Wild Mushroom Ferment Kit,Organic Search,5857,1,0.0,780.0,6637,1982
+IC20250340,2024-12-04,C16168,Selfoss,Arctic Herb Infusion Set,Referral,3839,1,0.107,822.0,4250,1005
+IC20250994,2024-12-04,C15956,Reykjavik,Wild Mushroom Ferment Kit,Referral,6408,1,0.09,594.0,6425,1564
+IC20250468,2024-12-05,C17448,Reykjavik,Icelandic Mead Starter,Email,9224,1,0.056,724.0,9431,2713
+IC20250054,2024-12-06,C18653,Keflavik,Smoky Sea Salt Pack,Facebook Ads,2376,3,0.103,843.0,7237,2745
+IC20250172,2024-12-09,C14751,Reykjavik,Seasonal Spice Sampler,Instagram,1646,1,0.129,622.0,2056,569
+IC20250506,2024-12-10,C12558,Reykjavik,Fermentation Jar + Lid,Instagram,1945,3,0.116,690.0,5848,2607
+IC20250210,2024-12-13,C13113,Reykjavik,Smoky Sea Salt Pack,Instagram,2277,1,0.097,839.0,2895,997
+IC20250134,2024-12-13,C10885,Reykjavik,Fermentation Jar + Lid,Organic Search,1936,2,0.0,613.0,4485,1992
+IC20250023,2024-12-14,C14408,Reykjavik,Wild Mushroom Ferment Kit,Facebook Ads,5912,2,0.174,593.0,10360,2120
+IC20250604,2024-12-14,C15152,Akureyri,Nordic Sauerkraut Kit,Referral,4046,1,0.024,894.0,4843,1122
+IC20250203,2024-12-14,C11361,Reykjavik,Arctic Herb Infusion Set,Local Market,3531,2,0.093,688.0,7093,1918
+IC20250999,2024-12-14,C14893,Isafjordur,Icelandic Mead Starter,Organic Search,9607,1,0.005,1558.0,11117,3587
+IC20250656,2024-12-17,C14064,Egilsstadir,Fermentation Jar + Lid,Referral,1938,1,0.083,1471.0,3248,1207
+IC20250296,2024-12-17,C10526,Selfoss,Handcrafted Wooden Spoon,Local Market,1403,3,0.142,698.0,4309,1870
+IC20250236,2024-12-18,C17662,Reykjavik,Seasonal Spice Sampler,Instagram,1549,1,0.107,663.0,2046,602
+IC20250898,2024-12-18,C18001,Egilsstadir,Seasonal Spice Sampler,Organic Search,1711,1,0.06,1386.0,2994,1043
+IC20250129,2024-12-18,C16568,Akureyri,Arctic Herb Infusion Set,Local Market,3170,2,0.082,930.0,6750,1689
+IC20250125,2024-12-21,C11410,Selfoss,Fermentation Jar + Lid,Organic Search,1959,1,0.061,692.0,2532,1021
+IC20250137,2024-12-21,C10450,Akureyri,Smoky Sea Salt Pack,Facebook Ads,2447,1,0.123,1097.0,3243,1133
+IC20250099,2024-12-23,C12622,Selfoss,Arctic Herb Infusion Set,Facebook Ads,3235,3,0.118,708.0,9268,2297
+IC20250439,2024-12-23,C14117,Selfoss,Arctic Herb Infusion Set,Referral,3554,1,0.043,751.0,4152,1329
+IC20250640,2024-12-23,C10587,Reykjavik,Seasonal Spice Sampler,Email,1772,1,0.054,637.0,2313,817
+IC20250885,2024-12-24,C10792,Keflavik,Nordic Sauerkraut Kit,Referral,4005,1,0.035,945.0,4810,1295
+IC20250074,2024-12-25,C11242,Egilsstadir,Wild Mushroom Ferment Kit,Local Market,6091,1,0.06,1303.0,7029,1904
+IC20250544,2024-12-25,C18762,Isafjordur,Fermentation Jar + Lid,Instagram,2069,1,0.101,1510.0,3370,1261
+IC20250852,2024-12-25,C17814,Keflavik,Icelandic Mead Starter,Email,9011,1,0.105,1010.0,9075,2074
+IC20250490,2024-12-28,C15003,Keflavik,Nordic Sauerkraut Kit,Email,4139,1,0.064,883.0,1948,-1472
+IC20250149,2025-01-01,C16857,Reykjavik,Smoky Sea Salt Pack,Facebook Ads,2529,1,0.286,816.0,2622,526
+IC20250472,2025-01-01,C11621,Reykjavik,Nordic Sauerkraut Kit,Local Market,3585,1,0.08,852.0,4150,1189
+IC20250628,2025-01-03,C15768,Egilsstadir,Fermentation Jar + Lid,Organic Search,2038,1,0.051,1365.0,3299,1291
+IC20250042,2025-01-06,C13148,Egilsstadir,Wild Mushroom Ferment Kit,Facebook Ads,5658,1,0.087,1307.0,6473,1588
+IC20250290,2025-01-08,C18157,Akureyri,Fermentation Jar + Lid,Instagram,1989,1,0.083,911.0,2735,1088
+IC20250691,2025-01-08,C15725,Reykjavik,Nordic Sauerkraut Kit,Organic Search,4022,1,0.0,787.0,4809,1260
+IC20250822,2025-01-09,C14484,Keflavik,Smoky Sea Salt Pack,Instagram,2447,1,0.095,890.0,3105,891
+IC20250539,2025-01-10,C16857,Egilsstadir,Wild Mushroom Ferment Kit,Organic Search,6528,2,0.0,1429.0,14485,5950
+IC20250417,2025-01-12,C11190,Akureyri,Wild Mushroom Ferment Kit,Instagram,6185,1,0.108,1536.0,7053,1823
+IC20250874,2025-01-12,C11029,Reykjavik,Fermentation Jar + Lid,Organic Search,2003,3,0.053,598.0,6289,2799
+IC20250739,2025-01-12,C11586,Egilsstadir,Arctic Herb Infusion Set,Local Market,3556,1,0.078,1306.0,4585,1163
+IC20250897,2025-01-13,C16488,Reykjavik,Wild Mushroom Ferment Kit,Organic Search,6180,1,0.071,0.0,5741,1022
+IC20250231,2025-01-13,C11270,Reykjavik,Icelandic Mead Starter,Instagram,9017,1,0.075,598.0,8939,2337
+IC20250962,2025-01-15,C15169,Reykjavik,Smoky Sea Salt Pack,Facebook Ads,2495,1,0.127,657.0,2835,841
+IC20250429,2025-01-16,C15138,Reykjavik,Arctic Herb Infusion Set,Organic Search,3489,1,0.017,592.0,4022,1185
+IC20250196,2025-01-17,C11144,Reykjavik,Nordic Sauerkraut Kit,Instagram,4183,1,0.174,672.0,4127,335
+IC20250960,2025-01-19,C12063,Reykjavik,Smoky Sea Salt Pack,Referral,2615,1,0.081,607.0,3010,954
+IC20250389,2025-01-20,C12491,Keflavik,Wild Mushroom Ferment Kit,Referral,5816,1,0.058,830.0,6309,1619
+IC20250158,2025-01-21,C10053,Reykjavik,Smoky Sea Salt Pack,Referral,2588,1,0.065,952.0,3372,1268
+IC20250338,2025-01-21,C10403,Reykjavik,Arctic Herb Infusion Set,Instagram,3436,1,0.091,683.0,3806,1149
+IC20250064,2025-01-22,C19416,Reykjavik,Handcrafted Wooden Spoon,Local Market,1272,1,0.1,720.0,1865,736
+IC20250189,2025-01-22,C10639,Reykjavik,Nordic Sauerkraut Kit,Facebook Ads,3845,1,0.081,654.0,4188,805
+IC20250498,2025-01-23,C18901,Akureyri,Seasonal Spice Sampler,Organic Search,1762,3,0.092,901.0,5701,2017
+IC20250470,2025-01-24,C19757,Reykjavik,Nordic Sauerkraut Kit,Facebook Ads,3662,1,0.125,843.0,4047,652
+IC20250523,2025-01-25,C11643,Keflavik,Handcrafted Wooden Spoon,Organic Search,1218,1,0.035,802.0,1977,782
+IC20250315,2025-01-28,C19949,Akureyri,Smoky Sea Salt Pack,Organic Search,2366,2,0.074,1035.0,5417,1926
+IC20250925,2025-01-28,C19877,Akureyri,Icelandic Mead Starter,Local Market,8538,1,0.081,903.0,8749,2015
+IC20250325,2025-01-29,C10833,Reykjavik,Handcrafted Wooden Spoon,Organic Search,1316,4,0.032,668.0,5764,2861
+IC20250649,2025-01-29,C14531,Reykjavik,Handcrafted Wooden Spoon,Email,1256,4,0.01,678.0,5652,2908
+IC20250156,2025-01-30,C19661,Akureyri,Smoky Sea Salt Pack,Instagram,2472,1,0.045,893.0,3254,1211
+IC20250949,2025-01-31,C12869,Egilsstadir,Seasonal Spice Sampler,Instagram,1743,2,0.15,1304.0,4267,1230
+IC20250627,2025-01-31,C18343,Reykjavik,Seasonal Spice Sampler,Organic Search,1680,2,0.0,642.0,4002,1287
+IC20250758,2025-02-02,C18661,Akureyri,Icelandic Mead Starter,Organic Search,8850,1,0.0,1007.0,9857,2370
+IC20250578,2025-02-02,C11189,Isafjordur,Fermentation Jar + Lid,Organic Search,1860,1,0.067,1500.0,3235,1238
+IC20250390,2025-02-03,C17035,Reykjavik,Smoky Sea Salt Pack,Organic Search,2505,1,0.028,818.0,3253,1286
+IC20250292,2025-02-04,C11611,Selfoss,Fermentation Jar + Lid,Local Market,2087,1,0.07,760.0,2701,1059
+IC20250950,2025-02-04,C17592,Selfoss,Fermentation Jar + Lid,Organic Search,2208,1,0.086,753.0,2771,1149
+IC20250462,2025-02-05,C15617,Reykjavik,Arctic Herb Infusion Set,Facebook Ads,3527,1,0.119,656.0,3763,978
+IC20250138,2025-02-06,C19677,Reykjavik,Arctic Herb Infusion Set,Facebook Ads,3427,1,0.111,603.0,3650,790
+IC20250508,2025-02-07,C16089,Keflavik,Smoky Sea Salt Pack,Email,2447,1,0.065,834.0,3122,1110
+IC20250513,2025-02-07,C17445,Akureyri,Handcrafted Wooden Spoon,Organic Search,1272,3,0.006,905.0,1902,-384
+IC20250888,2025-02-07,C16362,Reykjavik,Handcrafted Wooden Spoon,Email,1284,4,0.022,635.0,5658,2825
+IC20250445,2025-02-07,C17456,Selfoss,Smoky Sea Salt Pack,Facebook Ads,2394,2,0.159,0.0,4027,1297
+IC20250444,2025-02-09,C11103,Reykjavik,Fermentation Jar + Lid,Organic Search,2085,2,0.017,634.0,4733,2089
+IC20250347,2025-02-09,C13432,Reykjavik,Arctic Herb Infusion Set,Instagram,3739,2,0.111,686.0,7334,1826
+IC20250015,2025-02-10,C12236,Selfoss,Smoky Sea Salt Pack,Facebook Ads,2518,1,0.155,787.0,2915,1035
+IC20250573,2025-02-10,C13771,Isafjordur,Arctic Herb Infusion Set,Organic Search,3814,1,0.095,1585.0,5037,1320
+IC20250764,2025-02-12,C16593,Egilsstadir,Arctic Herb Infusion Set,Facebook Ads,3715,1,0.106,1374.0,4695,1234
+IC20250145,2025-02-15,C19746,Selfoss,Handcrafted Wooden Spoon,Organic Search,1410,1,0.026,792.0,2165,919
+IC20250127,2025-02-17,C13362,Reykjavik,Arctic Herb Infusion Set,Facebook Ads,3450,1,0.123,659.0,3685,1034
+IC20250768,2025-02-19,C13292,Akureyri,Wild Mushroom Ferment Kit,Organic Search,6118,1,0.009,1063.0,7126,1912
+IC20250644,2025-02-20,C18642,Egilsstadir,Nordic Sauerkraut Kit,Facebook Ads,3959,1,0.098,1317.0,4888,909
+IC20250780,2025-02-20,C11908,Akureyri,Nordic Sauerkraut Kit,Instagram,4222,1,0.122,938.0,4645,774
+IC20250807,2025-02-20,C19070,Egilsstadir,Icelandic Mead Starter,Referral,8638,1,0.041,1396.0,9680,2476
+IC20250491,2025-02-21,C19551,Reykjavik,Seasonal Spice Sampler,Facebook Ads,1543,1,0.122,671.0,941,-465
+IC20250401,2025-02-22,C19149,Reykjavik,Fermentation Jar + Lid,Organic Search,1798,2,0.0,677.0,4273,1973
+IC20250488,2025-02-23,C17122,Akureyri,Fermentation Jar + Lid,Facebook Ads,1974,1,0.139,918.0,2618,938
+IC20250549,2025-02-24,C10830,Keflavik,Fermentation Jar + Lid,Email,2094,3,0.111,921.0,6506,2984
+IC20250857,2025-02-24,C11604,Reykjavik,Fermentation Jar + Lid,Facebook Ads,1790,2,0.12,770.0,3920,1455
+IC20250662,2025-02-24,C11557,Selfoss,Nordic Sauerkraut Kit,Instagram,4108,1,0.084,746.0,4509,988
+IC20250823,2025-02-25,C11302,Selfoss,Handcrafted Wooden Spoon,Referral,1264,2,0.006,750.0,3263,1512
+IC20250242,2025-02-26,C13866,Akureyri,Fermentation Jar + Lid,Email,1988,2,0.077,900.0,4570,1927
+IC20250883,2025-02-27,C12000,Akureyri,Nordic Sauerkraut Kit,Local Market,4130,1,0.128,1161.0,4762,1022
+IC20250517,2025-02-27,C18125,Akureyri,Nordic Sauerkraut Kit,Instagram,4015,1,0.105,906.0,4499,808
+IC20250035,2025-02-28,C13569,Reykjavik,Arctic Herb Infusion Set,Local Market,3192,1,0.116,647.0,3469,898
+IC20250082,2025-02-28,C17297,Reykjavik,Fermentation Jar + Lid,Facebook Ads,1966,3,0.091,703.0,6064,2367
+IC20250238,2025-02-28,C19812,Akureyri,Fermentation Jar + Lid,Instagram,1969,2,0.064,923.0,4609,2073
+IC20250641,2025-02-28,C13445,Selfoss,Seasonal Spice Sampler,Organic Search,1634,1,0.064,1023.0,2552,770
+IC20250682,2025-03-02,C18702,Reykjavik,Arctic Herb Infusion Set,Email,3542,1,0.0,595.0,4137,1308
+IC20250786,2025-03-02,C15553,Egilsstadir,Nordic Sauerkraut Kit,Local Market,4111,2,0.115,1322.0,8598,1280
+IC20250932,2025-03-02,C11302,Akureyri,Wild Mushroom Ferment Kit,Facebook Ads,5842,1,0.141,1122.0,6140,1572
+IC20250004,2025-03-03,C13734,Egilsstadir,Seasonal Spice Sampler,Email,1703,1,0.0,1291.0,2994,992
+IC20250281,2025-03-03,C12638,Reykjavik,Nordic Sauerkraut Kit,Organic Search,3895,2,0.117,635.0,7514,1542
+IC20250769,2025-03-04,C17987,Reykjavik,Nordic Sauerkraut Kit,Organic Search,3806,1,0.0,673.0,4479,1204
+IC20250783,2025-03-05,C18239,Reykjavik,Seasonal Spice Sampler,Instagram,1559,2,0.049,624.0,3589,1117
+IC20250139,2025-03-06,C16247,Reykjavik,Seasonal Spice Sampler,Organic Search,1669,1,0.003,792.0,1472,-72
+IC20250234,2025-03-08,C11869,Selfoss,Nordic Sauerkraut Kit,Local Market,3897,1,0.09,987.0,4533,746
+IC20250590,2025-03-09,C10847,Egilsstadir,Nordic Sauerkraut Kit,Organic Search,3977,2,0.0,1363.0,9317,2638
+IC20250941,2025-03-10,C12738,Akureyri,Seasonal Spice Sampler,Email,1685,3,0.0,906.0,5961,1741
+IC20250313,2025-03-12,C12174,Keflavik,Seasonal Spice Sampler,Local Market,1645,4,0.057,803.0,7008,2330
+IC20250306,2025-03-13,C19514,Isafjordur,Arctic Herb Infusion Set,Organic Search,3337,1,0.0,1569.0,4906,1629
+IC20250377,2025-03-13,C19969,Reykjavik,Fermentation Jar + Lid,Facebook Ads,2063,2,0.08,592.0,4388,1698
+IC20250609,2025-03-13,C11157,Isafjordur,Handcrafted Wooden Spoon,Local Market,1234,2,0.092,1691.0,3932,1575
+IC20250766,2025-03-14,C10341,Akureyri,Arctic Herb Infusion Set,Local Market,3679,1,0.087,1087.0,4446,1400
+IC20250726,2025-03-15,C16607,Reykjavik,Handcrafted Wooden Spoon,Organic Search,1303,2,0.019,676.0,3232,1681
+IC20250466,2025-03-18,C19843,Egilsstadir,Smoky Sea Salt Pack,Instagram,2314,3,0.106,1350.0,7556,2816
+IC20250100,2025-03-18,C13373,Selfoss,Fermentation Jar + Lid,Organic Search,1836,4,0.039,699.0,7757,3394
+IC20250895,2025-03-19,C13611,Selfoss,Icelandic Mead Starter,Instagram,8117,1,0.081,721.0,8181,1977
+IC20250431,2025-03-19,C16997,Reykjavik,Handcrafted Wooden Spoon,Local Market,1429,1,0.078,686.0,2004,825
+IC20250314,2025-03-19,C19306,Egilsstadir,Nordic Sauerkraut Kit,Instagram,3845,1,0.064,1295.0,4894,1042
+IC20250936,2025-03-19,C11831,Selfoss,Fermentation Jar + Lid,Local Market,1919,1,0.086,791.0,2545,937
+IC20250793,2025-03-20,C15477,Egilsstadir,Icelandic Mead Starter,Facebook Ads,9059,1,0.108,1301.0,9382,2328
+IC20250046,2025-03-21,C14754,Reykjavik,Seasonal Spice Sampler,Instagram,1601,1,0.119,769.0,2179,563
+IC20250355,2025-03-22,C17791,Reykjavik,Fermentation Jar + Lid,Referral,2012,1,0.015,706.0,2688,1164
+IC20250019,2025-03-22,C18310,Akureyri,Smoky Sea Salt Pack,Instagram,2517,1,0.116,920.0,3145,1040
+IC20250487,2025-03-22,C16379,Reykjavik,Handcrafted Wooden Spoon,Instagram,1360,1,0.208,593.0,1670,560
+IC20250701,2025-03-24,C10916,Reykjavik,Nordic Sauerkraut Kit,Organic Search,4265,2,0.051,629.0,8724,2270
+IC20250614,2025-03-24,C19480,Egilsstadir,Wild Mushroom Ferment Kit,Organic Search,6274,3,0.041,1345.0,19395,4998
+IC20250184,2025-03-24,C14829,Reykjavik,Icelandic Mead Starter,Facebook Ads,9173,1,0.079,879.0,9327,2033
+IC20250846,2025-03-24,C17819,Isafjordur,Smoky Sea Salt Pack,Instagram,2439,1,0.11,1538.0,3709,1398
+IC20250322,2025-03-26,C18780,Reykjavik,Icelandic Mead Starter,Local Market,9054,1,0.083,862.0,9165,2118
+IC20250428,2025-03-26,C12445,Akureyri,Nordic Sauerkraut Kit,Organic Search,4067,3,0.0,912.0,13113,3833
+IC20250650,2025-03-27,C15168,Akureyri,Arctic Herb Infusion Set,Referral,3284,1,0.058,1024.0,4118,1166
+IC20250301,2025-03-29,C14907,Isafjordur,Smoky Sea Salt Pack,Facebook Ads,2720,1,0.143,1639.0,3970,1424
+IC20250423,2025-03-29,C13977,Isafjordur,Nordic Sauerkraut Kit,Organic Search,3394,1,0.0,0.0,3394,945
+IC20250629,2025-03-30,C10969,Reykjavik,Fermentation Jar + Lid,Facebook Ads,1985,1,0.205,736.0,2314,670
+IC20250639,2025-04-01,C14082,Reykjavik,Wild Mushroom Ferment Kit,Instagram,5986,1,0.073,603.0,6152,1588
+IC20250511,2025-04-03,C10932,Keflavik,Icelandic Mead Starter,Local Market,9136,2,0.085,813.0,17532,3331
+IC20250615,2025-04-03,C18877,Reykjavik,Smoky Sea Salt Pack,Facebook Ads,2048,1,0.053,679.0,2618,952
+IC20250152,2025-04-06,C16491,Keflavik,Seasonal Spice Sampler,Instagram,1596,2,0.125,797.0,3590,1018
+IC20250030,2025-04-07,C15187,Reykjavik,Nordic Sauerkraut Kit,Organic Search,4401,2,0.02,0.0,8626,2350
+IC20250685,2025-04-07,C19176,Egilsstadir,Smoky Sea Salt Pack,Instagram,2459,1,0.09,1381.0,3619,1203
+IC20250499,2025-04-07,C18585,Keflavik,Handcrafted Wooden Spoon,Referral,1237,2,0.129,898.0,3053,1225
+IC20250025,2025-04-07,C18707,Selfoss,Seasonal Spice Sampler,Instagram,1692,2,0.102,824.0,3863,1175
+IC20250877,2025-04-08,C17535,Egilsstadir,Fermentation Jar + Lid,Facebook Ads,1939,2,0.151,1312.0,4604,1706
+IC20250972,2025-04-08,C13516,Akureyri,Nordic Sauerkraut Kit,Facebook Ads,4022,1,0.095,991.0,4631,738
+IC20250575,2025-04-08,C13208,Selfoss,Arctic Herb Infusion Set,Instagram,3762,1,0.089,690.0,4117,1160
+IC20250051,2025-04-09,C13079,Egilsstadir,Nordic Sauerkraut Kit,Local Market,4110,1,0.008,1309.0,5386,1451
+IC20250725,2025-04-10,C13820,Reykjavik,Seasonal Spice Sampler,Facebook Ads,1673,3,0.144,779.0,5075,1361
+IC20250562,2025-04-11,C17117,Reykjavik,Seasonal Spice Sampler,Local Market,1771,1,0.14,0.0,1523,322
+IC20250383,2025-04-12,C14288,Selfoss,Nordic Sauerkraut Kit,Referral,4074,1,0.075,807.0,4575,1110
+IC20250982,2025-04-12,C12609,Selfoss,Arctic Herb Infusion Set,Facebook Ads,3389,1,0.045,731.0,3967,1206
+IC20250371,2025-04-13,C14433,Reykjavik,Handcrafted Wooden Spoon,Organic Search,1351,2,0.044,709.0,3292,1466
+IC20250327,2025-04-13,C17710,Keflavik,Handcrafted Wooden Spoon,Instagram,1265,3,0.105,813.0,4210,1814
+IC20250618,2025-04-16,C12553,Akureyri,Fermentation Jar + Lid,Email,1886,1,0.093,1030.0,2741,1069
+IC20250754,2025-04-18,C14790,Keflavik,Smoky Sea Salt Pack,Facebook Ads,2399,1,0.174,825.0,2807,851
+IC20250776,2025-04-18,C16271,Egilsstadir,Handcrafted Wooden Spoon,Organic Search,1206,2,0.031,1712.0,2086,-224
+IC20250718,2025-04-18,C10576,Egilsstadir,Icelandic Mead Starter,Organic Search,8895,2,0.04,1321.0,18399,4887
+IC20250112,2025-04-18,C11233,Selfoss,Icelandic Mead Starter,Organic Search,9226,1,0.035,853.0,9756,2926
+IC20250826,2025-04-19,C17864,Keflavik,Fermentation Jar + Lid,Local Market,1907,1,0.075,820.0,2584,1053
+IC20250269,2025-04-19,C16173,Egilsstadir,Fermentation Jar + Lid,Organic Search,2251,3,0.0,1441.0,8194,4319
+IC20250607,2025-04-20,C11985,Egilsstadir,Nordic Sauerkraut Kit,Facebook Ads,3664,1,0.059,1416.0,4864,1372
+IC20250606,2025-04-20,C11767,Egilsstadir,Smoky Sea Salt Pack,Organic Search,2620,2,0.047,1373.0,6367,2541
+IC20250058,2025-04-20,C18113,Akureyri,Nordic Sauerkraut Kit,Facebook Ads,3779,1,0.122,941.0,4259,743
+IC20250796,2025-04-21,C13301,Egilsstadir,Seasonal Spice Sampler,Facebook Ads,1716,2,0.064,1333.0,4545,1535
+IC20250879,2025-04-21,C17078,Isafjordur,Arctic Herb Infusion Set,Local Market,3764,1,0.092,1529.0,4947,1438
+IC20250501,2025-04-21,C19359,Egilsstadir,Fermentation Jar + Lid,Local Market,2076,1,0.078,1318.0,3232,1270
+IC20250938,2025-04-22,C15751,Isafjordur,Fermentation Jar + Lid,Local Market,1932,1,0.072,1533.0,1732,-286
+IC20250661,2025-04-22,C16189,Egilsstadir,Smoky Sea Salt Pack,Instagram,2442,1,0.102,1341.0,3534,1267
+IC20250969,2025-04-22,C11795,Reykjavik,Nordic Sauerkraut Kit,Organic Search,4010,1,0.029,625.0,4519,955
+IC20250504,2025-04-23,C14891,Egilsstadir,Seasonal Spice Sampler,Facebook Ads,1656,1,0.118,1444.0,2905,844
+IC20250109,2025-04-24,C10085,Reykjavik,Nordic Sauerkraut Kit,Organic Search,4355,1,0.035,651.0,4854,1364
+IC20250684,2025-04-24,C12661,Akureyri,Fermentation Jar + Lid,Local Market,1936,1,0.02,1189.0,3086,1239
+IC20250993,2025-04-24,C15427,Keflavik,Arctic Herb Infusion Set,Facebook Ads,3633,1,0.182,838.0,3810,490
+IC20250820,2025-04-25,C16371,Egilsstadir,Nordic Sauerkraut Kit,Instagram,4097,2,0.138,1387.0,8450,955
+IC20250903,2025-04-26,C14164,Selfoss,Arctic Herb Infusion Set,Local Market,3348,1,0.045,778.0,3975,1133
+IC20250687,2025-04-29,C13286,Reykjavik,Smoky Sea Salt Pack,Facebook Ads,2438,3,0.053,637.0,7563,3045
+IC20250348,2025-04-29,C17884,Reykjavik,Arctic Herb Infusion Set,Facebook Ads,3226,1,0.13,633.0,3440,764
+IC20250947,2025-04-29,C14011,Reykjavik,Nordic Sauerkraut Kit,Organic Search,3505,3,0.009,677.0,11097,3391
+IC20250087,2025-04-30,C11251,Reykjavik,Wild Mushroom Ferment Kit,Instagram,5692,1,0.092,720.0,5888,1449
+IC20250343,2025-04-30,C15075,Reykjavik,Seasonal Spice Sampler,Organic Search,1680,2,0.01,735.0,4061,1458
+IC20250584,2025-04-30,C12913,Keflavik,Arctic Herb Infusion Set,Instagram,3596,1,0.161,931.0,3948,880
+IC20250955,2025-04-30,C11434,Reykjavik,Fermentation Jar + Lid,Organic Search,1940,2,0.081,0.0,3566,1499
+IC20250825,2025-04-30,C10097,Keflavik,Nordic Sauerkraut Kit,Email,4235,1,0.052,855.0,4870,1000
+IC20250680,2025-05-01,C19716,Akureyri,Smoky Sea Salt Pack,Organic Search,2414,2,0.092,896.0,5280,1786
+IC20250006,2025-05-01,C12230,Akureyri,Smoky Sea Salt Pack,Referral,2490,2,0.083,1117.0,5684,1962
+IC20250980,2025-05-01,C19797,Reykjavik,Arctic Herb Infusion Set,Instagram,3618,1,0.101,608.0,3861,966
+IC20250948,2025-05-03,C17660,Reykjavik,Nordic Sauerkraut Kit,Instagram,3852,1,0.092,1113.0,4611,969
+IC20250881,2025-05-04,C19200,Reykjavik,Seasonal Spice Sampler,Facebook Ads,1777,2,0.255,888.0,3536,852
+IC20250900,2025-05-04,C10545,Egilsstadir,Nordic Sauerkraut Kit,Organic Search,3922,1,0.063,1419.0,5094,1246
+IC20250556,2025-05-04,C16412,Egilsstadir,Arctic Herb Infusion Set,Organic Search,3619,1,0.011,1325.0,4904,1447
+IC20250359,2025-05-07,C15640,Selfoss,Arctic Herb Infusion Set,Email,3235,2,0.052,780.0,6914,1993
+IC20250250,2025-05-07,C10393,Egilsstadir,Nordic Sauerkraut Kit,Instagram,4402,1,0.15,1348.0,5090,1045
+IC20250280,2025-05-07,C15933,Akureyri,Handcrafted Wooden Spoon,Organic Search,1287,1,0.018,957.0,2221,931
+IC20250171,2025-05-07,C16196,Akureyri,Smoky Sea Salt Pack,Email,2600,1,0.054,984.0,3444,1216
+IC20250582,2025-05-08,C18483,Isafjordur,Fermentation Jar + Lid,Local Market,1837,3,0.083,1855.0,6909,2734
+IC20250638,2025-05-08,C10507,Egilsstadir,Nordic Sauerkraut Kit,Facebook Ads,3513,1,0.076,1430.0,4676,1225
+IC20250155,2025-05-08,C16931,Keflavik,Arctic Herb Infusion Set,Local Market,3396,1,0.128,791.0,3752,816
+IC20250990,2025-05-11,C14809,Reykjavik,Nordic Sauerkraut Kit,Facebook Ads,3924,1,0.059,670.0,4362,843
+IC20250291,2025-05-12,C17353,Isafjordur,Seasonal Spice Sampler,Instagram,1650,1,0.108,1504.0,2976,900
+IC20250110,2025-05-13,C11812,Reykjavik,Fermentation Jar + Lid,Facebook Ads,1994,1,0.122,876.0,2627,929
+IC20250436,2025-05-13,C17000,Selfoss,Smoky Sea Salt Pack,Instagram,2448,1,0.098,810.0,3018,1014
+IC20250297,2025-05-14,C16309,Selfoss,Nordic Sauerkraut Kit,Referral,3936,1,0.126,888.0,4328,958
+IC20250310,2025-05-14,C12841,Isafjordur,Smoky Sea Salt Pack,Facebook Ads,2502,1,0.114,1612.0,3829,1272
+IC20250080,2025-05-14,C19907,Selfoss,Smoky Sea Salt Pack,Facebook Ads,2429,1,0.168,740.0,2761,680
+IC20250017,2025-05-14,C19640,Akureyri,Wild Mushroom Ferment Kit,Local Market,5744,2,0.07,934.0,11618,3381
+IC20250385,2025-05-15,C18465,Selfoss,Fermentation Jar + Lid,Organic Search,1944,1,0.006,761.0,2693,1131
+IC20250107,2025-05-15,C19933,Selfoss,Wild Mushroom Ferment Kit,Local Market,5759,2,0.048,875.0,11840,3283
+IC20250742,2025-05-17,C11415,Egilsstadir,Icelandic Mead Starter,Organic Search,8788,1,0.035,1431.0,9911,2531
+IC20250305,2025-05-18,C14150,Reykjavik,Fermentation Jar + Lid,Facebook Ads,1983,2,0.113,605.0,4123,1653
+IC20250894,2025-05-18,C19597,Egilsstadir,Handcrafted Wooden Spoon,Referral,1312,3,0.043,1477.0,5244,2278
+IC20250699,2025-05-18,C10420,Reykjavik,Fermentation Jar + Lid,Facebook Ads,2105,2,0.223,621.0,3892,1126
+IC20250770,2025-05-19,C15005,Isafjordur,Icelandic Mead Starter,Facebook Ads,10101,3,0.103,1642.0,28824,5805
+IC20250613,2025-05-20,C10427,Reykjavik,Fermentation Jar + Lid,Organic Search,1938,3,0.0,727.0,6541,2956
+IC20250736,2025-05-21,C10281,Reykjavik,Smoky Sea Salt Pack,Referral,2815,1,0.019,605.0,3367,1300
+IC20250271,2025-05-21,C10131,Reykjavik,Smoky Sea Salt Pack,Facebook Ads,2603,1,0.092,685.0,3049,1095
+IC20250675,2025-05-21,C16565,Egilsstadir,Handcrafted Wooden Spoon,Instagram,1336,2,0.115,1320.0,3685,1501
+IC20250007,2025-05-23,C19459,Reykjavik,Fermentation Jar + Lid,Instagram,1900,1,0.062,664.0,2446,908
+IC20250223,2025-05-25,C16311,Keflavik,Nordic Sauerkraut Kit,Organic Search,3825,1,0.0,1100.0,4925,1096
+IC20250690,2025-05-26,C16967,Reykjavik,Wild Mushroom Ferment Kit,Email,5885,1,0.029,777.0,6491,1949
+IC20250620,2025-05-26,C11033,Keflavik,Seasonal Spice Sampler,Email,1728,1,0.092,923.0,2492,753
+IC20250543,2025-05-26,C11182,Egilsstadir,Fermentation Jar + Lid,Referral,2054,3,0.066,1368.0,7123,3229
+IC20250420,2025-05-27,C19199,Selfoss,Arctic Herb Infusion Set,Local Market,3525,3,0.104,749.0,1401,-7120
+IC20250374,2025-05-27,C16792,Egilsstadir,Fermentation Jar + Lid,Facebook Ads,1992,4,0.092,1430.0,8665,3412
+IC20250273,2025-05-27,C14090,Reykjavik,Handcrafted Wooden Spoon,Referral,1228,3,0.086,770.0,4137,1724
+IC20250369,2025-05-29,C11962,Egilsstadir,Wild Mushroom Ferment Kit,Local Market,6084,1,0.104,1410.0,6861,1720
+IC20250414,2025-05-30,C12381,Isafjordur,Arctic Herb Infusion Set,Local Market,3282,1,0.074,1590.0,4629,1299
+IC20250870,2025-06-01,C17165,Keflavik,Wild Mushroom Ferment Kit,Instagram,5685,1,0.127,791.0,5754,1110
+IC20250456,2025-06-02,C11359,Reykjavik,Smoky Sea Salt Pack,Instagram,2650,1,0.021,764.0,3358,1226
+IC20250182,2025-06-04,C16046,Akureyri,Nordic Sauerkraut Kit,Local Market,4131,1,0.051,893.0,4813,1197
+IC20250278,2025-06-04,C18666,Reykjavik,Icelandic Mead Starter,Organic Search,9379,1,0.012,1071.0,10337,2962
+IC20250380,2025-06-05,C17117,Reykjavik,Fermentation Jar + Lid,Organic Search,2038,1,0.024,951.0,2940,1186
+IC20250985,2025-06-05,C11448,Reykjavik,Nordic Sauerkraut Kit,Facebook Ads,3861,1,0.067,898.0,4500,1134
+IC20250083,2025-06-06,C16546,Reykjavik,Arctic Herb Infusion Set,Organic Search,3552,1,0.028,694.0,4147,1274
+IC20250773,2025-06-07,C19331,Reykjavik,Seasonal Spice Sampler,Organic Search,1631,3,0.017,648.0,5458,2224
+IC20250239,2025-06-07,C17384,Reykjavik,Arctic Herb Infusion Set,Facebook Ads,3515,1,0.059,634.0,3942,1045
+IC20250481,2025-06-07,C12654,Reykjavik,Wild Mushroom Ferment Kit,Organic Search,6427,1,0.029,616.0,6857,1628
+IC20250920,2025-06-08,C14342,Akureyri,Wild Mushroom Ferment Kit,Organic Search,5954,2,0.01,902.0,12691,3161
+IC20250205,2025-06-08,C15364,Selfoss,Smoky Sea Salt Pack,Organic Search,2734,1,0.071,707.0,3247,1206
+IC20250653,2025-06-08,C16131,Keflavik,Fermentation Jar + Lid,Organic Search,1967,1,0.042,921.0,2805,1050
+IC20250324,2025-06-11,C16118,Reykjavik,Smoky Sea Salt Pack,Referral,2429,1,0.072,665.0,2919,1094
+IC20250658,2025-06-12,C16255,Reykjavik,Nordic Sauerkraut Kit,Facebook Ads,4024,1,0.082,609.0,4303,939
+IC20250090,2025-06-12,C17936,Selfoss,Arctic Herb Infusion Set,Instagram,3233,1,0.09,853.0,3795,950
+IC20250647,2025-06-13,C17533,Egilsstadir,Fermentation Jar + Lid,Local Market,2010,1,0.025,1377.0,3337,1332
+IC20250528,2025-06-13,C14607,Reykjavik,Nordic Sauerkraut Kit,Facebook Ads,4132,1,0.131,843.0,4434,762
+IC20250926,2025-06-16,C11397,Akureyri,Fermentation Jar + Lid,Referral,1771,1,0.006,1065.0,2825,1163
+IC20250740,2025-06-17,C15595,Reykjavik,Arctic Herb Infusion Set,Organic Search,3968,1,0.0,928.0,4896,1463
+IC20250536,2025-06-18,C15882,Reykjavik,Fermentation Jar + Lid,Local Market,1891,3,0.115,686.0,5707,2356
+IC20250939,2025-06-18,C14964,Akureyri,Icelandic Mead Starter,Organic Search,9311,1,0.022,932.0,10038,2903
+IC20250743,2025-06-19,C15568,Reykjavik,Wild Mushroom Ferment Kit,Local Market,6494,1,0.074,747.0,6760,1678
+IC20250376,2025-06-21,C13367,Reykjavik,Seasonal Spice Sampler,Local Market,1525,3,0.082,691.0,4891,1633
+IC20250830,2025-06-22,C10528,Keflavik,Wild Mushroom Ferment Kit,Instagram,5442,2,0.083,987.0,10968,2381
+IC20250963,2025-06-22,C11490,Reykjavik,Nordic Sauerkraut Kit,Organic Search,3735,1,0.0,694.0,4429,1199
+IC20250829,2025-06-24,C11979,Isafjordur,Wild Mushroom Ferment Kit,Local Market,5913,1,0.038,1605.0,7293,2304
+IC20250678,2025-06-24,C17968,Reykjavik,Arctic Herb Infusion Set,Instagram,3964,1,0.056,738.0,4480,1242
+IC20250455,2025-06-24,C17702,Keflavik,Smoky Sea Salt Pack,Organic Search,2410,1,0.0,834.0,3244,1288
+IC20250081,2025-06-25,C12456,Keflavik,Smoky Sea Salt Pack,Facebook Ads,2473,1,0.108,969.0,3175,1049
+IC20250264,2025-06-25,C18296,Reykjavik,Nordic Sauerkraut Kit,Local Market,3926,1,0.106,714.0,4224,543
+IC20250521,2025-06-25,C10317,Egilsstadir,Smoky Sea Salt Pack,Organic Search,2454,2,0.018,1515.0,6335,2669
+IC20250610,2025-06-25,C19979,Selfoss,Smoky Sea Salt Pack,Instagram,2568,2,0.16,706.0,1282,-2148
+IC20250596,2025-06-27,C17633,Egilsstadir,Smoky Sea Salt Pack,Instagram,2625,1,0.126,1475.0,3769,1180
+IC20250370,2025-06-27,C14609,Akureyri,Wild Mushroom Ferment Kit,Email,5929,2,0.087,929.0,11755,3045
+IC20250386,2025-06-29,C17020,Egilsstadir,Fermentation Jar + Lid,Facebook Ads,2112,2,0.126,1547.0,5239,1928
+IC20250135,2025-07-01,C16244,Egilsstadir,Fermentation Jar + Lid,Email,1894,1,0.077,1355.0,3103,1173
+IC20250375,2025-07-01,C17192,Akureyri,Smoky Sea Salt Pack,Instagram,2547,1,0.154,1327.0,3482,1174
+IC20250689,2025-07-01,C15807,Reykjavik,Fermentation Jar + Lid,Organic Search,1975,3,0.018,596.0,6414,2843
+IC20250746,2025-07-02,C17447,Isafjordur,Fermentation Jar + Lid,Instagram,1998,1,0.136,1550.0,3276,1099
+IC20250534,2025-07-02,C19951,Egilsstadir,Wild Mushroom Ferment Kit,Instagram,5966,1,0.101,1293.0,6656,1723
+IC20250541,2025-07-03,C19960,Reykjavik,Smoky Sea Salt Pack,Organic Search,2477,1,0.0,889.0,3366,1195
+IC20250665,2025-07-04,C14991,Reykjavik,Arctic Herb Infusion Set,Instagram,3402,2,0.109,612.0,6674,1669
+IC20250063,2025-07-04,C10713,Akureyri,Nordic Sauerkraut Kit,Organic Search,3945,1,0.065,960.0,4649,1141
+IC20250626,2025-07-06,C12242,Selfoss,Nordic Sauerkraut Kit,Email,3865,1,0.028,728.0,4485,1007
+IC20250411,2025-07-07,C16640,Reykjavik,Handcrafted Wooden Spoon,Email,1313,2,0.098,727.0,3096,1355
+IC20250399,2025-07-08,C15185,Selfoss,Fermentation Jar + Lid,Instagram,1895,1,0.222,769.0,2243,739
+IC20250896,2025-07-08,C12914,Egilsstadir,Fermentation Jar + Lid,Facebook Ads,2144,1,0.117,1311.0,3204,1231
+IC20250093,2025-07-08,C11726,Reykjavik,Arctic Herb Infusion Set,Referral,3356,1,0.019,688.0,3980,1141
+IC20250761,2025-07-10,C18080,Reykjavik,Fermentation Jar + Lid,Email,1768,2,0.112,656.0,3796,1638
+IC20250834,2025-07-10,C14179,Akureyri,Smoky Sea Salt Pack,Organic Search,2457,2,0.0,929.0,5843,2298
+IC20250527,2025-07-10,C18006,Keflavik,Nordic Sauerkraut Kit,Email,3985,1,0.102,855.0,4434,980
+IC20250841,2025-07-10,C17562,Reykjavik,Nordic Sauerkraut Kit,Organic Search,3848,1,0.001,601.0,4445,1214
+IC20250601,2025-07-11,C14742,Akureyri,Fermentation Jar + Lid,Email,1957,1,0.06,906.0,2746,1039
+IC20250354,2025-07-11,C17463,Reykjavik,Smoky Sea Salt Pack,Instagram,2309,1,0.073,592.0,2732,982
+IC20250797,2025-07-12,C12593,Selfoss,Seasonal Spice Sampler,Facebook Ads,1762,2,0.124,736.0,3823,1151
+IC20250202,2025-07-14,C18351,Reykjavik,Icelandic Mead Starter,Instagram,8681,1,0.056,690.0,8885,2185
+IC20250391,2025-07-14,C16937,Egilsstadir,Arctic Herb Infusion Set,Organic Search,3156,1,0.016,1408.0,4514,1355
+IC20250450,2025-07-14,C16682,Reykjavik,Wild Mushroom Ferment Kit,Organic Search,5968,1,0.045,627.0,6326,1680
+IC20250696,2025-07-14,C13566,Selfoss,Fermentation Jar + Lid,Organic Search,2131,2,0.058,717.0,4732,2048
+IC20250446,2025-07-15,C15214,Reykjavik,Fermentation Jar + Lid,Organic Search,1804,1,0.0,694.0,2498,1021
+IC20250957,2025-07-15,C14808,Reykjavik,Nordic Sauerkraut Kit,Email,4230,2,0.097,612.0,8251,1303
+IC20250891,2025-07-15,C18730,Isafjordur,Handcrafted Wooden Spoon,Email,1273,1,0.057,1562.0,2762,1092
+IC20250865,2025-07-15,C16102,Reykjavik,Arctic Herb Infusion Set,Facebook Ads,3489,1,0.145,642.0,3625,699
+IC20250243,2025-07-16,C15554,Akureyri,Nordic Sauerkraut Kit,Local Market,3978,1,0.1,907.0,4487,855
+IC20250899,2025-07-16,C14732,Akureyri,Nordic Sauerkraut Kit,Facebook Ads,3593,1,0.134,0.0,3112,347
+IC20250693,2025-07-17,C14895,Reykjavik,Nordic Sauerkraut Kit,Facebook Ads,3640,1,0.14,615.0,3745,528
+IC20250505,2025-07-17,C19694,Reykjavik,Smoky Sea Salt Pack,Facebook Ads,2442,1,0.141,610.0,2708,936
+IC20250672,2025-07-17,C12824,Isafjordur,Wild Mushroom Ferment Kit,Referral,5948,1,0.101,1675.0,7022,2108
+IC20250055,2025-07-18,C12621,Egilsstadir,Fermentation Jar + Lid,Organic Search,2004,1,0.02,1366.0,3330,1376
+IC20250944,2025-07-19,C17909,Reykjavik,Seasonal Spice Sampler,Instagram,1855,2,0.123,593.0,3847,1171
+IC20250412,2025-07-19,C17479,Akureyri,Nordic Sauerkraut Kit,Local Market,4215,1,0.098,0.0,3802,654
+IC20250755,2025-07-20,C10111,Reykjavik,Fermentation Jar + Lid,Organic Search,1956,2,0.064,601.0,4263,1948
+IC20250194,2025-07-21,C17388,Selfoss,Nordic Sauerkraut Kit,Organic Search,4259,1,0.032,695.0,4818,1134
+IC20250802,2025-07-21,C14783,Egilsstadir,Seasonal Spice Sampler,Facebook Ads,1609,2,0.114,1329.0,4180,1249
+IC20250919,2025-07-21,C17498,Keflavik,Arctic Herb Infusion Set,Facebook Ads,3372,1,0.093,864.0,3922,1073
+IC20250085,2025-07-23,C14228,Reykjavik,Handcrafted Wooden Spoon,Referral,1219,1,0.063,713.0,1855,739
+IC20250260,2025-07-23,C10239,Keflavik,Nordic Sauerkraut Kit,Facebook Ads,3773,1,0.23,1061.0,3966,361
+IC20250484,2025-07-23,C13995,Selfoss,Arctic Herb Infusion Set,Email,3137,1,0.096,1145.0,3981,1069
+IC20250392,2025-07-24,C16598,Reykjavik,Arctic Herb Infusion Set,Instagram,3444,1,0.067,628.0,3841,1096
+IC20250674,2025-07-24,C18396,Keflavik,Wild Mushroom Ferment Kit,Instagram,6054,1,0.101,978.0,6421,1598
+IC20250645,2025-07-24,C19855,Keflavik,Wild Mushroom Ferment Kit,Instagram,5576,1,0.088,941.0,6026,1451
+IC20250259,2025-07-24,C13394,Keflavik,Seasonal Spice Sampler,Email,1774,3,0.029,848.0,6016,2166
+IC20250953,2025-07-25,C13424,Reykjavik,Nordic Sauerkraut Kit,Organic Search,3826,1,0.028,669.0,4388,1001
+IC20250028,2025-07-26,C11497,Reykjavik,Smoky Sea Salt Pack,Facebook Ads,2516,1,0.15,0.0,2139,595
+IC20250751,2025-07-26,C19694,Akureyri,Smoky Sea Salt Pack,Instagram,2701,1,0.074,913.0,3414,1287
+IC20250052,2025-07-27,C12114,Keflavik,Nordic Sauerkraut Kit,Organic Search,4105,1,0.015,944.0,4987,1292
+IC20250480,2025-07-29,C12614,Reykjavik,Icelandic Mead Starter,Referral,8931,1,0.032,699.0,9344,2398
+IC20250831,2025-07-30,C15597,Reykjavik,Arctic Herb Infusion Set,Email,3806,1,0.009,729.0,4501,1523
+IC20250408,2025-07-31,C16236,Reykjavik,Handcrafted Wooden Spoon,Facebook Ads,1348,4,0.101,640.0,5487,2416
+IC20250583,2025-08-01,C11120,Egilsstadir,Smoky Sea Salt Pack,Organic Search,2444,1,0.068,1398.0,3676,1380
+IC20250270,2025-08-01,C19145,Isafjordur,Nordic Sauerkraut Kit,Instagram,3950,1,0.253,1503.0,4454,512
+IC20250065,2025-08-01,C17694,Akureyri,Fermentation Jar + Lid,Referral,2090,1,0.045,952.0,2948,1200
+IC20250197,2025-08-02,C19475,Reykjavik,Smoky Sea Salt Pack,Facebook Ads,2544,1,0.084,764.0,3094,1020
+IC20250142,2025-08-03,C19720,Egilsstadir,Icelandic Mead Starter,Instagram,8454,2,0.059,1310.0,17220,3834
+IC20250011,2025-08-04,C18976,Isafjordur,Arctic Herb Infusion Set,Instagram,3588,1,0.088,1512.0,4784,1515
+IC20250889,2025-08-05,C14377,Isafjordur,Nordic Sauerkraut Kit,Local Market,3837,1,0.016,1512.0,5288,1467
+IC20250048,2025-08-05,C15464,Egilsstadir,Nordic Sauerkraut Kit,Instagram,4085,1,0.124,1292.0,4870,951
+IC20250245,2025-08-06,C13775,Akureyri,Fermentation Jar + Lid,Organic Search,2097,3,0.049,957.0,6940,3225
+IC20250285,2025-08-06,C11788,Reykjavik,Nordic Sauerkraut Kit,Referral,3774,1,0.073,591.0,4089,1030
+IC20250108,2025-08-06,C12514,Reykjavik,Smoky Sea Salt Pack,Organic Search,2561,2,0.016,809.0,5849,2395
+IC20250337,2025-08-06,C16674,Keflavik,Arctic Herb Infusion Set,Organic Search,3555,1,0.032,819.0,4260,1158
+IC20250535,2025-08-07,C11156,Reykjavik,Arctic Herb Infusion Set,Organic Search,3672,1,0.006,772.0,4422,1374
+IC20250175,2025-08-07,C19457,Keflavik,Wild Mushroom Ferment Kit,Organic Search,6414,1,0.033,954.0,7156,2472
+IC20250229,2025-08-07,C18159,Akureyri,Smoky Sea Salt Pack,Local Market,2314,1,0.096,916.0,3008,993
+IC20250663,2025-08-07,C13817,Akureyri,Smoky Sea Salt Pack,Instagram,2539,1,0.228,1164.0,3124,935
+IC20250483,2025-08-07,C17063,Reykjavik,Wild Mushroom Ferment Kit,Organic Search,6322,3,0.043,644.0,18794,3939
+IC20250715,2025-08-08,C10196,Reykjavik,Nordic Sauerkraut Kit,Email,3856,1,0.023,590.0,4357,935
+IC20250160,2025-08-08,C18946,Reykjavik,Nordic Sauerkraut Kit,Organic Search,3725,1,0.041,639.0,4211,1065
+IC20250005,2025-08-08,C10501,Keflavik,Arctic Herb Infusion Set,Organic Search,3461,1,0.02,933.0,4325,1306
+IC20250873,2025-08-08,C18612,Akureyri,Fermentation Jar + Lid,Email,1905,1,0.077,0.0,1758,653
+IC20250937,2025-08-09,C15481,Reykjavik,Fermentation Jar + Lid,Referral,2197,2,0.025,656.0,4940,2110
+IC20250255,2025-08-10,C17764,Egilsstadir,Fermentation Jar + Lid,Local Market,2037,1,0.11,1621.0,3434,1391
+IC20250302,2025-08-10,C17012,Reykjavik,Smoky Sea Salt Pack,Organic Search,2307,1,0.042,667.0,2877,1049
+IC20250096,2025-08-11,C17800,Akureyri,Smoky Sea Salt Pack,Facebook Ads,2526,2,0.114,911.0,5387,1805
+IC20250258,2025-08-11,C14960,Reykjavik,Icelandic Mead Starter,Referral,9175,1,0.045,618.0,9380,2633
+IC20250801,2025-08-11,C19948,Selfoss,Icelandic Mead Starter,Facebook Ads,9609,1,0.106,828.0,9418,2320
+IC20250173,2025-08-11,C13834,Akureyri,Icelandic Mead Starter,Facebook Ads,9564,2,0.116,949.0,17858,2759
+IC20250568,2025-08-11,C12841,Egilsstadir,Nordic Sauerkraut Kit,Local Market,4130,1,0.068,1814.0,5663,1340
+IC20250858,2025-08-12,C19007,Keflavik,Arctic Herb Infusion Set,Organic Search,3205,1,0.042,820.0,3890,998
+IC20250520,2025-08-12,C12334,Reykjavik,Nordic Sauerkraut Kit,Instagram,4287,2,0.064,743.0,8768,2402
+IC20250519,2025-08-14,C12005,Keflavik,Seasonal Spice Sampler,Organic Search,1842,1,0.021,991.0,2794,912
+IC20250050,2025-08-15,C13510,Reykjavik,Fermentation Jar + Lid,Facebook Ads,1993,1,0.105,598.0,2382,871
+IC20250824,2025-08-15,C17583,Reykjavik,Smoky Sea Salt Pack,Instagram,2609,2,0.082,594.0,5384,1966
+IC20250068,2025-08-15,C13876,Isafjordur,Arctic Herb Infusion Set,Facebook Ads,3277,1,0.161,1571.0,4320,1061
+IC20250265,2025-08-16,C13088,Akureyri,Handcrafted Wooden Spoon,Facebook Ads,1173,1,0.132,940.0,1958,766
+IC20250286,2025-08-17,C14285,Egilsstadir,Arctic Herb Infusion Set,Organic Search,3191,1,0.032,0.0,3089,900
+IC20250410,2025-08-18,C16499,Reykjavik,Wild Mushroom Ferment Kit,Local Market,6067,2,0.03,674.0,12444,3647
+IC20250395,2025-08-20,C13582,Reykjavik,Fermentation Jar + Lid,Facebook Ads,2116,1,0.168,824.0,2585,840
+IC20250062,2025-08-21,C16165,Keflavik,Smoky Sea Salt Pack,Email,2480,1,0.077,904.0,3193,1257
+IC20250232,2025-08-22,C19640,Reykjavik,Fermentation Jar + Lid,Local Market,1872,1,0.075,836.0,2568,937
+IC20250225,2025-08-22,C11148,Reykjavik,Nordic Sauerkraut Kit,Organic Search,3802,1,0.022,768.0,4486,1036
+IC20250403,2025-08-22,C12361,Isafjordur,Handcrafted Wooden Spoon,Referral,1255,2,0.061,1502.0,3859,1692
+IC20250263,2025-08-22,C19571,Reykjavik,Wild Mushroom Ferment Kit,Local Market,5851,2,0.074,608.0,11444,2772
+IC20250482,2025-08-23,C18340,Akureyri,Arctic Herb Infusion Set,Organic Search,3639,1,0.051,1018.0,4471,1117
+IC20250187,2025-08-23,C11816,Reykjavik,Nordic Sauerkraut Kit,Organic Search,4003,2,0.003,629.0,8611,2578
+IC20250387,2025-08-24,C15455,Akureyri,Smoky Sea Salt Pack,Organic Search,2685,1,0.101,1186.0,3600,1167
+IC20250144,2025-08-24,C17032,Keflavik,Nordic Sauerkraut Kit,Local Market,4183,2,0.068,858.0,8655,1744
+IC20250790,2025-08-24,C15473,Egilsstadir,Arctic Herb Infusion Set,Facebook Ads,3382,1,0.126,1491.0,4447,1480
+IC20250935,2025-08-25,C14633,Keflavik,Nordic Sauerkraut Kit,Instagram,4107,1,0.113,887.0,4530,938
+IC20250868,2025-08-26,C19789,Reykjavik,Fermentation Jar + Lid,Referral,1954,2,0.005,614.0,4502,1997
+IC20250592,2025-08-28,C17825,Reykjavik,Fermentation Jar + Lid,Instagram,1815,1,0.048,645.0,2373,886
+IC20250188,2025-08-28,C11258,Keflavik,Arctic Herb Infusion Set,Facebook Ads,3671,1,0.132,947.0,4133,1106
+IC20250367,2025-08-28,C10103,Reykjavik,Arctic Herb Infusion Set,Organic Search,3663,1,0.0,616.0,4279,1219

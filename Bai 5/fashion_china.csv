@@ -1,0 +1,1001 @@
+﻿Customer,Date,Branch,Category,Product,Quantity,UnitPrice,TotalPrice,Payment,LoyaltyLevel,Color,Size,Discount,Returned,Shipping,Rating,CouponCode,SalesPerson,PhoneNumber,Email
+Zhang Lei,2023-02-18,Chengdu,Accessories,Dress,5.0,N/A,,WeChat Pay,Gold,Red,S,5.0,No,Overnight,5.0,,Alice,+86-13911112222,
+Yang Qiang,2023-09-17,Chengdu,Shoes,Dress,3.0,300,900.0,Credit Card,Gold,Blue,One Size,,,Overnight,2.0,NEWYEAR2023,Alice,+86-13911112222,wrong_format
+Yang Wei,2023-11-04,Chengdu,Men,Handbag,3.0,100,300.0,WeChat Pay,Gold,Black,S,10.0,,Express,1.0,SALE50,Charlie,+86-13911112222,
+Wang Lei,2023-10-25,Shenzhen,Men,Shorts,1.0,300,300.0,Credit Card,Gold,Blue,One Size,,Yes,Overnight,2.0,SALE50,Eva,+86-13911112222,wrong_format
+Wu Wei,2023-06-05,Guangzhou,Women,T-Shirt,,300,,WeChat Pay,Platinum,Green,One Size,15.0,Yes,Overnight,,NEWYEAR2023,Bob,,
+Zhou Fang,2023-08-07,Guangzhou,Accessories,Jeans,5.0,N/A,,WeChat Pay,Silver,Blue,L,,No,Express,5.0,NEWYEAR2023,Bob,INVALID,wrong_format
+Zhou Ming,2023-06-02,Shanghai,Shoes,Jacket,,500,,Cash,Gold,,One Size,5.0,Yes,Standard,1.0,SALE50,Bob,INVALID,zhouming@example.com
+Wang Jun,2023-11-06,Shanghai,Women,Suit,5.0,50,250.0,WeChat Pay,Silver,Blue,One Size,,,,5.0,SALE50,Bob,+86-13800000000,
+Huang Fang,2023-12-10,Shanghai,Women,Handbag,1.0,200,200.0,Cash,Silver,White,L,,,,2.0,,Bob,,huangfang@example.com
+Liu Lei,2023-11-08,Shanghai,Shoes,Belt,2.0,50,100.0,WeChat Pay,Platinum,Black,L,,,Express,,SALE50,Charlie,,
+Yang Hua,2023-06-14,Shanghai,Shoes,Sneakers,5.0,N/A,,Alipay,Platinum,Red,XL,5.0,No,Overnight,3.0,NEWYEAR2023,Alice,+86-13800000000,wrong_format
+Huang Yun,2023-06-22,Chengdu,Men,Shorts,,N/A,,Alipay,Silver,White,XL,0.0,Yes,Overnight,4.0,SALE50,David,,huangyun@example.com
+Zhao Wei,2023-02-17,Shanghai,Women,Blouse,2.0,100,200.0,Cash,,White,L,,,Express,5.0,NEWYEAR2023,Charlie,+86-13800000000,zhaowei@example.com
+Chen Hua,2023-04-20,Chengdu,Accessories,Suit,1.0,N/A,,Credit Card,Platinum,,L,5.0,No,Express,,,Eva,,chenhua@example.com
+Zhou Jun,2023-08-10,Guangzhou,Women,Hat,,200,,WeChat Pay,Gold,Blue,XL,0.0,,,2.0,,Bob,+86-13911112222,zhoujun@example.com
+Huang Qiang,2023-06-02,Chengdu,Women,Handbag,2.0,100,200.0,Cash,,Red,M,15.0,No,Overnight,2.0,SALE50,Bob,,wrong_format
+Zhao Xia,2023-06-26,Shenzhen,Accessories,Coat,3.0,100,300.0,Cash,Platinum,Blue,One Size,0.0,,Express,2.0,,Eva,,wrong_format
+Zhou Tao,2023-02-08,Shenzhen,Men,Sneakers,3.0,100,300.0,Credit Card,Silver,White,One Size,0.0,No,Overnight,2.0,,Eva,+86-13911112222,zhoutao@example.com
+Yang Tao,2023-08-19,Beijing,Shoes,Dress,2.0,N/A,,Cash,Silver,Red,XL,10.0,No,Standard,3.0,SALE50,Eva,+86-13911112222,
+Yang Tao,2023-04-26,Beijing,Men,Coat,2.0,300,600.0,Credit Card,Silver,Black,S,10.0,,Express,,,Bob,,yangtao@example.com
+Yang Tao,2023-10-17,Shanghai,Shoes,Socks,5.0,500,2500.0,WeChat Pay,,Blue,One Size,,No,Overnight,5.0,NEWYEAR2023,Alice,,wrong_format
+Huang Lei,2023-08-28,Beijing,Shoes,Jeans,1.0,300,300.0,Cash,Platinum,Green,M,10.0,,Overnight,2.0,SALE50,Eva,INVALID,wrong_format
+Wang Wei,2023-03-19,Chengdu,Accessories,Skirt,1.0,50,50.0,Cash,Platinum,Red,S,5.0,,Express,3.0,,Charlie,INVALID,wrong_format
+Liu Qiang,2023-12-05,Guangzhou,Accessories,Shorts,,N/A,,Alipay,,Blue,XL,,,Express,5.0,,David,+86-13800000000,liuqiang@example.com
+Yang Wei,2023-09-09,Guangzhou,Accessories,Jeans,5.0,100,500.0,Cash,Silver,,XL,15.0,No,Express,2.0,NEWYEAR2023,Bob,INVALID,yangwei@example.com
+Zhang Wei,2023-01-26,Chengdu,Shoes,Scarf,1.0,200,200.0,Cash,Silver,Blue,S,5.0,No,,5.0,,David,INVALID,zhangwei@example.com
+Wang Jun,2023-02-19,Guangzhou,Kids,Sweater,1.0,100,100.0,Alipay,Silver,Green,L,0.0,Yes,,3.0,NEWYEAR2023,David,,
+Yang Hua,2023-04-13,Shanghai,Men,Shorts,5.0,200,1000.0,Alipay,Silver,Red,L,15.0,,Express,5.0,SALE50,Alice,+86-13800000000,wrong_format
+Chen Tao,2023-06-30,Guangzhou,Shoes,Sneakers,2.0,50,100.0,Credit Card,,Black,One Size,10.0,,Standard,,NEWYEAR2023,Alice,INVALID,
+Zhang Yun,2023-07-20,Guangzhou,Women,Jeans,,300,,Cash,,Red,One Size,15.0,No,Standard,1.0,NEWYEAR2023,Charlie,,wrong_format
+Wu Ming,2023-01-13,Shanghai,Women,Sweater,3.0,N/A,,Credit Card,,Red,One Size,5.0,Yes,,1.0,,Charlie,+86-13800000000,wuming@example.com
+Huang Wei,2023-02-22,Shenzhen,Kids,Shorts,,500,,WeChat Pay,,,M,5.0,No,,1.0,,Charlie,+86-13800000000,wrong_format
+Zhang Qiang,2023-03-11,Guangzhou,Accessories,Skirt,2.0,200,400.0,WeChat Pay,Platinum,,One Size,10.0,,Express,5.0,SALE50,David,,zhangqiang@example.com
+Huang Hua,2023-06-09,Guangzhou,Kids,Belt,,500,,Credit Card,Platinum,White,XL,15.0,,,,,Charlie,INVALID,huanghua@example.com
+Chen Wei,2023-06-10,Guangzhou,Accessories,Blouse,,500,,Alipay,Gold,Blue,M,5.0,No,,4.0,SALE50,David,,chenwei@example.com
+Huang Qiang,2023-03-03,Shanghai,Shoes,Skirt,1.0,100,100.0,Credit Card,,Green,S,15.0,No,Standard,4.0,SALE50,Bob,+86-13911112222,huangqiang@example.com
+Zhang Tao,2023-05-24,Shenzhen,Women,Shorts,1.0,200,200.0,WeChat Pay,Gold,Red,XL,0.0,Yes,,3.0,,Charlie,+86-13911112222,
+Huang Xia,2023-04-21,Chengdu,Shoes,Belt,,500,,Alipay,Silver,White,One Size,5.0,Yes,Overnight,4.0,NEWYEAR2023,Charlie,+86-13911112222,
+Li Hua,2023-09-14,Chengdu,Men,Skirt,2.0,300,600.0,WeChat Pay,Gold,Red,One Size,,Yes,,3.0,NEWYEAR2023,Alice,+86-13800000000,lihua@example.com
+Liu Ming,2023-02-13,Guangzhou,Accessories,Dress,5.0,300,1500.0,Credit Card,Platinum,Red,One Size,5.0,Yes,Overnight,2.0,SALE50,Eva,+86-13800000000,wrong_format
+Wang Qiang,2023-01-27,Shenzhen,Kids,Belt,3.0,500,1500.0,Cash,Silver,Blue,L,0.0,No,Overnight,3.0,SALE50,Bob,INVALID,wangqiang@example.com
+Liu Ming,2023-01-22,Shanghai,Men,Jacket,,N/A,,Alipay,,Black,M,,,Standard,2.0,NEWYEAR2023,Alice,+86-13911112222,
+Zhao Lei,2023-04-21,Beijing,Shoes,Scarf,1.0,50,50.0,Cash,,,One Size,10.0,Yes,Express,2.0,,Alice,INVALID,
+Zhang Hua,2023-01-06,Shenzhen,Men,Jacket,3.0,200,600.0,Alipay,Silver,White,M,,,Standard,2.0,NEWYEAR2023,David,+86-13911112222,zhanghua@example.com
+Liu Hua,2023-01-20,Shanghai,Men,Skirt,,300,,Cash,Gold,Blue,XL,15.0,,Express,3.0,SALE50,David,,wrong_format
+Wu Ming,2023-06-15,Guangzhou,Men,Sweater,3.0,300,900.0,Alipay,,Blue,L,0.0,No,Overnight,4.0,NEWYEAR2023,Eva,+86-13911112222,wuming@example.com
+Yang Ming,2023-09-18,Shanghai,Accessories,Jeans,,200,,Credit Card,,,S,0.0,Yes,Overnight,1.0,NEWYEAR2023,David,+86-13800000000,yangming@example.com
+Wang Xia,2023-12-26,Shanghai,Accessories,Jeans,1.0,200,200.0,Alipay,Platinum,Red,L,0.0,Yes,,4.0,SALE50,Charlie,,
+Wang Jun,2023-08-08,Chengdu,Shoes,Shorts,3.0,500,1500.0,Alipay,Silver,Blue,One Size,15.0,No,Overnight,2.0,SALE50,Charlie,+86-13800000000,wangjun@example.com
+Liu Qiang,2023-01-25,Shenzhen,Kids,Handbag,2.0,50,100.0,Credit Card,Platinum,Green,One Size,,,Standard,5.0,,Eva,+86-13800000000,liuqiang@example.com
+Wu Fang,2023-11-24,Beijing,Kids,Shorts,2.0,50,100.0,Alipay,,Red,M,0.0,,Standard,4.0,,Eva,+86-13911112222,
+Yang Fang,2023-03-26,Shenzhen,Kids,Sweater,1.0,200,200.0,Alipay,Platinum,White,M,10.0,,Express,,,Charlie,,wrong_format
+Huang Yun,2023-10-01,Beijing,Accessories,Sweater,5.0,300,1500.0,Alipay,Silver,,One Size,5.0,No,Standard,2.0,,David,+86-13911112222,huangyun@example.com
+Chen Tao,2023-09-21,Shanghai,Shoes,Socks,5.0,N/A,,WeChat Pay,Gold,Red,M,5.0,,,,SALE50,Bob,INVALID,
+Zhang Tao,2023-06-29,Beijing,Men,Scarf,2.0,500,1000.0,Cash,Gold,,S,10.0,No,Express,4.0,SALE50,David,,wrong_format
+Huang Lei,2023-01-28,Chengdu,Accessories,Coat,,100,,WeChat Pay,Gold,Blue,M,0.0,No,Overnight,3.0,NEWYEAR2023,Eva,,huanglei@example.com
+Chen Wei,2023-02-03,Chengdu,Accessories,Jeans,1.0,100,100.0,Alipay,Gold,Red,S,0.0,Yes,Express,4.0,NEWYEAR2023,Eva,+86-13800000000,
+Wu Xia,2023-04-16,Shanghai,Accessories,Belt,5.0,100,500.0,WeChat Pay,Gold,Red,L,,No,Overnight,1.0,SALE50,David,INVALID,wrong_format
+Wu Wei,2023-05-02,Guangzhou,Kids,Skirt,2.0,N/A,,Alipay,Gold,Red,S,0.0,Yes,Express,2.0,SALE50,Alice,,wrong_format
+Yang Lei,2023-12-31,Chengdu,Men,Skirt,1.0,100,100.0,Alipay,,Red,S,5.0,No,,4.0,,Charlie,INVALID,yanglei@example.com
+Zhou Fang,2023-03-25,Chengdu,Men,Hat,,100,,WeChat Pay,Platinum,Blue,One Size,15.0,No,Overnight,1.0,SALE50,Charlie,+86-13911112222,zhoufang@example.com
+Chen Hua,2023-01-15,Shenzhen,Shoes,Hat,3.0,500,1500.0,WeChat Pay,Platinum,Red,XL,0.0,Yes,Overnight,5.0,SALE50,Bob,INVALID,chenhua@example.com
+Chen Ming,2023-01-09,Guangzhou,Accessories,Belt,1.0,300,300.0,WeChat Pay,Silver,Black,L,5.0,,Express,,,Alice,,wrong_format
+Wang Hua,2023-09-02,Guangzhou,Women,Blouse,5.0,N/A,,Alipay,,White,One Size,,,Overnight,2.0,NEWYEAR2023,Eva,,wanghua@example.com
+Yang Yun,2023-08-12,Shenzhen,Accessories,Belt,5.0,50,250.0,Alipay,Silver,White,XL,,Yes,Standard,,SALE50,Bob,,
+Zhao Hua,2023-11-07,Guangzhou,Women,Hat,3.0,100,300.0,Credit Card,Platinum,Black,XL,15.0,No,Overnight,5.0,NEWYEAR2023,Bob,+86-13911112222,wrong_format
+Chen Fang,2023-05-23,Chengdu,Accessories,Sweater,3.0,N/A,,WeChat Pay,,,L,5.0,,Express,5.0,SALE50,Bob,INVALID,
+Wang Ming,2023-11-01,Beijing,Men,Jeans,5.0,500,2500.0,Alipay,Silver,,S,5.0,Yes,Overnight,2.0,SALE50,David,INVALID,
+Chen Jun,2023-03-08,Beijing,Shoes,Suit,5.0,500,2500.0,Alipay,Silver,,One Size,0.0,Yes,Standard,3.0,SALE50,David,+86-13911112222,chenjun@example.com
+Wu Fang,2023-05-07,Shanghai,Accessories,Jeans,5.0,N/A,,Alipay,Silver,,S,,No,,5.0,NEWYEAR2023,Eva,+86-13800000000,wufang@example.com
+Zhao Tao,2023-03-30,Beijing,Men,Scarf,,500,,Cash,,Red,XL,0.0,No,,3.0,,Bob,+86-13911112222,zhaotao@example.com
+Zhang Jun,2023-03-15,Beijing,Shoes,Jeans,5.0,300,1500.0,Credit Card,,Blue,M,15.0,No,Overnight,2.0,,Alice,,zhangjun@example.com
+Zhou Jun,2023-04-12,Chengdu,Women,Jacket,5.0,50,250.0,Credit Card,Platinum,,S,0.0,,Express,5.0,,Alice,INVALID,
+Zhao Xia,2023-03-20,Beijing,Women,Suit,3.0,N/A,,Cash,Silver,Blue,L,,,Express,1.0,SALE50,Bob,+86-13800000000,wrong_format
+Wang Lei,2023-06-19,Guangzhou,Accessories,Jacket,5.0,50,250.0,Credit Card,Platinum,White,XL,,No,Express,4.0,,Eva,+86-13911112222,wrong_format
+Zhao Wei,2023-06-09,Shenzhen,Accessories,Coat,3.0,50,150.0,Cash,Silver,Black,M,,No,Express,4.0,NEWYEAR2023,Bob,,wrong_format
+Zhou Ming,2023-11-01,Guangzhou,Accessories,Jeans,3.0,N/A,,WeChat Pay,Gold,,L,10.0,Yes,Express,,,Bob,,zhouming@example.com
+Zhao Jun,2023-05-12,Shenzhen,Accessories,Belt,1.0,500,500.0,Credit Card,,Blue,XL,,Yes,Express,1.0,,Charlie,,wrong_format
+Zhao Tao,2023-02-22,Beijing,Men,Belt,5.0,500,2500.0,Cash,Silver,,S,10.0,Yes,Standard,5.0,NEWYEAR2023,Charlie,,
+Li Lei,2023-04-26,Shenzhen,Men,Coat,5.0,100,500.0,Cash,Platinum,Green,M,15.0,No,Overnight,3.0,NEWYEAR2023,Eva,+86-13800000000,
+Zhao Ming,2023-05-06,Shenzhen,Accessories,Sweater,2.0,50,100.0,Cash,,Blue,One Size,5.0,,Overnight,,NEWYEAR2023,David,INVALID,zhaoming@example.com
+Wu Fang,2023-04-29,Shenzhen,Kids,Jeans,,200,,WeChat Pay,Platinum,White,One Size,,,Overnight,4.0,NEWYEAR2023,David,,
+Liu Yun,2023-07-29,Shanghai,Men,Blouse,,300,,Credit Card,,,M,,,Standard,5.0,SALE50,Alice,INVALID,liuyun@example.com
+Li Tao,2023-11-26,Guangzhou,Women,Dress,,50,,Cash,,Red,S,,Yes,Express,1.0,,Eva,+86-13800000000,
+Chen Wei,2023-03-19,Shenzhen,Men,Belt,,200,,Credit Card,Gold,Red,XL,5.0,No,Express,3.0,SALE50,Eva,+86-13800000000,wrong_format
+Zhou Xia,2023-03-09,Shanghai,Men,Sweater,3.0,500,1500.0,WeChat Pay,,,XL,15.0,,Express,1.0,SALE50,Eva,,zhouxia@example.com
+Yang Wei,2023-06-19,Shenzhen,Shoes,Jacket,,N/A,,Credit Card,Silver,White,XL,5.0,Yes,Standard,4.0,SALE50,Bob,+86-13800000000,wrong_format
+Wu Tao,2023-10-20,Chengdu,Women,Skirt,,500,,Cash,,Red,M,,Yes,,1.0,SALE50,Alice,+86-13911112222,wutao@example.com
+Wu Fang,2023-12-26,Chengdu,Accessories,Socks,3.0,200,600.0,WeChat Pay,,Blue,S,,Yes,,4.0,NEWYEAR2023,Eva,,wufang@example.com
+Yang Yun,2023-03-30,Shenzhen,Women,Coat,2.0,N/A,,WeChat Pay,Silver,White,L,,Yes,Overnight,4.0,SALE50,David,,
+Wu Jun,2023-09-15,Shanghai,Men,T-Shirt,3.0,50,150.0,Cash,Silver,White,One Size,,,Standard,2.0,NEWYEAR2023,Eva,,wujun@example.com
+Zhao Qiang,2023-11-11,Shanghai,Accessories,Scarf,2.0,300,600.0,Alipay,Silver,Green,XL,0.0,Yes,Express,1.0,NEWYEAR2023,David,+86-13911112222,wrong_format
+Chen Xia,2023-04-15,Guangzhou,Women,Blouse,3.0,300,900.0,WeChat Pay,Silver,White,S,,,Overnight,4.0,NEWYEAR2023,Charlie,+86-13800000000,wrong_format
+Wang Lei,2023-11-13,Chengdu,Kids,Jacket,3.0,500,1500.0,Credit Card,Gold,Green,L,5.0,No,Overnight,3.0,NEWYEAR2023,Charlie,+86-13911112222,
+Zhao Yun,2023-05-19,Chengdu,Accessories,Hat,,50,,Alipay,Gold,Green,M,,No,Express,4.0,SALE50,Eva,INVALID,
+Huang Lei,2023-06-26,Guangzhou,Kids,T-Shirt,1.0,300,300.0,Credit Card,Gold,,S,10.0,,Express,5.0,NEWYEAR2023,Bob,INVALID,wrong_format
+Zhou Tao,2023-09-27,Beijing,Shoes,Suit,5.0,100,500.0,WeChat Pay,,Green,XL,,,Express,5.0,,Alice,+86-13800000000,wrong_format
+Zhou Qiang,2023-12-31,Guangzhou,Men,Blouse,3.0,300,900.0,Cash,Platinum,Blue,XL,10.0,,Express,3.0,SALE50,Alice,,wrong_format
+Liu Hua,2023-05-28,Chengdu,Kids,Coat,2.0,300,600.0,WeChat Pay,Platinum,Black,S,0.0,No,Standard,1.0,SALE50,Charlie,+86-13911112222,wrong_format
+Zhang Ming,2023-10-17,Guangzhou,Men,Belt,,N/A,,WeChat Pay,Platinum,Black,One Size,,Yes,Express,2.0,SALE50,David,+86-13911112222,wrong_format
+Wang Ming,2023-11-19,Shanghai,Men,Hat,3.0,N/A,,Alipay,,White,One Size,15.0,,Standard,1.0,SALE50,Alice,,wrong_format
+Wang Xia,2023-09-16,Beijing,Shoes,Sweater,,500,,Alipay,Silver,Black,M,,Yes,Express,3.0,SALE50,Charlie,INVALID,wrong_format
+Yang Lei,2023-07-03,Chengdu,Kids,Jacket,5.0,200,1000.0,Cash,,White,M,5.0,No,Standard,1.0,NEWYEAR2023,David,+86-13800000000,wrong_format
+Zhao Wei,2023-09-25,Shenzhen,Accessories,Shorts,3.0,50,150.0,Credit Card,Gold,,L,5.0,,,5.0,,David,,
+Chen Qiang,2023-02-04,Beijing,Men,Sweater,5.0,300,1500.0,Cash,Gold,Black,XL,,,Overnight,5.0,,David,+86-13911112222,chenqiang@example.com
+Wu Hua,2023-06-02,Beijing,Men,Blouse,3.0,N/A,,Alipay,Gold,Red,M,0.0,No,Standard,2.0,NEWYEAR2023,David,,wuhua@example.com
+Zhao Xia,2023-04-09,Shenzhen,Women,Blouse,3.0,500,1500.0,Cash,Silver,Blue,S,0.0,,Express,4.0,NEWYEAR2023,Eva,INVALID,
+Wu Yun,2023-06-19,Beijing,Men,Hat,1.0,500,500.0,Alipay,,Blue,L,10.0,Yes,,,SALE50,David,,wrong_format
+Zhang Qiang,2023-10-31,Shenzhen,Accessories,Sneakers,5.0,100,500.0,Cash,Silver,Green,L,15.0,,Overnight,3.0,SALE50,Charlie,+86-13800000000,wrong_format
+Li Yun,2023-12-24,Shenzhen,Men,Sweater,1.0,100,100.0,WeChat Pay,Silver,Green,S,0.0,,Express,5.0,NEWYEAR2023,Bob,+86-13911112222,wrong_format
+Huang Ming,2023-06-02,Shenzhen,Kids,Skirt,3.0,300,900.0,Credit Card,,White,M,10.0,No,,4.0,,Eva,,huangming@example.com
+Zhou Wei,2023-03-22,Beijing,Kids,Jacket,1.0,100,100.0,Credit Card,Silver,,L,10.0,No,Standard,3.0,SALE50,Charlie,+86-13800000000,zhouwei@example.com
+Huang Tao,2023-07-10,Chengdu,Accessories,Skirt,1.0,50,50.0,Credit Card,Gold,Green,One Size,,No,Standard,3.0,,Eva,+86-13911112222,
+Wang Yun,2023-12-22,Chengdu,Men,Hat,2.0,500,1000.0,Credit Card,Gold,Green,XL,,,Overnight,2.0,SALE50,David,,wrong_format
+Huang Tao,2023-04-17,Beijing,Accessories,Dress,1.0,200,200.0,Cash,Platinum,Black,M,0.0,Yes,Express,1.0,NEWYEAR2023,Bob,+86-13911112222,
+Chen Jun,2023-07-11,Beijing,Men,Jeans,5.0,50,250.0,Alipay,,Blue,L,15.0,Yes,Express,2.0,SALE50,Alice,+86-13911112222,
+Wang Jun,2023-03-24,Chengdu,Women,Shorts,3.0,300,900.0,Cash,Silver,Black,L,5.0,,Standard,3.0,SALE50,Alice,+86-13911112222,
+Zhang Wei,2023-05-01,Guangzhou,Kids,Handbag,,N/A,,Alipay,Silver,Black,S,10.0,,Standard,4.0,NEWYEAR2023,Bob,INVALID,wrong_format
+Huang Jun,2023-08-01,Shanghai,Kids,Blouse,5.0,500,2500.0,WeChat Pay,,Blue,S,10.0,Yes,Express,1.0,SALE50,Charlie,+86-13911112222,wrong_format
+Huang Jun,2023-11-21,Shenzhen,Kids,Sneakers,2.0,300,600.0,Alipay,Silver,Black,L,5.0,No,Express,3.0,,David,INVALID,
+Huang Xia,2023-03-24,Shanghai,Women,Jeans,2.0,50,100.0,Credit Card,Gold,,M,,,,,,David,INVALID,
+Zhou Ming,2023-03-25,Guangzhou,Men,T-Shirt,5.0,200,1000.0,Alipay,Silver,Black,L,15.0,No,Express,4.0,SALE50,Charlie,INVALID,
+Liu Jun,2023-02-14,Guangzhou,Men,Socks,5.0,200,1000.0,WeChat Pay,Platinum,White,S,,No,Standard,1.0,SALE50,Eva,INVALID,liujun@example.com
+Zhao Jun,2023-08-28,Shanghai,Men,Coat,3.0,N/A,,Cash,,Green,L,5.0,Yes,Express,4.0,SALE50,Bob,+86-13800000000,zhaojun@example.com
+Wu Qiang,2023-12-18,Guangzhou,Shoes,Dress,1.0,500,500.0,Cash,,White,One Size,,,Express,,,Charlie,INVALID,wrong_format
+Wu Wei,2023-07-20,Beijing,Men,Sweater,2.0,500,1000.0,Alipay,,Blue,XL,5.0,No,Express,,SALE50,Charlie,+86-13800000000,wrong_format
+Li Tao,2023-12-26,Guangzhou,Accessories,Shorts,,500,,Credit Card,Platinum,Black,M,0.0,,Overnight,,SALE50,Alice,,
+Zhang Lei,2023-10-10,Shanghai,Shoes,Hat,5.0,50,250.0,Alipay,Platinum,Green,M,5.0,,,2.0,SALE50,David,+86-13911112222,
+Zhou Ming,2023-01-15,Chengdu,Women,Sweater,5.0,100,500.0,Credit Card,Silver,Black,S,0.0,,Standard,2.0,NEWYEAR2023,Charlie,+86-13800000000,wrong_format
+Wu Ming,2023-03-18,Beijing,Women,Sneakers,5.0,N/A,,Credit Card,Platinum,Red,S,0.0,No,Standard,2.0,,Bob,,
+Zhou Ming,2023-06-07,Guangzhou,Kids,Handbag,1.0,500,500.0,Credit Card,Gold,Red,L,,,,4.0,NEWYEAR2023,Bob,INVALID,wrong_format
+Yang Yun,2023-05-20,Beijing,Men,Sweater,2.0,N/A,,Credit Card,Platinum,Red,XL,5.0,Yes,Express,4.0,NEWYEAR2023,David,+86-13800000000,yangyun@example.com
+Wu Qiang,2023-01-27,Shanghai,Kids,Shorts,5.0,100,500.0,WeChat Pay,Platinum,Black,L,,Yes,Overnight,4.0,SALE50,Charlie,INVALID,wuqiang@example.com
+Liu Fang,2023-07-22,Shanghai,Accessories,Belt,5.0,500,2500.0,WeChat Pay,,Red,S,0.0,No,Standard,2.0,NEWYEAR2023,Bob,+86-13800000000,
+Huang Lei,2023-08-17,Guangzhou,Accessories,Socks,,500,,Cash,Gold,,L,15.0,Yes,Express,3.0,,Charlie,+86-13911112222,huanglei@example.com
+Wang Tao,2023-04-26,Chengdu,Women,Skirt,5.0,200,1000.0,WeChat Pay,Silver,White,One Size,,No,Standard,1.0,,Eva,INVALID,wangtao@example.com
+Chen Tao,2023-11-20,Shenzhen,Men,Dress,1.0,50,50.0,Cash,Silver,White,L,15.0,,Express,,SALE50,Alice,+86-13800000000,chentao@example.com
+Chen Fang,2023-06-05,Shanghai,Accessories,Scarf,5.0,300,1500.0,Alipay,Platinum,White,S,10.0,Yes,Express,5.0,SALE50,Bob,+86-13911112222,chenfang@example.com
+Chen Fang,2023-12-24,Shanghai,Accessories,Hat,,N/A,,Alipay,Platinum,Red,XL,,No,Overnight,2.0,,Bob,+86-13911112222,
+Liu Xia,2023-03-29,Shenzhen,Kids,Sweater,1.0,300,300.0,Credit Card,Gold,Blue,L,15.0,No,Overnight,4.0,,David,+86-13911112222,liuxia@example.com
+Zhao Jun,2023-05-26,Shenzhen,Women,Jeans,1.0,300,300.0,Credit Card,Gold,Blue,One Size,5.0,Yes,Express,,,Alice,+86-13800000000,
+Wu Tao,2023-04-22,Chengdu,Men,Socks,1.0,200,200.0,Alipay,Platinum,White,S,,No,Overnight,4.0,,Eva,,wrong_format
+Zhou Jun,2023-01-02,Guangzhou,Shoes,Hat,1.0,200,200.0,Credit Card,Gold,Red,L,5.0,Yes,Standard,4.0,SALE50,Charlie,INVALID,wrong_format
+Wu Lei,2023-10-26,Shenzhen,Men,Socks,5.0,50,250.0,Alipay,Gold,,M,10.0,Yes,,2.0,SALE50,Bob,+86-13911112222,wrong_format
+Zhou Lei,2023-01-24,Guangzhou,Shoes,Handbag,3.0,50,150.0,WeChat Pay,,White,M,10.0,,Express,1.0,SALE50,Bob,+86-13911112222,zhoulei@example.com
+Zhou Hua,2023-09-27,Guangzhou,Kids,Dress,3.0,N/A,,Credit Card,Silver,Red,L,,No,Overnight,3.0,,Alice,INVALID,wrong_format
+Wang Ming,2023-04-04,Shenzhen,Shoes,Jeans,2.0,100,200.0,Credit Card,Platinum,Blue,XL,5.0,,Express,5.0,NEWYEAR2023,Charlie,+86-13911112222,
+Wu Qiang,2023-12-27,Guangzhou,Men,Shorts,2.0,500,1000.0,WeChat Pay,,Red,XL,15.0,No,Overnight,2.0,,Bob,INVALID,wrong_format
+Zhang Tao,2023-02-19,Chengdu,Women,Shorts,3.0,300,900.0,Cash,Platinum,Green,XL,0.0,No,,3.0,,Charlie,INVALID,wrong_format
+Li Yun,2023-07-26,Chengdu,Kids,Belt,2.0,100,200.0,Alipay,Silver,White,L,15.0,Yes,Standard,4.0,NEWYEAR2023,Charlie,,liyun@example.com
+Huang Jun,2023-08-28,Guangzhou,Kids,Coat,2.0,N/A,,Credit Card,,Black,L,0.0,No,Overnight,4.0,,Charlie,+86-13911112222,wrong_format
+Liu Ming,2023-06-22,Beijing,Women,Sneakers,5.0,500,2500.0,Credit Card,Gold,Blue,S,15.0,Yes,,2.0,NEWYEAR2023,Charlie,+86-13800000000,liuming@example.com
+Wang Lei,2023-12-14,Shanghai,Men,T-Shirt,3.0,50,150.0,Credit Card,Gold,Blue,One Size,15.0,,Overnight,3.0,NEWYEAR2023,Charlie,+86-13800000000,
+Wang Lei,2023-02-28,Shanghai,Kids,Jeans,3.0,500,1500.0,Credit Card,Platinum,White,One Size,0.0,,Overnight,,SALE50,Alice,INVALID,wrong_format
+Wang Hua,2023-12-19,Shanghai,Kids,Jeans,,N/A,,Cash,Silver,Red,L,,,Overnight,,,Eva,+86-13800000000,
+Huang Lei,2023-09-09,Guangzhou,Women,Blouse,,500,,Cash,Platinum,Red,One Size,,Yes,,3.0,,David,,huanglei@example.com
+Chen Yun,2023-07-28,Beijing,Accessories,Belt,1.0,500,500.0,WeChat Pay,Gold,White,XL,10.0,No,,,NEWYEAR2023,Bob,INVALID,
+Zhao Jun,2023-02-27,Shanghai,Women,Jeans,2.0,50,100.0,Alipay,,Black,M,0.0,,Standard,3.0,,Charlie,+86-13911112222,wrong_format
+Zhao Wei,2023-07-05,Shanghai,Kids,Handbag,2.0,100,200.0,Alipay,Silver,,S,,No,,,NEWYEAR2023,Charlie,+86-13800000000,zhaowei@example.com
+Chen Hua,2023-01-24,Chengdu,Shoes,Jacket,3.0,500,1500.0,Credit Card,Gold,Green,S,,No,,5.0,NEWYEAR2023,Charlie,INVALID,chenhua@example.com
+Yang Ming,2023-05-27,Shenzhen,Men,Jacket,,300,,Alipay,Gold,Black,L,15.0,No,,,NEWYEAR2023,Bob,,wrong_format
+Wu Hua,2023-05-04,Chengdu,Accessories,Shorts,5.0,50,250.0,Cash,Platinum,White,XL,5.0,Yes,,5.0,NEWYEAR2023,Alice,INVALID,
+Huang Hua,2023-04-29,Beijing,Men,Sneakers,3.0,300,900.0,WeChat Pay,Silver,Black,L,5.0,No,Express,,NEWYEAR2023,Alice,+86-13911112222,huanghua@example.com
+Yang Qiang,2023-04-09,Guangzhou,Women,Jeans,3.0,300,900.0,Credit Card,Platinum,Green,XL,10.0,No,Overnight,2.0,SALE50,Charlie,+86-13800000000,wrong_format
+Zhao Fang,2023-08-27,Beijing,Women,Skirt,,N/A,,WeChat Pay,Platinum,Blue,One Size,0.0,,Express,4.0,SALE50,Bob,+86-13800000000,zhaofang@example.com
+Yang Lei,2023-10-22,Shanghai,Men,Blouse,2.0,50,100.0,Credit Card,,Blue,XL,5.0,,Express,4.0,SALE50,David,+86-13911112222,wrong_format
+Chen Hua,2023-02-28,Beijing,Men,Jeans,2.0,50,100.0,WeChat Pay,Platinum,Red,XL,5.0,No,Standard,3.0,SALE50,Eva,+86-13911112222,chenhua@example.com
+Yang Tao,2023-03-24,Chengdu,Shoes,Suit,2.0,500,1000.0,WeChat Pay,Gold,White,One Size,15.0,Yes,Overnight,3.0,,Bob,+86-13911112222,yangtao@example.com
+Wu Yun,2023-02-16,Guangzhou,Accessories,Suit,1.0,100,100.0,Credit Card,Silver,Black,L,5.0,,,5.0,,Alice,+86-13911112222,
+Zhao Wei,2023-06-10,Chengdu,Men,Coat,2.0,500,1000.0,WeChat Pay,Silver,Blue,M,,Yes,Standard,2.0,,Bob,,
+Chen Jun,2023-02-01,Shenzhen,Accessories,Dress,,500,,Cash,Gold,Black,L,5.0,Yes,Express,5.0,NEWYEAR2023,Eva,+86-13911112222,chenjun@example.com
+Chen Lei,2023-08-05,Beijing,Kids,Shorts,1.0,N/A,,Cash,Gold,White,XL,15.0,No,,3.0,NEWYEAR2023,Charlie,+86-13911112222,chenlei@example.com
+Wang Ming,2023-12-26,Chengdu,Shoes,Sneakers,1.0,200,200.0,Credit Card,,Black,M,0.0,,,,SALE50,David,+86-13911112222,wangming@example.com
+Wu Hua,2023-12-25,Chengdu,Shoes,Coat,3.0,200,600.0,Alipay,Platinum,White,S,5.0,,Express,3.0,NEWYEAR2023,Bob,INVALID,wrong_format
+Zhou Qiang,2023-09-07,Chengdu,Men,Scarf,1.0,N/A,,WeChat Pay,Gold,,L,,,Overnight,2.0,NEWYEAR2023,Charlie,+86-13911112222,
+Yang Qiang,2023-08-17,Beijing,Accessories,Shorts,3.0,100,300.0,WeChat Pay,Silver,,S,0.0,Yes,Overnight,2.0,NEWYEAR2023,Bob,INVALID,wrong_format
+Zhang Xia,2023-06-17,Shanghai,Kids,Blouse,2.0,500,1000.0,Alipay,Silver,White,S,5.0,,,5.0,NEWYEAR2023,Alice,INVALID,zhangxia@example.com
+Yang Lei,2023-05-01,Guangzhou,Kids,Belt,,N/A,,Credit Card,,Blue,XL,,Yes,,5.0,NEWYEAR2023,Alice,,yanglei@example.com
+Zhou Ming,2023-06-27,Shenzhen,Shoes,Coat,,N/A,,WeChat Pay,Platinum,Red,One Size,0.0,,Overnight,,,Bob,+86-13800000000,wrong_format
+Zhao Hua,2023-06-25,Shanghai,Accessories,T-Shirt,5.0,200,1000.0,WeChat Pay,Silver,White,S,15.0,No,Express,1.0,SALE50,David,+86-13800000000,zhaohua@example.com
+Yang Fang,2023-09-05,Guangzhou,Kids,Hat,1.0,500,500.0,WeChat Pay,Silver,Green,XL,0.0,,Express,5.0,,Bob,INVALID,yangfang@example.com
+Zhao Yun,2023-10-08,Guangzhou,Men,Jeans,2.0,N/A,,Cash,Gold,Red,S,15.0,,Standard,2.0,SALE50,Alice,,wrong_format
+Li Lei,2023-09-14,Chengdu,Kids,Dress,5.0,100,500.0,Credit Card,Gold,Blue,S,10.0,Yes,Express,1.0,NEWYEAR2023,Charlie,INVALID,wrong_format
+Yang Ming,2023-12-12,Beijing,Men,Jacket,3.0,500,1500.0,Alipay,Platinum,Red,M,15.0,Yes,,5.0,SALE50,David,,
+Chen Hua,2023-02-12,Guangzhou,Men,Skirt,1.0,500,500.0,Cash,Platinum,,S,10.0,No,,5.0,,Eva,+86-13911112222,chenhua@example.com
+Chen Qiang,2023-11-03,Guangzhou,Accessories,Suit,,500,,Alipay,,Green,S,5.0,,,4.0,,Bob,+86-13911112222,wrong_format
+Wu Hua,2023-05-20,Chengdu,Men,Shorts,1.0,500,500.0,Alipay,Platinum,Red,M,,Yes,,4.0,SALE50,Bob,+86-13911112222,wrong_format
+Liu Yun,2023-06-11,Guangzhou,Accessories,T-Shirt,1.0,300,300.0,Alipay,Silver,,XL,,,Standard,5.0,SALE50,Alice,+86-13800000000,wrong_format
+Zhou Yun,2023-05-30,Shanghai,Women,Sneakers,2.0,500,1000.0,WeChat Pay,Gold,,XL,,,Overnight,4.0,,Alice,+86-13911112222,wrong_format
+Liu Jun,2023-04-02,Chengdu,Shoes,Jacket,3.0,N/A,,Credit Card,Platinum,White,One Size,15.0,,,1.0,,Bob,INVALID,liujun@example.com
+Wu Tao,2023-12-12,Shanghai,Accessories,Blouse,2.0,100,200.0,Cash,Platinum,Red,M,15.0,Yes,Overnight,,,Bob,,
+Zhao Fang,2023-04-09,Shenzhen,Shoes,Shorts,2.0,300,600.0,Cash,,White,M,0.0,No,Express,,NEWYEAR2023,Bob,+86-13911112222,zhaofang@example.com
+Zhang Qiang,2023-06-10,Beijing,Accessories,Blouse,3.0,N/A,,Credit Card,Platinum,Black,XL,10.0,No,Express,2.0,NEWYEAR2023,Alice,,
+Chen Qiang,2023-04-11,Shenzhen,Shoes,Dress,2.0,300,600.0,Cash,,Black,L,,No,Overnight,4.0,NEWYEAR2023,Eva,+86-13911112222,chenqiang@example.com
+Wang Fang,2023-10-12,Beijing,Kids,Dress,,100,,Credit Card,Gold,,M,,No,Standard,5.0,,David,INVALID,
+Huang Lei,2023-07-03,Beijing,Accessories,Jeans,2.0,200,400.0,WeChat Pay,Platinum,White,One Size,15.0,No,Overnight,1.0,NEWYEAR2023,David,+86-13800000000,huanglei@example.com
+Zhang Lei,2023-10-31,Shenzhen,Kids,Socks,5.0,300,1500.0,Cash,Gold,Red,XL,,,,2.0,NEWYEAR2023,David,+86-13911112222,
+Yang Tao,2023-12-29,Guangzhou,Women,Coat,1.0,N/A,,WeChat Pay,Platinum,,XL,,Yes,Overnight,3.0,,Alice,,
+Li Hua,2023-03-12,Shanghai,Men,Suit,1.0,300,300.0,Cash,Platinum,Blue,M,15.0,No,,,SALE50,Bob,,lihua@example.com
+Zhao Yun,2023-01-02,Beijing,Men,T-Shirt,1.0,500,500.0,Cash,,Red,XL,15.0,,Overnight,3.0,NEWYEAR2023,Alice,+86-13800000000,wrong_format
+Li Qiang,2023-07-05,Shenzhen,Accessories,Sweater,2.0,200,400.0,Credit Card,Gold,White,XL,15.0,,Express,4.0,,Eva,+86-13911112222,liqiang@example.com
+Li Lei,2023-04-04,Beijing,Accessories,Coat,,300,,Cash,Gold,,S,10.0,,,2.0,,Alice,+86-13911112222,
+Liu Yun,2023-03-01,Guangzhou,Kids,Shorts,3.0,300,900.0,Alipay,,Green,M,,,Standard,2.0,NEWYEAR2023,David,,liuyun@example.com
+Yang Wei,2023-05-04,Chengdu,Women,Sweater,5.0,100,500.0,Alipay,,Red,M,10.0,No,Express,3.0,NEWYEAR2023,Bob,INVALID,wrong_format
+Chen Qiang,2023-08-22,Chengdu,Men,Suit,2.0,300,600.0,Credit Card,Gold,Green,M,10.0,No,Express,1.0,NEWYEAR2023,Bob,+86-13911112222,chenqiang@example.com
+Huang Wei,2023-10-28,Beijing,Kids,Blouse,5.0,100,500.0,WeChat Pay,Gold,White,L,10.0,Yes,,5.0,,Charlie,,
+Chen Hua,2023-11-12,Chengdu,Women,Dress,,N/A,,Credit Card,Platinum,Red,M,15.0,No,Overnight,1.0,,Eva,,
+Huang Hua,2023-01-22,Guangzhou,Men,Dress,3.0,500,1500.0,Alipay,Gold,Black,L,,No,Standard,5.0,,Charlie,+86-13911112222,wrong_format
+Li Tao,2023-03-10,Beijing,Shoes,Scarf,5.0,N/A,,Cash,Silver,White,L,5.0,Yes,,3.0,SALE50,Bob,INVALID,wrong_format
+Huang Yun,2023-03-24,Chengdu,Men,Skirt,1.0,50,50.0,Credit Card,Platinum,Red,XL,0.0,No,Express,5.0,,Eva,+86-13911112222,huangyun@example.com
+Yang Qiang,2023-06-15,Shanghai,Accessories,Scarf,2.0,100,200.0,Credit Card,Platinum,White,L,,No,Standard,2.0,,Eva,INVALID,yangqiang@example.com
+Chen Jun,2023-12-20,Guangzhou,Men,Scarf,1.0,500,500.0,Alipay,Gold,,S,,No,Express,2.0,,David,+86-13911112222,
+Zhao Ming,2023-08-04,Beijing,Accessories,Dress,1.0,50,50.0,Cash,Platinum,,M,,,,5.0,NEWYEAR2023,David,,
+Zhou Hua,2023-11-11,Beijing,Women,Coat,1.0,500,500.0,Alipay,Gold,Black,L,10.0,,Overnight,3.0,SALE50,David,INVALID,wrong_format
+Li Hua,2023-02-07,Guangzhou,Shoes,Shorts,3.0,N/A,,Alipay,,Green,M,15.0,Yes,Overnight,2.0,,David,+86-13800000000,lihua@example.com
+Chen Jun,2023-01-20,Chengdu,Accessories,Handbag,2.0,N/A,,Cash,Silver,Blue,XL,15.0,No,Express,2.0,NEWYEAR2023,Bob,INVALID,
+Chen Xia,2023-09-10,Guangzhou,Women,Scarf,2.0,100,200.0,Credit Card,Gold,White,One Size,15.0,Yes,,1.0,,Alice,+86-13800000000,chenxia@example.com
+Zhou Yun,2023-08-08,Shanghai,Women,Shorts,2.0,50,100.0,Cash,Silver,Blue,S,0.0,No,Express,2.0,SALE50,Bob,INVALID,zhouyun@example.com
+Li Yun,2023-01-07,Beijing,Shoes,Sweater,3.0,300,900.0,Alipay,Gold,White,S,,No,Express,3.0,,Bob,,wrong_format
+Huang Xia,2023-09-03,Shanghai,Kids,Jeans,1.0,100,100.0,WeChat Pay,,Red,One Size,15.0,No,Express,3.0,SALE50,Charlie,,huangxia@example.com
+Wang Lei,2023-09-03,Shenzhen,Women,Socks,2.0,300,600.0,Credit Card,Silver,Black,XL,10.0,Yes,,,NEWYEAR2023,David,+86-13911112222,
+Zhou Tao,2023-03-26,Beijing,Accessories,Belt,2.0,500,1000.0,Credit Card,,Blue,S,15.0,No,Overnight,,NEWYEAR2023,Eva,INVALID,wrong_format
+Chen Ming,2023-01-28,Beijing,Accessories,Belt,,100,,Credit Card,Gold,Blue,One Size,10.0,Yes,,1.0,,David,,chenming@example.com
+Wu Jun,2023-10-16,Guangzhou,Accessories,Coat,2.0,500,1000.0,Alipay,Platinum,White,XL,0.0,No,Overnight,2.0,SALE50,Charlie,+86-13800000000,wrong_format
+Li Hua,2023-08-09,Shenzhen,Kids,Belt,2.0,500,1000.0,WeChat Pay,Silver,,S,0.0,Yes,Standard,2.0,,Eva,INVALID,wrong_format
+Zhang Xia,2023-06-13,Shenzhen,Accessories,Hat,3.0,100,300.0,Alipay,Platinum,Black,XL,0.0,,Standard,1.0,NEWYEAR2023,Charlie,+86-13911112222,zhangxia@example.com
+Wang Qiang,2023-07-15,Shenzhen,Shoes,Shorts,2.0,50,100.0,Cash,,White,XL,15.0,Yes,,2.0,NEWYEAR2023,David,,
+Liu Tao,2023-07-30,Shanghai,Men,Sweater,1.0,100,100.0,WeChat Pay,Gold,,XL,15.0,No,,4.0,NEWYEAR2023,Eva,,
+Huang Wei,2023-02-19,Chengdu,Women,Coat,2.0,300,600.0,Credit Card,Platinum,,XL,10.0,,Express,2.0,NEWYEAR2023,Alice,INVALID,
+Yang Qiang,2023-11-22,Guangzhou,Women,Jacket,,300,,Alipay,,Blue,M,15.0,No,Standard,2.0,NEWYEAR2023,David,INVALID,yangqiang@example.com
+Huang Yun,2023-11-03,Guangzhou,Women,Jacket,,500,,Alipay,Gold,,L,5.0,Yes,Overnight,1.0,,David,,
+Yang Wei,2023-05-12,Beijing,Shoes,Jeans,,200,,Cash,Platinum,Black,L,5.0,Yes,Standard,5.0,NEWYEAR2023,David,+86-13911112222,
+Li Tao,2023-08-16,Guangzhou,Accessories,Belt,5.0,200,1000.0,Cash,,White,S,0.0,No,Overnight,5.0,SALE50,Eva,,wrong_format
+Zhao Xia,2023-09-21,Beijing,Accessories,Belt,2.0,200,400.0,Alipay,Silver,Green,XL,,Yes,Overnight,2.0,,Charlie,,zhaoxia@example.com
+Huang Qiang,2023-03-05,Shanghai,Kids,Shorts,,100,,Alipay,Platinum,Blue,L,,,Standard,1.0,NEWYEAR2023,Charlie,+86-13800000000,huangqiang@example.com
+Huang Qiang,2023-06-20,Chengdu,Shoes,Sneakers,3.0,50,150.0,Cash,Silver,,S,15.0,No,Standard,,NEWYEAR2023,Alice,INVALID,huangqiang@example.com
+Wang Xia,2023-03-07,Shenzhen,Men,Dress,1.0,500,500.0,WeChat Pay,,White,L,0.0,No,,,,Alice,+86-13911112222,wrong_format
+Zhang Fang,2023-11-23,Guangzhou,Accessories,Shorts,1.0,100,100.0,Cash,Gold,,M,5.0,,Express,4.0,NEWYEAR2023,Eva,+86-13911112222,zhangfang@example.com
+Wang Fang,2023-02-01,Shenzhen,Kids,Socks,2.0,500,1000.0,WeChat Pay,Platinum,Blue,XL,,,Express,1.0,NEWYEAR2023,David,+86-13911112222,wangfang@example.com
+Zhao Wei,2023-07-15,Shenzhen,Accessories,Skirt,2.0,200,400.0,Cash,Silver,Blue,L,,Yes,Standard,,NEWYEAR2023,Eva,+86-13911112222,
+Huang Hua,2023-02-15,Beijing,Shoes,T-Shirt,,50,,Cash,Silver,,One Size,15.0,Yes,Overnight,,SALE50,Alice,+86-13911112222,
+Yang Ming,2023-04-07,Shenzhen,Accessories,Shorts,3.0,N/A,,Cash,,Green,M,0.0,,Standard,2.0,,Bob,+86-13911112222,yangming@example.com
+Chen Jun,2023-04-28,Beijing,Shoes,Sweater,,500,,Credit Card,Gold,Red,One Size,0.0,,Standard,4.0,NEWYEAR2023,Charlie,,
+Chen Tao,2023-11-05,Shenzhen,Accessories,Shorts,5.0,100,500.0,Alipay,Platinum,White,One Size,15.0,Yes,Standard,4.0,NEWYEAR2023,Eva,INVALID,wrong_format
+Chen Lei,2023-08-27,Shenzhen,Women,Suit,1.0,300,300.0,Cash,Silver,Green,One Size,,,Express,4.0,SALE50,Eva,+86-13911112222,
+Liu Lei,2023-07-22,Shenzhen,Kids,Skirt,5.0,50,250.0,WeChat Pay,,,S,0.0,No,Express,4.0,NEWYEAR2023,David,+86-13800000000,liulei@example.com
+Liu Ming,2023-09-13,Chengdu,Kids,Suit,1.0,100,100.0,WeChat Pay,,Red,M,15.0,No,,,SALE50,Eva,+86-13800000000,liuming@example.com
+Wang Jun,2023-06-20,Shanghai,Women,Skirt,5.0,N/A,,Cash,Gold,Green,M,5.0,No,Overnight,3.0,SALE50,Eva,,
+Zhou Wei,2023-09-03,Chengdu,Shoes,Shorts,5.0,50,250.0,Cash,Platinum,Black,One Size,0.0,Yes,,4.0,SALE50,Charlie,+86-13911112222,zhouwei@example.com
+Zhou Lei,2023-11-30,Shanghai,Accessories,Sweater,5.0,50,250.0,Alipay,,White,S,,,Standard,3.0,NEWYEAR2023,Alice,+86-13911112222,
+Wang Tao,2023-07-26,Beijing,Kids,Sneakers,3.0,300,900.0,Alipay,Gold,White,XL,15.0,,,4.0,SALE50,Alice,,wrong_format
+Zhao Xia,2023-05-08,Shanghai,Men,Dress,1.0,200,200.0,Cash,Platinum,White,XL,5.0,,,4.0,NEWYEAR2023,Bob,+86-13800000000,wrong_format
+Chen Fang,2023-01-17,Guangzhou,Women,Shorts,,300,,WeChat Pay,Gold,Blue,XL,5.0,No,Overnight,5.0,,Charlie,,wrong_format
+Chen Ming,2023-11-21,Chengdu,Shoes,T-Shirt,2.0,N/A,,Cash,,Black,M,15.0,,Overnight,3.0,SALE50,Charlie,+86-13911112222,wrong_format
+Wang Xia,2023-03-14,Shenzhen,Kids,Belt,5.0,300,1500.0,Credit Card,Gold,Red,S,,No,Standard,1.0,,Charlie,+86-13911112222,wangxia@example.com
+Huang Xia,2023-10-18,Shenzhen,Kids,Coat,,200,,Credit Card,Platinum,White,One Size,15.0,No,Overnight,1.0,SALE50,Eva,INVALID,huangxia@example.com
+Liu Yun,2023-01-09,Chengdu,Women,Belt,1.0,200,200.0,Credit Card,Gold,Green,One Size,,,,,SALE50,Eva,INVALID,
+Yang Tao,2023-01-03,Shanghai,Men,Suit,5.0,300,1500.0,Alipay,Platinum,White,XL,,Yes,Express,5.0,NEWYEAR2023,David,+86-13911112222,yangtao@example.com
+Zhao Tao,2023-12-09,Shanghai,Men,Sneakers,1.0,N/A,,Credit Card,Silver,Green,M,,,Standard,4.0,,Charlie,INVALID,zhaotao@example.com
+Zhang Jun,2023-06-16,Shanghai,Women,Blouse,1.0,100,100.0,Alipay,,Black,XL,10.0,,,2.0,SALE50,Eva,+86-13800000000,wrong_format
+Wang Wei,2023-07-20,Chengdu,Men,Jeans,2.0,200,400.0,Alipay,,White,One Size,5.0,No,,3.0,NEWYEAR2023,Eva,+86-13800000000,wangwei@example.com
+Li Jun,2023-05-16,Beijing,Men,T-Shirt,2.0,50,100.0,Cash,Gold,,XL,10.0,,Overnight,1.0,NEWYEAR2023,Alice,+86-13911112222,wrong_format
+Chen Ming,2023-12-03,Chengdu,Accessories,Handbag,,N/A,,Credit Card,Gold,,One Size,5.0,,Overnight,3.0,,Alice,+86-13800000000,chenming@example.com
+Huang Ming,2023-07-18,Shanghai,Men,Sweater,3.0,N/A,,Credit Card,,White,One Size,0.0,Yes,Overnight,3.0,NEWYEAR2023,Charlie,+86-13800000000,
+Zhao Ming,2023-06-16,Shanghai,Shoes,Handbag,2.0,100,200.0,Alipay,Silver,White,L,15.0,Yes,Express,5.0,,David,INVALID,wrong_format
+Li Xia,2023-03-31,Shenzhen,Kids,T-Shirt,1.0,100,100.0,Credit Card,,Blue,One Size,15.0,No,Standard,3.0,SALE50,Alice,,lixia@example.com
+Li Qiang,2023-07-22,Shanghai,Women,Socks,1.0,100,100.0,Alipay,Platinum,Red,One Size,15.0,Yes,Overnight,5.0,NEWYEAR2023,Bob,+86-13800000000,
+Li Tao,2023-08-17,Beijing,Men,Jeans,,100,,Alipay,Gold,White,L,15.0,No,Overnight,4.0,,Alice,+86-13911112222,
+Zhang Wei,2023-09-18,Shenzhen,Accessories,Socks,,500,,WeChat Pay,Platinum,White,L,15.0,No,,1.0,SALE50,Charlie,,wrong_format
+Huang Lei,2023-04-15,Shanghai,Accessories,Scarf,3.0,500,1500.0,Credit Card,Platinum,Red,S,5.0,No,Standard,5.0,,Eva,+86-13911112222,wrong_format
+Zhang Ming,2023-06-17,Chengdu,Shoes,Shorts,5.0,500,2500.0,WeChat Pay,Gold,Green,One Size,,No,Overnight,4.0,SALE50,David,+86-13800000000,zhangming@example.com
+Liu Qiang,2023-05-08,Guangzhou,Women,Sweater,3.0,200,600.0,Credit Card,Silver,White,L,0.0,No,Express,,,Eva,+86-13911112222,
+Wu Qiang,2023-12-31,Beijing,Accessories,Dress,5.0,300,1500.0,Credit Card,Silver,,S,,No,Overnight,1.0,NEWYEAR2023,Charlie,,wrong_format
+Zhao Qiang,2023-03-21,Chengdu,Men,Sweater,1.0,N/A,,Credit Card,,White,L,15.0,,,4.0,SALE50,Bob,INVALID,
+Yang Qiang,2023-12-02,Beijing,Shoes,Socks,1.0,N/A,,Alipay,Platinum,Green,One Size,10.0,No,,1.0,NEWYEAR2023,Eva,+86-13800000000,yangqiang@example.com
+Li Hua,2023-12-04,Chengdu,Kids,Scarf,3.0,50,150.0,Alipay,Gold,White,L,,Yes,,1.0,NEWYEAR2023,Alice,+86-13800000000,
+Liu Wei,2023-07-18,Shenzhen,Accessories,Hat,3.0,300,900.0,Credit Card,Silver,Black,M,0.0,,Overnight,4.0,NEWYEAR2023,Eva,+86-13911112222,
+Huang Tao,2023-06-05,Chengdu,Men,Handbag,2.0,50,100.0,Cash,Silver,Green,L,5.0,No,,,NEWYEAR2023,Alice,,
+Zhou Fang,2023-03-29,Beijing,Kids,Handbag,1.0,200,200.0,Alipay,,Red,One Size,,No,Overnight,2.0,,Eva,,wrong_format
+Wu Qiang,2023-02-10,Shanghai,Kids,T-Shirt,5.0,200,1000.0,Alipay,,Green,One Size,0.0,,Express,,SALE50,Alice,+86-13800000000,wuqiang@example.com
+Huang Hua,2023-06-03,Shanghai,Shoes,Jacket,1.0,N/A,,WeChat Pay,,Green,S,5.0,Yes,Standard,,SALE50,Alice,INVALID,wrong_format
+Li Hua,2023-11-25,Shanghai,Women,Coat,5.0,N/A,,WeChat Pay,Platinum,Green,S,,No,,,NEWYEAR2023,Bob,+86-13911112222,
+Chen Lei,2023-12-02,Shanghai,Shoes,Skirt,2.0,500,1000.0,WeChat Pay,,,One Size,10.0,Yes,,1.0,,Eva,+86-13800000000,
+Huang Ming,2023-01-23,Guangzhou,Kids,Blouse,3.0,500,1500.0,Alipay,Silver,Black,M,,No,Overnight,3.0,NEWYEAR2023,Alice,+86-13911112222,
+Liu Lei,2023-09-10,Guangzhou,Men,Jacket,1.0,200,200.0,WeChat Pay,,White,M,,Yes,,3.0,NEWYEAR2023,Alice,+86-13800000000,
+Liu Xia,2023-11-26,Shenzhen,Women,Sneakers,5.0,200,1000.0,Alipay,Gold,Blue,M,15.0,No,Overnight,2.0,SALE50,Bob,+86-13911112222,wrong_format
+Zhang Yun,2023-07-21,Guangzhou,Men,Sneakers,5.0,50,250.0,Credit Card,Gold,Black,L,0.0,,Standard,2.0,NEWYEAR2023,Bob,,
+Chen Lei,2023-04-30,Beijing,Women,Sneakers,2.0,100,200.0,Cash,,Black,One Size,15.0,Yes,Overnight,,SALE50,Bob,,chenlei@example.com
+Wu Tao,2023-05-16,Beijing,Men,Jacket,2.0,50,100.0,Credit Card,Platinum,Blue,One Size,,,Standard,3.0,,Bob,,wrong_format
+Yang Fang,2023-06-26,Beijing,Kids,Skirt,2.0,N/A,,WeChat Pay,Gold,Red,One Size,0.0,,Express,1.0,NEWYEAR2023,Charlie,+86-13800000000,wrong_format
+Li Fang,2023-09-15,Beijing,Shoes,Jeans,5.0,300,1500.0,Alipay,Platinum,Blue,One Size,15.0,,Standard,4.0,NEWYEAR2023,Alice,INVALID,
+Zhou Fang,2023-04-10,Shenzhen,Men,Sweater,2.0,500,1000.0,Alipay,,,XL,10.0,Yes,Overnight,2.0,,Bob,+86-13800000000,zhoufang@example.com
+Chen Ming,2023-05-09,Guangzhou,Shoes,Sneakers,1.0,300,300.0,Credit Card,Platinum,Red,M,5.0,No,Standard,5.0,SALE50,Eva,,
+Huang Ming,2023-01-14,Chengdu,Accessories,Coat,2.0,N/A,,Credit Card,Silver,Red,XL,,Yes,,3.0,SALE50,Charlie,INVALID,
+Yang Fang,2023-11-16,Guangzhou,Shoes,Scarf,,50,,Cash,Silver,Black,S,0.0,Yes,Overnight,3.0,SALE50,Bob,+86-13911112222,yangfang@example.com
+Huang Yun,2023-12-27,Chengdu,Kids,T-Shirt,3.0,50,150.0,WeChat Pay,,White,S,0.0,,Overnight,5.0,SALE50,David,,
+Wu Hua,2023-12-14,Guangzhou,Accessories,Jeans,1.0,100,100.0,Cash,,,S,5.0,,Overnight,2.0,SALE50,David,+86-13800000000,
+Zhang Lei,2023-08-09,Shenzhen,Kids,Jeans,2.0,500,1000.0,Credit Card,,Red,S,10.0,Yes,Overnight,,SALE50,Bob,,zhanglei@example.com
+Zhou Xia,2023-10-15,Shanghai,Kids,Socks,1.0,300,300.0,WeChat Pay,Silver,Green,XL,5.0,Yes,Express,1.0,NEWYEAR2023,Bob,+86-13911112222,zhouxia@example.com
+Zhao Qiang,2023-08-22,Beijing,Shoes,Blouse,1.0,300,300.0,WeChat Pay,Platinum,,M,10.0,No,,5.0,NEWYEAR2023,Eva,+86-13800000000,zhaoqiang@example.com
+Yang Lei,2023-01-30,Shenzhen,Shoes,Scarf,2.0,50,100.0,Alipay,Platinum,Green,XL,10.0,No,Standard,3.0,SALE50,Alice,INVALID,
+Wang Hua,2023-06-29,Beijing,Accessories,Hat,5.0,200,1000.0,Cash,Silver,Red,XL,15.0,Yes,Express,1.0,SALE50,David,INVALID,
+Zhao Lei,2023-01-19,Shanghai,Shoes,Jeans,2.0,50,100.0,Credit Card,,Blue,XL,5.0,Yes,,5.0,NEWYEAR2023,David,+86-13911112222,zhaolei@example.com
+Huang Ming,2023-02-11,Guangzhou,Accessories,Handbag,1.0,200,200.0,Alipay,Gold,Red,L,,Yes,Express,1.0,SALE50,David,+86-13800000000,huangming@example.com
+Wang Yun,2023-07-09,Guangzhou,Women,Dress,,100,,WeChat Pay,Platinum,White,One Size,5.0,,Overnight,1.0,NEWYEAR2023,Eva,,wangyun@example.com
+Zhang Hua,2023-01-23,Chengdu,Shoes,Dress,2.0,300,600.0,Cash,Silver,,S,0.0,Yes,Standard,2.0,,Charlie,,
+Liu Qiang,2023-10-21,Shanghai,Kids,Handbag,3.0,100,300.0,WeChat Pay,Platinum,Red,S,0.0,Yes,Express,1.0,SALE50,Eva,,liuqiang@example.com
+Zhang Qiang,2023-09-06,Shanghai,Kids,Handbag,5.0,500,2500.0,Alipay,Platinum,Blue,S,5.0,Yes,Express,4.0,,Eva,+86-13911112222,wrong_format
+Zhou Xia,2023-09-17,Guangzhou,Women,Sneakers,3.0,300,900.0,Cash,Silver,Black,XL,0.0,,Standard,3.0,SALE50,Eva,+86-13911112222,zhouxia@example.com
+Yang Hua,2023-10-17,Chengdu,Shoes,Suit,5.0,500,2500.0,Alipay,Gold,Red,S,0.0,Yes,Express,1.0,,Eva,INVALID,wrong_format
+Zhang Fang,2023-04-28,Chengdu,Kids,Hat,3.0,N/A,,Alipay,Gold,Green,One Size,10.0,Yes,Overnight,1.0,NEWYEAR2023,Charlie,+86-13911112222,zhangfang@example.com
+Liu Xia,2023-04-25,Guangzhou,Shoes,Handbag,1.0,500,500.0,Credit Card,Silver,Green,M,10.0,No,Express,,,Bob,,liuxia@example.com
+Chen Xia,2023-08-26,Shenzhen,Women,Shorts,5.0,50,250.0,WeChat Pay,Gold,Green,L,,,Express,1.0,SALE50,David,INVALID,chenxia@example.com
+Zhang Ming,2023-04-01,Shenzhen,Men,Handbag,2.0,50,100.0,Credit Card,Platinum,Black,L,10.0,Yes,Overnight,1.0,,Bob,,zhangming@example.com
+Zhang Ming,2023-02-22,Beijing,Kids,Belt,2.0,500,1000.0,Alipay,Platinum,Blue,S,0.0,No,Express,1.0,SALE50,Charlie,INVALID,
+Huang Tao,2023-10-13,Shenzhen,Accessories,Sweater,5.0,50,250.0,WeChat Pay,Silver,,M,10.0,No,,,NEWYEAR2023,Eva,+86-13911112222,
+Li Tao,2023-11-29,Shenzhen,Kids,Sneakers,3.0,N/A,,Alipay,Silver,Red,L,,Yes,,,NEWYEAR2023,Charlie,+86-13800000000,wrong_format
+Li Lei,2023-04-23,Shanghai,Accessories,Dress,1.0,300,300.0,Credit Card,,Red,XL,,No,Standard,3.0,,Bob,+86-13911112222,
+Zhang Fang,2023-02-12,Chengdu,Accessories,Sneakers,2.0,300,600.0,Credit Card,,Green,XL,0.0,No,Standard,3.0,NEWYEAR2023,Bob,+86-13800000000,zhangfang@example.com
+Yang Ming,2023-05-08,Beijing,Accessories,Hat,1.0,500,500.0,Cash,Platinum,White,M,0.0,Yes,Standard,2.0,,David,+86-13911112222,wrong_format
+Li Jun,2023-04-19,Beijing,Women,Sweater,5.0,500,2500.0,Credit Card,Platinum,Blue,One Size,,No,Standard,2.0,SALE50,Charlie,INVALID,
+Zhou Lei,2023-03-28,Guangzhou,Men,Hat,,200,,Cash,Silver,Green,XL,5.0,Yes,Standard,2.0,,Charlie,+86-13800000000,wrong_format
+Li Lei,2023-06-29,Shenzhen,Accessories,Scarf,2.0,200,400.0,Cash,Platinum,Red,L,5.0,Yes,Express,4.0,,Bob,INVALID,wrong_format
+Zhao Hua,2023-12-12,Shanghai,Women,Suit,,100,,Alipay,Platinum,Black,M,15.0,,Express,1.0,NEWYEAR2023,Eva,,
+Yang Qiang,2023-04-11,Beijing,Women,Jeans,5.0,50,250.0,WeChat Pay,Platinum,,L,15.0,,Standard,5.0,,Alice,INVALID,yangqiang@example.com
+Yang Qiang,2023-02-22,Shanghai,Women,T-Shirt,1.0,N/A,,Cash,Gold,Blue,M,,No,Standard,3.0,NEWYEAR2023,Bob,,wrong_format
+Yang Hua,2023-06-02,Shenzhen,Accessories,Socks,5.0,N/A,,Credit Card,,Blue,M,5.0,Yes,Standard,3.0,SALE50,Charlie,+86-13911112222,wrong_format
+Zhang Yun,2023-01-17,Shenzhen,Men,Shorts,5.0,100,500.0,WeChat Pay,Gold,Blue,S,,Yes,Overnight,5.0,,David,+86-13800000000,
+Zhang Fang,2023-06-11,Beijing,Accessories,Skirt,,100,,Credit Card,Platinum,Blue,XL,0.0,,Standard,3.0,NEWYEAR2023,Eva,+86-13800000000,zhangfang@example.com
+Liu Hua,2023-03-25,Shenzhen,Shoes,Hat,5.0,200,1000.0,Credit Card,Gold,Green,XL,5.0,Yes,Standard,1.0,NEWYEAR2023,Charlie,INVALID,wrong_format
+Liu Fang,2023-05-08,Chengdu,Kids,Jeans,1.0,300,300.0,Alipay,Platinum,White,One Size,5.0,,Overnight,1.0,,Bob,+86-13911112222,wrong_format
+Yang Ming,2023-04-12,Chengdu,Kids,T-Shirt,,N/A,,Cash,Platinum,White,S,,No,Standard,,SALE50,David,+86-13800000000,wrong_format
+Wang Qiang,2023-12-27,Shenzhen,Accessories,Socks,5.0,200,1000.0,Alipay,,Red,XL,,,Express,,,David,+86-13911112222,
+Yang Tao,2023-06-19,Shanghai,Kids,Socks,3.0,100,300.0,Cash,Silver,Blue,M,,,,1.0,,Charlie,,yangtao@example.com
+Wang Ming,2023-04-05,Chengdu,Shoes,Dress,2.0,N/A,,Alipay,Silver,Blue,One Size,,Yes,,5.0,NEWYEAR2023,Eva,INVALID,wrong_format
+Yang Ming,2023-03-18,Guangzhou,Accessories,Belt,1.0,200,200.0,Cash,Platinum,Green,One Size,5.0,,Standard,3.0,NEWYEAR2023,Eva,+86-13911112222,wrong_format
+Zhang Qiang,2023-05-19,Shenzhen,Women,Sneakers,2.0,N/A,,Cash,Platinum,White,M,5.0,,Overnight,4.0,NEWYEAR2023,David,+86-13800000000,zhangqiang@example.com
+Yang Hua,2023-12-17,Beijing,Women,Hat,,50,,Credit Card,Gold,Black,M,15.0,Yes,Express,3.0,NEWYEAR2023,Eva,+86-13911112222,wrong_format
+Wang Hua,2023-07-31,Beijing,Kids,Blouse,1.0,200,200.0,WeChat Pay,Platinum,White,S,10.0,,Express,2.0,NEWYEAR2023,Eva,+86-13911112222,wanghua@example.com
+Yang Xia,2023-02-21,Guangzhou,Shoes,T-Shirt,1.0,200,200.0,Credit Card,,Red,L,10.0,No,Standard,3.0,SALE50,David,+86-13800000000,yangxia@example.com
+Wu Wei,2023-01-02,Shenzhen,Men,Blouse,1.0,100,100.0,Alipay,Platinum,Green,One Size,0.0,No,Express,2.0,SALE50,Eva,INVALID,
+Zhang Fang,2023-03-23,Chengdu,Shoes,Jeans,1.0,N/A,,Credit Card,Silver,,One Size,15.0,Yes,Overnight,2.0,SALE50,Charlie,+86-13911112222,
+Zhou Wei,2023-04-13,Beijing,Men,T-Shirt,3.0,N/A,,WeChat Pay,Silver,Black,M,10.0,,,3.0,,Eva,INVALID,wrong_format
+Li Tao,2023-02-10,Shenzhen,Accessories,Scarf,5.0,200,1000.0,Alipay,,,S,10.0,Yes,Overnight,2.0,,Bob,INVALID,litao@example.com
+Chen Jun,2023-08-31,Guangzhou,Women,Sweater,,N/A,,Credit Card,Platinum,Red,One Size,10.0,,Overnight,3.0,SALE50,Eva,+86-13911112222,chenjun@example.com
+Wu Qiang,2023-05-04,Chengdu,Accessories,Dress,1.0,100,100.0,WeChat Pay,Gold,,S,10.0,No,Express,2.0,SALE50,Charlie,+86-13911112222,
+Zhou Yun,2023-03-15,Chengdu,Women,Belt,,50,,WeChat Pay,,Red,L,,No,,2.0,SALE50,Eva,+86-13911112222,
+Zhou Jun,2023-08-03,Guangzhou,Kids,Jacket,2.0,100,200.0,Alipay,Silver,White,S,0.0,Yes,Overnight,5.0,,Charlie,+86-13911112222,wrong_format
+Zhou Wei,2023-06-20,Chengdu,Shoes,Blouse,5.0,300,1500.0,Cash,Platinum,Red,M,,,Express,1.0,NEWYEAR2023,Charlie,+86-13911112222,wrong_format
+Yang Hua,2023-02-11,Beijing,Kids,Coat,3.0,N/A,,Cash,Platinum,Green,S,15.0,No,Overnight,3.0,,Eva,+86-13911112222,wrong_format
+Li Hua,2023-05-01,Beijing,Men,Coat,,100,,WeChat Pay,Platinum,Red,S,15.0,No,,1.0,,David,,lihua@example.com
+Li Hua,2023-11-19,Shenzhen,Shoes,Belt,2.0,N/A,,Credit Card,,Red,M,15.0,No,Standard,5.0,,Charlie,+86-13911112222,wrong_format
+Zhang Yun,2023-01-26,Shanghai,Kids,Jeans,,500,,Alipay,Silver,,S,0.0,Yes,Standard,,SALE50,Eva,INVALID,
+Li Wei,2023-12-07,Beijing,Men,T-Shirt,1.0,100,100.0,Credit Card,Platinum,Blue,XL,10.0,,Standard,4.0,SALE50,Alice,+86-13911112222,liwei@example.com
+Wu Wei,2023-09-05,Beijing,Women,Skirt,3.0,300,900.0,Alipay,Gold,Green,XL,10.0,,Standard,3.0,SALE50,Eva,+86-13800000000,
+Liu Hua,2023-10-14,Shenzhen,Shoes,Handbag,,200,,Alipay,Platinum,Blue,One Size,5.0,,Overnight,3.0,NEWYEAR2023,David,INVALID,liuhua@example.com
+Zhao Tao,2023-05-30,Shanghai,Accessories,Socks,,200,,Credit Card,Silver,Blue,One Size,10.0,No,Standard,4.0,SALE50,Alice,,
+Zhang Tao,2023-08-05,Shanghai,Men,Shorts,2.0,500,1000.0,Cash,Gold,Blue,One Size,,,Overnight,3.0,NEWYEAR2023,Alice,+86-13911112222,zhangtao@example.com
+Yang Hua,2023-12-26,Shenzhen,Accessories,Jacket,5.0,500,2500.0,WeChat Pay,Silver,,S,,Yes,Overnight,5.0,NEWYEAR2023,Alice,+86-13800000000,
+Huang Lei,2023-09-27,Beijing,Kids,Hat,3.0,500,1500.0,Alipay,Silver,Blue,S,10.0,,Express,3.0,,Bob,INVALID,huanglei@example.com
+Liu Fang,2023-07-28,Beijing,Women,Belt,1.0,N/A,,Alipay,,White,XL,5.0,No,Standard,,,David,,liufang@example.com
+Yang Fang,2023-01-14,Guangzhou,Shoes,Coat,3.0,300,900.0,Cash,Platinum,Blue,S,,Yes,Standard,1.0,,Eva,INVALID,yangfang@example.com
+Chen Ming,2023-12-06,Guangzhou,Shoes,Socks,5.0,100,500.0,Alipay,,,S,15.0,,Standard,4.0,,David,,wrong_format
+Zhao Hua,2023-01-09,Guangzhou,Women,Scarf,2.0,100,200.0,Cash,,Red,M,15.0,,,5.0,NEWYEAR2023,Bob,,
+Zhou Qiang,2023-07-19,Chengdu,Kids,Scarf,,N/A,,Alipay,Silver,White,XL,5.0,No,,1.0,SALE50,Alice,,
+Zhang Fang,2023-09-15,Shanghai,Men,Belt,3.0,N/A,,WeChat Pay,Silver,,M,5.0,,Overnight,,,David,,zhangfang@example.com
+Wu Lei,2023-12-19,Beijing,Women,Sweater,2.0,300,600.0,Alipay,Silver,Green,S,15.0,,Standard,4.0,,Bob,+86-13800000000,wrong_format
+Huang Lei,2023-06-16,Shanghai,Shoes,Jeans,2.0,50,100.0,Cash,Silver,,M,10.0,No,Overnight,2.0,SALE50,David,INVALID,
+Huang Jun,2023-01-05,Shenzhen,Kids,Dress,1.0,300,300.0,WeChat Pay,Gold,White,M,0.0,,Standard,4.0,,Eva,,wrong_format
+Yang Yun,2023-03-27,Shanghai,Women,Suit,1.0,200,200.0,Alipay,,Black,S,0.0,Yes,,4.0,,Eva,+86-13911112222,wrong_format
+Wang Yun,2023-02-24,Beijing,Kids,Socks,1.0,50,50.0,Alipay,,Green,One Size,5.0,No,Standard,1.0,,Bob,+86-13911112222,wangyun@example.com
+Liu Lei,2023-01-30,Shanghai,Men,Belt,5.0,500,2500.0,Alipay,,Green,L,15.0,,Express,,NEWYEAR2023,Alice,,
+Zhang Ming,2023-09-30,Beijing,Men,Dress,2.0,500,1000.0,Credit Card,Silver,Red,S,10.0,,Overnight,5.0,,Eva,+86-13911112222,zhangming@example.com
+Li Jun,2023-05-18,Shenzhen,Men,T-Shirt,3.0,50,150.0,Credit Card,Gold,Red,L,15.0,Yes,Standard,3.0,SALE50,Eva,+86-13800000000,
+Zhao Tao,2023-11-02,Shanghai,Men,Scarf,1.0,50,50.0,Cash,,,L,10.0,No,Standard,4.0,NEWYEAR2023,Charlie,,wrong_format
+Yang Lei,2023-12-15,Shanghai,Accessories,Jacket,2.0,50,100.0,WeChat Pay,Gold,Green,M,,,Express,,,David,+86-13911112222,yanglei@example.com
+Li Jun,2023-05-19,Beijing,Kids,Blouse,2.0,300,600.0,WeChat Pay,Platinum,Black,One Size,15.0,,Overnight,1.0,NEWYEAR2023,Charlie,+86-13800000000,
+Yang Jun,2023-09-07,Chengdu,Women,Sweater,2.0,500,1000.0,Credit Card,Silver,White,M,15.0,,Express,,NEWYEAR2023,Bob,+86-13911112222,yangjun@example.com
+Wu Hua,2023-10-05,Guangzhou,Women,Jeans,5.0,50,250.0,WeChat Pay,,Black,M,10.0,No,Standard,5.0,NEWYEAR2023,Alice,INVALID,wrong_format
+Li Ming,2023-12-04,Shenzhen,Women,Shorts,2.0,200,400.0,Cash,Silver,Red,L,15.0,No,,2.0,NEWYEAR2023,Alice,INVALID,wrong_format
+Zhou Jun,2023-09-09,Beijing,Shoes,Jacket,1.0,100,100.0,Alipay,Silver,,L,5.0,,Express,2.0,SALE50,Bob,,zhoujun@example.com
+Yang Wei,2023-04-10,Beijing,Men,Scarf,2.0,100,200.0,Alipay,,Red,M,5.0,,Standard,1.0,,Bob,+86-13911112222,yangwei@example.com
+Zhao Wei,2023-12-23,Chengdu,Women,T-Shirt,3.0,50,150.0,Cash,,White,S,0.0,No,Express,2.0,SALE50,Eva,+86-13911112222,wrong_format
+Chen Lei,2023-05-05,Shenzhen,Men,Hat,3.0,N/A,,Credit Card,,,XL,0.0,,Overnight,5.0,NEWYEAR2023,Bob,+86-13800000000,chenlei@example.com
+Liu Xia,2023-03-23,Shenzhen,Kids,Sneakers,1.0,100,100.0,WeChat Pay,Gold,White,One Size,0.0,,,3.0,NEWYEAR2023,Alice,+86-13800000000,wrong_format
+Liu Xia,2023-08-28,Beijing,Men,Shorts,,500,,Cash,Gold,Black,One Size,0.0,Yes,Express,3.0,,Bob,+86-13911112222,
+Huang Yun,2023-11-21,Shanghai,Accessories,Belt,3.0,N/A,,WeChat Pay,Gold,Red,M,,No,Overnight,3.0,,Charlie,,huangyun@example.com
+Li Xia,2023-07-04,Shenzhen,Kids,Handbag,2.0,300,600.0,Cash,Silver,Green,M,,Yes,Overnight,3.0,NEWYEAR2023,Bob,+86-13800000000,wrong_format
+Zhang Fang,2023-07-15,Guangzhou,Shoes,Skirt,3.0,500,1500.0,WeChat Pay,Platinum,Green,S,10.0,,Standard,5.0,SALE50,Eva,,
+Zhou Ming,2023-07-05,Guangzhou,Women,Dress,2.0,100,200.0,WeChat Pay,Gold,Green,XL,15.0,Yes,Express,1.0,,Alice,,
+Yang Hua,2023-05-02,Shanghai,Kids,Handbag,3.0,500,1500.0,Alipay,,Blue,One Size,,Yes,Standard,2.0,NEWYEAR2023,Alice,,wrong_format
+Wu Qiang,2023-08-10,Beijing,Shoes,Scarf,2.0,100,200.0,WeChat Pay,Platinum,White,S,,No,,1.0,,Charlie,+86-13911112222,
+Wang Yun,2023-07-24,Beijing,Men,Socks,3.0,500,1500.0,Alipay,,,One Size,5.0,Yes,Standard,4.0,NEWYEAR2023,Eva,+86-13800000000,wangyun@example.com
+Wang Tao,2023-10-27,Shanghai,Men,Scarf,5.0,300,1500.0,Credit Card,Platinum,Blue,L,0.0,Yes,Overnight,2.0,NEWYEAR2023,David,+86-13911112222,wrong_format
+Liu Xia,2023-02-27,Shanghai,Women,Shorts,5.0,100,500.0,WeChat Pay,Platinum,,L,5.0,Yes,Express,4.0,NEWYEAR2023,Eva,INVALID,liuxia@example.com
+Wang Wei,2023-08-12,Shanghai,Women,Socks,2.0,N/A,,Credit Card,Platinum,Red,S,15.0,,Standard,3.0,,Eva,+86-13800000000,wrong_format
+Chen Ming,2023-11-05,Beijing,Men,Belt,1.0,200,200.0,Cash,Silver,,L,0.0,Yes,,,NEWYEAR2023,Charlie,,chenming@example.com
+Zhou Hua,2023-11-20,Beijing,Women,Blouse,2.0,300,600.0,Credit Card,Platinum,Red,M,0.0,Yes,,2.0,NEWYEAR2023,Charlie,INVALID,
+Zhang Qiang,2023-09-30,Beijing,Accessories,Sneakers,3.0,300,900.0,Cash,Silver,Red,L,,No,Express,3.0,SALE50,Bob,,zhangqiang@example.com
+Wu Hua,2023-05-31,Beijing,Men,Hat,3.0,100,300.0,WeChat Pay,,Red,M,10.0,,,2.0,SALE50,Eva,INVALID,wrong_format
+Wang Qiang,2023-01-08,Chengdu,Kids,Suit,2.0,100,200.0,Cash,Silver,Black,M,,Yes,Standard,1.0,NEWYEAR2023,Bob,INVALID,wangqiang@example.com
+Chen Fang,2023-04-10,Shanghai,Men,Shorts,,500,,Credit Card,Gold,Blue,XL,,,Standard,2.0,,Charlie,+86-13800000000,wrong_format
+Zhang Lei,2023-12-11,Shenzhen,Accessories,Handbag,,300,,Cash,Silver,Black,M,5.0,Yes,Overnight,1.0,NEWYEAR2023,Alice,INVALID,zhanglei@example.com
+Wang Jun,2023-03-14,Shenzhen,Kids,Coat,5.0,100,500.0,WeChat Pay,Gold,Blue,L,,,Express,1.0,,Charlie,,wrong_format
+Zhang Tao,2023-01-25,Chengdu,Kids,Handbag,3.0,300,900.0,Alipay,,Green,M,10.0,,,3.0,,Alice,,wrong_format
+Chen Fang,2023-05-11,Shenzhen,Accessories,Sweater,3.0,50,150.0,Alipay,Silver,White,One Size,10.0,,,2.0,,Bob,+86-13800000000,
+Zhou Xia,2023-10-13,Shanghai,Men,Skirt,,N/A,,WeChat Pay,Silver,White,XL,5.0,Yes,Overnight,4.0,SALE50,Eva,+86-13911112222,wrong_format
+Yang Yun,2023-10-07,Shenzhen,Women,Hat,5.0,200,1000.0,WeChat Pay,Gold,Green,XL,5.0,No,Overnight,,,Bob,+86-13800000000,yangyun@example.com
+Li Yun,2023-05-23,Shenzhen,Women,Scarf,1.0,100,100.0,WeChat Pay,Platinum,,XL,15.0,Yes,Overnight,1.0,NEWYEAR2023,David,INVALID,wrong_format
+Zhang Fang,2023-10-12,Beijing,Men,Hat,3.0,200,600.0,Cash,Platinum,Red,M,0.0,,,3.0,SALE50,Bob,INVALID,
+Zhang Tao,2023-06-20,Guangzhou,Kids,Sweater,1.0,200,200.0,Cash,Platinum,Green,S,10.0,No,,,SALE50,Eva,INVALID,
+Zhao Fang,2023-11-03,Chengdu,Men,Sneakers,5.0,N/A,,Cash,,White,S,5.0,No,Overnight,,NEWYEAR2023,Bob,INVALID,wrong_format
+Zhao Fang,2023-10-02,Chengdu,Shoes,Hat,1.0,200,200.0,Alipay,Gold,White,M,15.0,Yes,Express,4.0,SALE50,Charlie,+86-13800000000,
+Liu Yun,2023-04-04,Chengdu,Accessories,Sweater,3.0,100,300.0,Alipay,,Green,One Size,0.0,Yes,Overnight,,SALE50,Charlie,+86-13911112222,liuyun@example.com
+Wu Lei,2023-02-17,Chengdu,Men,T-Shirt,1.0,200,200.0,Alipay,Silver,Red,One Size,,,Overnight,2.0,,Eva,+86-13911112222,wulei@example.com
+Zhang Ming,2023-09-05,Shenzhen,Kids,Blouse,3.0,300,900.0,Credit Card,Platinum,Blue,One Size,10.0,,Express,,SALE50,Bob,,zhangming@example.com
+Huang Lei,2023-06-08,Beijing,Shoes,Scarf,2.0,200,400.0,WeChat Pay,Silver,Red,L,,Yes,Standard,1.0,,Charlie,INVALID,
+Wu Ming,2023-05-14,Chengdu,Women,Dress,3.0,200,600.0,Cash,Platinum,Blue,S,,No,,,NEWYEAR2023,Charlie,+86-13800000000,
+Wang Xia,2023-10-04,Guangzhou,Men,T-Shirt,1.0,N/A,,Alipay,Silver,Blue,S,10.0,Yes,Overnight,2.0,,Charlie,,
+Zhang Fang,2023-01-13,Beijing,Shoes,Jeans,5.0,300,1500.0,Cash,Silver,Green,One Size,0.0,No,Express,1.0,NEWYEAR2023,Bob,,
+Li Wei,2023-12-19,Shanghai,Men,Handbag,3.0,N/A,,Credit Card,Silver,,L,15.0,,Overnight,1.0,,Bob,INVALID,liwei@example.com
+Zhou Lei,2023-07-07,Shenzhen,Accessories,T-Shirt,5.0,500,2500.0,Credit Card,Gold,Black,L,10.0,Yes,Standard,1.0,,Bob,+86-13800000000,wrong_format
+Li Jun,2023-08-26,Guangzhou,Kids,Jacket,,500,,Cash,Platinum,Black,S,,Yes,,5.0,NEWYEAR2023,Alice,+86-13800000000,lijun@example.com
+Li Tao,2023-01-18,Beijing,Men,Blouse,2.0,200,400.0,Alipay,,,M,,No,,4.0,SALE50,Bob,+86-13911112222,
+Yang Hua,2023-03-12,Beijing,Men,Shorts,2.0,300,600.0,WeChat Pay,Silver,Green,One Size,15.0,,,1.0,NEWYEAR2023,Charlie,INVALID,wrong_format
+Liu Lei,2023-04-04,Chengdu,Kids,Hat,,100,,Alipay,,Black,M,5.0,No,Overnight,5.0,,Eva,INVALID,liulei@example.com
+Li Hua,2023-01-30,Shenzhen,Women,Jeans,2.0,300,600.0,WeChat Pay,,Green,XL,5.0,No,Standard,5.0,NEWYEAR2023,Charlie,+86-13800000000,lihua@example.com
+Chen Jun,2023-05-30,Beijing,Kids,Scarf,3.0,200,600.0,Alipay,Silver,Black,S,5.0,,Standard,5.0,NEWYEAR2023,Bob,INVALID,wrong_format
+Liu Lei,2023-01-29,Shenzhen,Kids,Hat,1.0,500,500.0,Credit Card,,Black,M,5.0,,Overnight,3.0,SALE50,David,+86-13800000000,wrong_format
+Chen Wei,2023-04-27,Beijing,Men,Suit,5.0,300,1500.0,WeChat Pay,Gold,Blue,XL,15.0,No,Overnight,5.0,SALE50,Charlie,+86-13800000000,chenwei@example.com
+Huang Lei,2023-08-28,Shenzhen,Kids,Shorts,3.0,200,600.0,Credit Card,Gold,White,L,0.0,,Overnight,3.0,SALE50,Alice,+86-13800000000,wrong_format
+Chen Hua,2023-07-11,Guangzhou,Men,T-Shirt,2.0,500,1000.0,Alipay,Gold,Blue,XL,15.0,No,,1.0,SALE50,Eva,+86-13911112222,chenhua@example.com
+Huang Lei,2023-08-22,Chengdu,Women,Coat,5.0,200,1000.0,WeChat Pay,Silver,Red,XL,10.0,Yes,Express,2.0,NEWYEAR2023,Charlie,,
+Zhao Lei,2023-01-16,Chengdu,Women,Blouse,2.0,50,100.0,WeChat Pay,,White,One Size,,Yes,Standard,4.0,,David,+86-13800000000,zhaolei@example.com
+Zhou Wei,2023-11-19,Shanghai,Shoes,Belt,3.0,300,900.0,Cash,Silver,Red,XL,0.0,Yes,Standard,1.0,NEWYEAR2023,David,INVALID,wrong_format
+Wang Yun,2023-03-17,Beijing,Women,Coat,3.0,N/A,,Cash,,,M,15.0,Yes,Overnight,,,David,,
+Huang Tao,2023-08-08,Guangzhou,Accessories,Hat,1.0,N/A,,Credit Card,Platinum,Black,One Size,15.0,No,Overnight,,,Eva,INVALID,huangtao@example.com
+Li Qiang,2023-11-15,Beijing,Accessories,Coat,,300,,Credit Card,Platinum,Red,L,0.0,Yes,Express,,,Eva,,liqiang@example.com
+Zhou Yun,2023-01-30,Chengdu,Shoes,Blouse,1.0,300,300.0,Alipay,,,XL,10.0,No,Express,5.0,SALE50,Eva,,zhouyun@example.com
+Chen Qiang,2023-10-24,Guangzhou,Shoes,Belt,2.0,200,400.0,WeChat Pay,Gold,Red,M,15.0,,,5.0,,Alice,,wrong_format
+Zhou Qiang,2023-01-24,Beijing,Kids,Shorts,3.0,100,300.0,Alipay,,Green,M,0.0,No,Overnight,4.0,,Bob,INVALID,wrong_format
+Huang Fang,2023-12-12,Chengdu,Men,Socks,5.0,100,500.0,Cash,Platinum,Black,M,0.0,,Standard,4.0,,Bob,INVALID,huangfang@example.com
+Liu Ming,2023-05-05,Beijing,Shoes,Shorts,5.0,N/A,,Cash,,Blue,XL,0.0,Yes,Overnight,3.0,,Bob,+86-13911112222,
+Wang Wei,2023-04-24,Chengdu,Shoes,Sneakers,2.0,50,100.0,Cash,Silver,Red,L,10.0,No,Standard,4.0,NEWYEAR2023,David,,
+Zhou Tao,2023-10-23,Chengdu,Men,Dress,2.0,500,1000.0,Credit Card,Platinum,Green,M,15.0,,Express,4.0,,Eva,+86-13911112222,zhoutao@example.com
+Zhang Fang,2023-04-28,Chengdu,Men,Belt,5.0,100,500.0,Alipay,,Black,One Size,0.0,,Overnight,2.0,,Charlie,INVALID,zhangfang@example.com
+Zhao Hua,2023-10-03,Shanghai,Women,Scarf,5.0,500,2500.0,Credit Card,Silver,White,S,,Yes,Overnight,2.0,,Eva,INVALID,wrong_format
+Wang Lei,2023-01-13,Shanghai,Shoes,Sweater,2.0,N/A,,Alipay,,Green,One Size,5.0,,Standard,5.0,SALE50,Eva,INVALID,
+Huang Lei,2023-09-08,Shenzhen,Women,Belt,1.0,100,100.0,Cash,Platinum,Green,S,15.0,No,,5.0,SALE50,Alice,INVALID,
+Yang Wei,2023-12-03,Shanghai,Men,Suit,2.0,200,400.0,WeChat Pay,,Red,XL,0.0,,Standard,1.0,NEWYEAR2023,Eva,+86-13911112222,
+Zhang Xia,2023-03-17,Chengdu,Accessories,Sneakers,1.0,100,100.0,Credit Card,Silver,Green,XL,10.0,,Standard,,NEWYEAR2023,David,,
+Yang Fang,2023-02-15,Shanghai,Kids,Coat,5.0,100,500.0,Credit Card,,Green,S,,No,Express,3.0,NEWYEAR2023,Bob,+86-13911112222,wrong_format
+Chen Hua,2023-06-11,Guangzhou,Shoes,Sneakers,2.0,N/A,,Alipay,Platinum,Green,One Size,,Yes,Express,,,Bob,,chenhua@example.com
+Zhao Lei,2023-04-09,Shanghai,Accessories,Belt,1.0,50,50.0,Cash,Silver,,L,5.0,No,Express,4.0,,David,INVALID,wrong_format
+Wu Lei,2023-07-10,Shenzhen,Shoes,Sweater,2.0,200,400.0,Alipay,Gold,Green,S,15.0,,Overnight,,NEWYEAR2023,David,+86-13911112222,wulei@example.com
+Liu Jun,2023-02-05,Shanghai,Accessories,Sneakers,3.0,300,900.0,Cash,Gold,Black,One Size,5.0,No,Overnight,1.0,NEWYEAR2023,Eva,+86-13911112222,
+Chen Tao,2023-07-14,Shenzhen,Women,T-Shirt,,200,,WeChat Pay,Silver,,One Size,0.0,No,Standard,4.0,NEWYEAR2023,Eva,,chentao@example.com
+Liu Lei,2023-07-14,Shenzhen,Accessories,Skirt,,200,,WeChat Pay,,Red,L,10.0,,Standard,2.0,NEWYEAR2023,Bob,,
+Wang Lei,2023-08-24,Shenzhen,Accessories,Suit,2.0,50,100.0,Credit Card,,Red,S,,,Overnight,3.0,NEWYEAR2023,Eva,+86-13911112222,
+Chen Qiang,2023-05-19,Chengdu,Shoes,Jeans,1.0,50,50.0,Alipay,Silver,Black,XL,,No,Standard,2.0,NEWYEAR2023,Eva,INVALID,wrong_format
+Li Qiang,2023-09-07,Chengdu,Kids,Belt,1.0,200,200.0,Cash,,White,L,10.0,Yes,,1.0,NEWYEAR2023,Charlie,INVALID,
+Wang Hua,2023-10-23,Chengdu,Accessories,Jeans,3.0,200,600.0,Cash,,,M,5.0,Yes,Overnight,2.0,,Alice,,wanghua@example.com
+Zhou Jun,2023-02-16,Shenzhen,Men,Shorts,5.0,500,2500.0,Cash,Gold,White,L,10.0,No,Standard,,SALE50,Alice,+86-13911112222,
+Li Qiang,2023-08-11,Chengdu,Shoes,T-Shirt,5.0,100,500.0,Credit Card,Platinum,Blue,L,15.0,No,Express,4.0,,Eva,+86-13911112222,wrong_format
+Wu Tao,2023-12-06,Shenzhen,Men,Hat,5.0,200,1000.0,Alipay,,Black,L,,Yes,Standard,1.0,,Alice,INVALID,
+Huang Lei,2023-04-30,Shanghai,Kids,Belt,5.0,N/A,,Credit Card,Gold,Black,XL,10.0,No,Overnight,4.0,SALE50,Bob,+86-13800000000,
+Wang Tao,2023-02-18,Guangzhou,Men,Skirt,,500,,Cash,Platinum,Green,One Size,0.0,No,Standard,3.0,NEWYEAR2023,David,+86-13911112222,wangtao@example.com
+Zhao Lei,2023-03-31,Shanghai,Women,Handbag,,N/A,,Credit Card,Platinum,,M,0.0,,Overnight,,,David,+86-13911112222,zhaolei@example.com
+Chen Jun,2023-08-14,Chengdu,Women,Jeans,2.0,50,100.0,Credit Card,Silver,Green,M,5.0,Yes,Overnight,4.0,SALE50,David,+86-13911112222,wrong_format
+Zhang Tao,2023-04-19,Chengdu,Women,Jacket,,50,,WeChat Pay,Platinum,Black,S,10.0,No,Overnight,1.0,SALE50,Bob,,wrong_format
+Chen Fang,2023-08-13,Chengdu,Accessories,T-Shirt,2.0,N/A,,Credit Card,Gold,Red,XL,10.0,Yes,Standard,1.0,,Eva,,wrong_format
+Yang Xia,2023-04-18,Shanghai,Accessories,Dress,5.0,N/A,,WeChat Pay,Gold,White,L,,No,Overnight,,,Bob,INVALID,
+Zhang Lei,2023-05-29,Chengdu,Kids,Shorts,1.0,100,100.0,Alipay,,Green,One Size,10.0,,Overnight,,,Bob,+86-13800000000,
+Chen Fang,2023-03-11,Shenzhen,Men,Belt,2.0,N/A,,Cash,Gold,,L,15.0,,,2.0,NEWYEAR2023,Alice,INVALID,wrong_format
+Li Wei,2023-01-16,Guangzhou,Shoes,Blouse,,100,,Cash,Silver,,S,0.0,Yes,Standard,3.0,,Eva,+86-13800000000,
+Zhao Jun,2023-06-17,Guangzhou,Women,Dress,,500,,Credit Card,Gold,,L,0.0,,,,NEWYEAR2023,Charlie,+86-13911112222,wrong_format
+Zhang Ming,2023-09-18,Beijing,Men,Suit,,100,,Credit Card,Silver,Black,L,15.0,,Express,,,Bob,,wrong_format
+Liu Wei,2023-03-30,Beijing,Women,Sweater,5.0,N/A,,Credit Card,Gold,Black,M,,No,Overnight,2.0,,Eva,+86-13800000000,liuwei@example.com
+Chen Hua,2023-08-29,Guangzhou,Men,Jeans,2.0,200,400.0,Alipay,,Blue,M,15.0,Yes,Overnight,1.0,,Bob,,wrong_format
+Wang Lei,2023-10-09,Beijing,Women,Coat,2.0,50,100.0,Credit Card,Gold,Blue,L,10.0,No,Express,2.0,,Bob,,
+Yang Tao,2023-12-26,Shenzhen,Men,Jacket,,300,,Credit Card,Silver,White,One Size,5.0,,Standard,5.0,NEWYEAR2023,Eva,+86-13800000000,wrong_format
+Wang Xia,2023-08-06,Guangzhou,Accessories,Socks,3.0,500,1500.0,WeChat Pay,,Black,L,10.0,,Standard,3.0,SALE50,Eva,+86-13800000000,
+Wu Lei,2023-01-21,Beijing,Kids,Handbag,3.0,100,300.0,Credit Card,Platinum,Green,XL,0.0,,Standard,3.0,SALE50,Bob,INVALID,wrong_format
+Huang Ming,2023-04-01,Beijing,Shoes,Handbag,3.0,50,150.0,Alipay,Platinum,Green,L,0.0,,Express,,NEWYEAR2023,David,+86-13911112222,
+Li Wei,2023-09-08,Beijing,Shoes,Hat,1.0,50,50.0,WeChat Pay,,Red,M,5.0,,Express,4.0,SALE50,Charlie,INVALID,wrong_format
+Zhao Qiang,2023-12-26,Shenzhen,Accessories,Jeans,3.0,50,150.0,Alipay,,Green,M,0.0,,Overnight,1.0,SALE50,Eva,INVALID,
+Wang Tao,2023-01-25,Shanghai,Men,Coat,2.0,N/A,,Alipay,Gold,Blue,XL,10.0,No,Express,3.0,NEWYEAR2023,David,+86-13800000000,wrong_format
+Chen Fang,2023-10-27,Beijing,Men,Coat,,500,,Credit Card,Gold,Red,One Size,,,Standard,3.0,NEWYEAR2023,Alice,,chenfang@example.com
+Li Jun,2023-05-14,Beijing,Shoes,Skirt,,50,,Credit Card,Platinum,Blue,XL,,No,Overnight,3.0,,Alice,INVALID,wrong_format
+Liu Yun,2023-07-27,Guangzhou,Men,Handbag,2.0,200,400.0,Alipay,Silver,,S,,Yes,Overnight,3.0,NEWYEAR2023,Eva,INVALID,wrong_format
+Wu Jun,2023-05-21,Shanghai,Accessories,Jacket,1.0,50,50.0,Alipay,Platinum,Red,One Size,10.0,Yes,Express,4.0,NEWYEAR2023,Bob,+86-13800000000,wrong_format
+Wang Tao,2023-03-06,Shanghai,Shoes,Suit,,300,,Cash,Silver,Blue,M,5.0,No,Express,3.0,NEWYEAR2023,David,+86-13911112222,wrong_format
+Wu Jun,2023-04-19,Shanghai,Shoes,Skirt,3.0,100,300.0,Alipay,Silver,,One Size,0.0,,Express,,,David,,
+Liu Hua,2023-12-16,Shenzhen,Accessories,Sweater,3.0,N/A,,Cash,Gold,Green,M,0.0,No,Express,4.0,,Eva,+86-13800000000,wrong_format
+Wu Qiang,2023-10-10,Beijing,Accessories,Coat,3.0,200,600.0,Cash,Platinum,,One Size,,Yes,,4.0,SALE50,Charlie,,wuqiang@example.com
+Yang Xia,2023-12-19,Shanghai,Accessories,T-Shirt,5.0,200,1000.0,Credit Card,Gold,,XL,10.0,Yes,Overnight,2.0,NEWYEAR2023,Charlie,,wrong_format
+Liu Tao,2023-12-16,Chengdu,Accessories,Sneakers,1.0,N/A,,WeChat Pay,Platinum,Red,One Size,15.0,Yes,Express,2.0,NEWYEAR2023,Alice,+86-13911112222,liutao@example.com
+Li Ming,2023-12-13,Shenzhen,Accessories,T-Shirt,2.0,200,400.0,Alipay,Platinum,Green,L,,,,1.0,SALE50,Charlie,+86-13911112222,wrong_format
+Wang Ming,2023-02-14,Beijing,Shoes,Handbag,,N/A,,Credit Card,,,L,,No,Express,1.0,,Eva,,
+Zhang Hua,2023-06-28,Shenzhen,Kids,Shorts,2.0,500,1000.0,Cash,,Green,L,15.0,,,,SALE50,David,,
+Zhou Qiang,2023-03-30,Shenzhen,Women,Jeans,1.0,100,100.0,WeChat Pay,Gold,Green,XL,0.0,No,Express,3.0,NEWYEAR2023,Bob,,
+Wang Xia,2023-08-07,Beijing,Men,Sneakers,1.0,300,300.0,Credit Card,Gold,Red,L,10.0,Yes,,,,Bob,+86-13911112222,wrong_format
+Zhou Wei,2023-02-12,Shenzhen,Men,Sweater,3.0,500,1500.0,Alipay,Gold,Red,L,,,Standard,2.0,,Alice,INVALID,
+Yang Yun,2023-03-10,Chengdu,Accessories,Shorts,2.0,100,200.0,Cash,,White,M,5.0,No,,5.0,NEWYEAR2023,Eva,+86-13800000000,
+Zhao Tao,2023-07-04,Shanghai,Shoes,Skirt,,300,,WeChat Pay,,Green,M,0.0,Yes,Overnight,1.0,,Eva,+86-13911112222,
+Zhou Tao,2023-09-15,Chengdu,Shoes,T-Shirt,2.0,N/A,,Cash,Gold,Green,S,10.0,,Standard,5.0,NEWYEAR2023,Bob,+86-13800000000,zhoutao@example.com
+Liu Hua,2023-08-17,Shenzhen,Accessories,Suit,1.0,100,100.0,Cash,Gold,Red,One Size,,,,3.0,NEWYEAR2023,Charlie,,
+Yang Fang,2023-06-10,Beijing,Women,Shorts,5.0,200,1000.0,Alipay,Silver,Black,XL,5.0,Yes,Express,4.0,NEWYEAR2023,Bob,+86-13800000000,
+Zhang Hua,2023-05-24,Shenzhen,Women,Belt,1.0,50,50.0,WeChat Pay,Platinum,,S,15.0,No,Standard,5.0,SALE50,Eva,+86-13800000000,wrong_format
+Wu Qiang,2023-11-05,Chengdu,Shoes,Jacket,3.0,200,600.0,WeChat Pay,Gold,White,L,5.0,,,1.0,,Eva,+86-13800000000,
+Yang Lei,2023-08-20,Guangzhou,Accessories,Skirt,,100,,Alipay,Platinum,White,One Size,10.0,Yes,Overnight,3.0,NEWYEAR2023,David,+86-13911112222,wrong_format
+Chen Hua,2023-03-15,Chengdu,Men,Shorts,1.0,200,200.0,Alipay,,White,XL,0.0,Yes,Standard,2.0,NEWYEAR2023,Eva,,wrong_format
+Wang Lei,2023-11-11,Beijing,Shoes,Dress,2.0,500,1000.0,Alipay,Silver,Red,XL,0.0,Yes,Standard,5.0,NEWYEAR2023,David,,
+Zhou Fang,2023-10-24,Beijing,Accessories,Blouse,2.0,50,100.0,Credit Card,Silver,,M,5.0,Yes,Standard,3.0,,Eva,+86-13911112222,wrong_format
+Zhou Yun,2023-04-03,Shanghai,Shoes,Shorts,,N/A,,Alipay,Platinum,,S,0.0,,,2.0,,David,+86-13911112222,
+Zhang Wei,2023-09-03,Shenzhen,Men,Scarf,3.0,100,300.0,Cash,Silver,White,M,15.0,,,3.0,,Alice,+86-13911112222,
+Huang Qiang,2023-05-17,Shenzhen,Women,Suit,3.0,100,300.0,WeChat Pay,Gold,Red,One Size,10.0,,Standard,5.0,SALE50,Charlie,INVALID,huangqiang@example.com
+Wu Jun,2023-11-27,Guangzhou,Women,Jacket,,100,,Cash,Gold,Blue,L,0.0,,Express,1.0,NEWYEAR2023,Eva,,wrong_format
+Wu Fang,2023-08-08,Beijing,Men,Blouse,,500,,Alipay,Silver,White,S,15.0,No,,1.0,,Alice,INVALID,
+Wu Yun,2023-12-12,Guangzhou,Women,Scarf,1.0,300,300.0,Alipay,Gold,Green,One Size,5.0,No,Express,1.0,,Eva,INVALID,wrong_format
+Huang Fang,2023-03-31,Beijing,Shoes,Socks,1.0,500,500.0,Cash,Gold,White,XL,5.0,,Standard,5.0,SALE50,Eva,+86-13911112222,
+Wang Jun,2023-11-06,Beijing,Men,Shorts,,300,,Cash,Gold,Blue,S,5.0,,Overnight,4.0,SALE50,Charlie,+86-13800000000,wrong_format
+Yang Qiang,2023-04-27,Guangzhou,Shoes,T-Shirt,2.0,50,100.0,Credit Card,,Green,S,0.0,,Standard,2.0,SALE50,Charlie,,
+Wang Tao,2023-12-29,Beijing,Kids,Belt,,200,,Cash,Gold,White,M,0.0,,Standard,5.0,NEWYEAR2023,David,INVALID,wrong_format
+Li Xia,2023-03-06,Beijing,Shoes,Handbag,2.0,50,100.0,Alipay,Platinum,Red,S,10.0,Yes,Overnight,3.0,SALE50,Alice,INVALID,
+Wu Tao,2023-07-19,Chengdu,Accessories,Blouse,2.0,200,400.0,Alipay,Platinum,,M,,Yes,Express,5.0,NEWYEAR2023,David,+86-13800000000,wrong_format
+Zhang Yun,2023-06-24,Shenzhen,Accessories,Handbag,,100,,Cash,Silver,Red,One Size,,Yes,Express,4.0,SALE50,Charlie,+86-13800000000,
+Zhou Qiang,2023-09-26,Chengdu,Kids,T-Shirt,1.0,300,300.0,Alipay,,Black,XL,10.0,No,,3.0,,Alice,+86-13800000000,wrong_format
+Chen Lei,2023-10-25,Chengdu,Shoes,Shorts,2.0,50,100.0,Cash,,White,L,0.0,No,Express,,NEWYEAR2023,David,+86-13800000000,
+Zhang Xia,2023-03-11,Shenzhen,Women,Jacket,,N/A,,WeChat Pay,,Black,One Size,15.0,Yes,,5.0,SALE50,Bob,,wrong_format
+Wang Wei,2023-03-30,Shanghai,Men,Suit,2.0,500,1000.0,Alipay,Gold,Blue,L,5.0,,Standard,,NEWYEAR2023,David,INVALID,
+Wang Jun,2023-07-29,Shenzhen,Accessories,Shorts,,300,,Cash,,Blue,S,0.0,,Express,,,Alice,+86-13911112222,
+Zhou Jun,2023-06-04,Beijing,Kids,Belt,3.0,100,300.0,Cash,Silver,Red,XL,5.0,Yes,Overnight,5.0,,Alice,+86-13911112222,
+Li Ming,2023-12-10,Shenzhen,Kids,Hat,1.0,50,50.0,Credit Card,Silver,Red,S,5.0,No,Overnight,2.0,SALE50,Eva,+86-13911112222,liming@example.com
+Chen Hua,2023-03-08,Beijing,Women,Jacket,2.0,100,200.0,WeChat Pay,,Blue,L,0.0,Yes,Express,1.0,,Bob,,
+Zhou Hua,2023-07-23,Chengdu,Shoes,Belt,3.0,200,600.0,WeChat Pay,Silver,Green,M,,,Standard,5.0,SALE50,Charlie,+86-13800000000,wrong_format
+Wu Qiang,2023-10-03,Shenzhen,Shoes,Hat,3.0,100,300.0,Credit Card,Gold,White,M,0.0,No,Overnight,1.0,NEWYEAR2023,Charlie,,wrong_format
+Zhou Lei,2023-01-14,Shanghai,Men,Handbag,,50,,Credit Card,Gold,White,S,,No,,1.0,NEWYEAR2023,Charlie,+86-13800000000,zhoulei@example.com
+Zhang Tao,2023-06-15,Guangzhou,Women,Jeans,2.0,200,400.0,Alipay,Silver,Blue,S,10.0,No,Standard,4.0,SALE50,Alice,+86-13800000000,
+Li Hua,2023-06-25,Shanghai,Kids,Sneakers,2.0,100,200.0,WeChat Pay,Gold,Blue,S,10.0,No,,,SALE50,Alice,+86-13800000000,
+Li Hua,2023-12-24,Chengdu,Kids,Sneakers,3.0,100,300.0,WeChat Pay,Platinum,Red,One Size,,Yes,Express,,NEWYEAR2023,Charlie,INVALID,
+Yang Xia,2023-03-24,Shanghai,Shoes,Handbag,1.0,50,50.0,WeChat Pay,Platinum,Black,One Size,,,Standard,4.0,SALE50,Alice,+86-13911112222,yangxia@example.com
+Yang Fang,2023-11-13,Beijing,Shoes,Socks,,500,,Credit Card,,White,S,10.0,Yes,Standard,3.0,NEWYEAR2023,Bob,+86-13911112222,
+Wang Yun,2023-02-21,Shanghai,Men,Skirt,3.0,200,600.0,WeChat Pay,Silver,Blue,M,0.0,Yes,Standard,1.0,,Eva,+86-13911112222,wrong_format
+Huang Yun,2023-05-06,Chengdu,Shoes,Hat,,50,,Cash,Platinum,White,S,10.0,Yes,Standard,3.0,SALE50,David,,huangyun@example.com
+Yang Hua,2023-09-01,Chengdu,Shoes,Hat,2.0,N/A,,Credit Card,Platinum,Blue,S,0.0,Yes,Overnight,4.0,,David,+86-13911112222,wrong_format
+Wang Fang,2023-05-01,Shanghai,Shoes,Coat,5.0,50,250.0,Cash,Gold,Blue,S,10.0,,Express,,SALE50,Charlie,+86-13800000000,wangfang@example.com
+Liu Tao,2023-08-07,Guangzhou,Men,Shorts,5.0,500,2500.0,Credit Card,,Black,S,,Yes,Standard,4.0,,Alice,+86-13911112222,wrong_format
+Zhao Jun,2023-01-18,Shenzhen,Kids,Skirt,5.0,N/A,,Alipay,,Black,M,10.0,Yes,Overnight,3.0,NEWYEAR2023,Eva,+86-13911112222,zhaojun@example.com
+Li Qiang,2023-02-19,Beijing,Kids,Socks,,50,,WeChat Pay,Platinum,,M,10.0,,Express,5.0,,Bob,INVALID,liqiang@example.com
+Yang Tao,2023-07-11,Chengdu,Accessories,Handbag,1.0,N/A,,Alipay,Gold,,L,,No,Express,5.0,NEWYEAR2023,Eva,+86-13911112222,wrong_format
+Li Ming,2023-09-04,Beijing,Shoes,Hat,,200,,Cash,Gold,Black,M,0.0,No,Standard,3.0,,Charlie,+86-13800000000,
+Yang Yun,2023-09-30,Beijing,Shoes,Handbag,2.0,50,100.0,Credit Card,Platinum,Red,M,,Yes,Express,4.0,,David,INVALID,
+Wang Qiang,2023-04-01,Chengdu,Accessories,Suit,1.0,500,500.0,Credit Card,Silver,Black,M,,Yes,Standard,3.0,NEWYEAR2023,David,,
+Chen Lei,2023-10-16,Chengdu,Men,Dress,5.0,300,1500.0,Alipay,Gold,Black,XL,10.0,,Standard,3.0,,Alice,INVALID,
+Liu Tao,2023-01-16,Shanghai,Men,Handbag,1.0,N/A,,WeChat Pay,,Green,One Size,0.0,,Overnight,4.0,SALE50,Eva,+86-13800000000,
+Chen Yun,2023-12-10,Guangzhou,Kids,Dress,3.0,100,300.0,Alipay,Silver,Black,XL,5.0,,,3.0,NEWYEAR2023,David,INVALID,
+Li Fang,2023-04-02,Guangzhou,Men,Skirt,2.0,500,1000.0,Cash,Silver,White,XL,,,Standard,5.0,SALE50,Charlie,+86-13800000000,
+Zhao Wei,2023-04-08,Beijing,Men,Belt,,100,,WeChat Pay,,Blue,One Size,10.0,No,,4.0,NEWYEAR2023,David,+86-13911112222,
+Liu Wei,2023-05-29,Beijing,Shoes,Belt,,100,,WeChat Pay,Silver,Blue,M,5.0,No,Express,2.0,,Charlie,,liuwei@example.com
+Zhou Xia,2023-05-13,Shanghai,Men,T-Shirt,5.0,N/A,,WeChat Pay,Silver,Green,L,,No,Standard,4.0,SALE50,Alice,+86-13911112222,wrong_format
+Wu Tao,2023-07-04,Shanghai,Accessories,Jeans,2.0,300,600.0,WeChat Pay,Gold,Blue,One Size,10.0,No,Express,4.0,,Eva,,wrong_format
+Zhao Wei,2023-07-02,Beijing,Kids,Jeans,1.0,300,300.0,Alipay,,Blue,M,15.0,,,,NEWYEAR2023,Eva,+86-13800000000,wrong_format
+Zhou Ming,2023-09-29,Shanghai,Men,Jacket,2.0,200,400.0,Alipay,Silver,Black,One Size,15.0,Yes,,5.0,NEWYEAR2023,Eva,,
+Huang Xia,2023-04-24,Beijing,Shoes,Shorts,5.0,100,500.0,Alipay,Silver,Red,S,5.0,Yes,Overnight,1.0,NEWYEAR2023,Charlie,,
+Liu Wei,2023-07-02,Chengdu,Kids,Sneakers,,50,,Cash,Platinum,White,M,,,Express,1.0,,Bob,INVALID,wrong_format
+Chen Tao,2023-12-30,Beijing,Women,Scarf,1.0,N/A,,Cash,,White,S,15.0,No,,,SALE50,Charlie,,
+Wang Fang,2023-08-19,Shanghai,Shoes,Shorts,3.0,500,1500.0,Cash,Silver,,S,,No,Standard,5.0,SALE50,Alice,INVALID,wrong_format
+Zhou Qiang,2023-12-21,Shenzhen,Men,T-Shirt,3.0,200,600.0,Credit Card,Platinum,White,XL,5.0,,,,SALE50,Eva,+86-13800000000,wrong_format
+Wang Fang,2023-08-17,Shanghai,Women,Handbag,3.0,N/A,,Credit Card,Silver,Blue,L,0.0,,Standard,2.0,NEWYEAR2023,Bob,+86-13911112222,wrong_format
+Chen Lei,2023-05-20,Chengdu,Shoes,Shorts,2.0,100,200.0,Alipay,Gold,Black,XL,10.0,Yes,Overnight,3.0,SALE50,David,+86-13911112222,
+Li Qiang,2023-11-08,Shenzhen,Accessories,Coat,3.0,100,300.0,Cash,,Red,XL,10.0,No,,2.0,NEWYEAR2023,Alice,,liqiang@example.com
+Zhang Hua,2023-01-21,Shenzhen,Women,Jacket,1.0,500,500.0,Alipay,Silver,Black,S,5.0,Yes,Standard,,SALE50,Eva,+86-13911112222,zhanghua@example.com
+Liu Lei,2023-07-02,Shanghai,Men,Jeans,5.0,300,1500.0,Alipay,Platinum,Black,One Size,5.0,Yes,Express,,SALE50,Eva,INVALID,liulei@example.com
+Yang Jun,2023-02-01,Shanghai,Kids,Blouse,1.0,500,500.0,Alipay,Gold,Green,XL,,,,2.0,SALE50,Eva,,
+Zhou Jun,2023-06-01,Shanghai,Men,Coat,1.0,200,200.0,Cash,Platinum,Blue,L,5.0,Yes,,1.0,NEWYEAR2023,Bob,+86-13911112222,zhoujun@example.com
+Li Fang,2023-10-21,Shenzhen,Shoes,T-Shirt,5.0,N/A,,Credit Card,,Green,XL,,Yes,,4.0,NEWYEAR2023,Alice,,
+Chen Wei,2023-12-05,Shenzhen,Women,T-Shirt,,500,,WeChat Pay,Silver,Black,XL,5.0,Yes,Express,5.0,SALE50,Charlie,INVALID,wrong_format
+Wang Xia,2023-01-24,Shenzhen,Shoes,Jeans,2.0,300,600.0,Cash,Gold,,XL,,,Overnight,5.0,SALE50,Alice,INVALID,wrong_format
+Wang Xia,2023-11-06,Beijing,Kids,Handbag,1.0,500,500.0,Cash,Silver,Green,M,0.0,,Standard,5.0,NEWYEAR2023,Eva,INVALID,
+Zhou Ming,2023-10-05,Shanghai,Men,Sneakers,5.0,200,1000.0,Credit Card,,Black,M,,Yes,Standard,2.0,NEWYEAR2023,Alice,+86-13800000000,zhouming@example.com
+Yang Fang,2023-08-04,Chengdu,Kids,Shorts,,50,,Alipay,,Green,M,5.0,,Standard,,SALE50,Alice,+86-13911112222,
+Zhou Jun,2023-08-28,Chengdu,Accessories,Socks,1.0,50,50.0,Credit Card,Gold,White,M,,Yes,Standard,3.0,SALE50,Alice,+86-13911112222,wrong_format
+Zhou Qiang,2023-03-15,Shenzhen,Kids,Scarf,2.0,100,200.0,Cash,,Blue,One Size,10.0,No,,4.0,NEWYEAR2023,Eva,+86-13911112222,
+Huang Fang,2023-12-29,Chengdu,Kids,Handbag,1.0,100,100.0,Cash,Gold,Red,One Size,0.0,,,5.0,,David,INVALID,wrong_format
+Liu Tao,2023-06-01,Guangzhou,Women,Belt,5.0,300,1500.0,Cash,Gold,Black,One Size,15.0,No,Overnight,2.0,NEWYEAR2023,Alice,INVALID,wrong_format
+Wang Jun,2023-03-02,Guangzhou,Kids,Coat,5.0,50,250.0,WeChat Pay,Platinum,Red,XL,,Yes,Standard,5.0,SALE50,Bob,,wangjun@example.com
+Wu Fang,2023-08-12,Shenzhen,Women,T-Shirt,5.0,N/A,,Alipay,Platinum,Green,XL,5.0,Yes,Standard,3.0,SALE50,Eva,+86-13800000000,wufang@example.com
+Yang Hua,2023-09-16,Shanghai,Kids,Hat,3.0,500,1500.0,WeChat Pay,,,One Size,10.0,,Express,4.0,,Eva,+86-13911112222,wrong_format
+Wu Jun,2023-03-10,Chengdu,Accessories,Belt,5.0,500,2500.0,Alipay,Gold,Black,One Size,10.0,,Express,1.0,,Charlie,+86-13911112222,wujun@example.com
+Li Ming,2023-10-28,Shanghai,Kids,Blouse,3.0,50,150.0,Cash,Silver,Blue,L,10.0,Yes,Express,,SALE50,Charlie,,liming@example.com
+Chen Wei,2023-03-16,Shanghai,Kids,Hat,3.0,50,150.0,Credit Card,Platinum,White,S,10.0,No,Express,5.0,NEWYEAR2023,Charlie,+86-13800000000,chenwei@example.com
+Yang Yun,2023-07-09,Beijing,Accessories,Skirt,5.0,50,250.0,Credit Card,Gold,White,S,5.0,,,5.0,SALE50,Eva,+86-13800000000,yangyun@example.com
+Liu Lei,2023-12-01,Chengdu,Kids,Coat,,100,,WeChat Pay,Gold,White,One Size,0.0,No,Overnight,2.0,NEWYEAR2023,David,INVALID,wrong_format
+Wu Jun,2023-03-30,Guangzhou,Shoes,Coat,3.0,500,1500.0,WeChat Pay,,White,One Size,10.0,No,Express,1.0,,Charlie,,wujun@example.com
+Wang Lei,2023-03-28,Shanghai,Kids,Blouse,2.0,200,400.0,Cash,Platinum,Green,M,10.0,Yes,Standard,5.0,,Eva,,wanglei@example.com
+Chen Hua,2023-01-18,Beijing,Women,T-Shirt,,100,,WeChat Pay,Gold,Black,S,15.0,No,Standard,3.0,,Bob,+86-13800000000,wrong_format
+Liu Tao,2023-01-24,Shanghai,Men,Sneakers,5.0,100,500.0,Alipay,Silver,Green,One Size,0.0,,Express,5.0,SALE50,Alice,,liutao@example.com
+Liu Hua,2023-07-30,Chengdu,Men,Sweater,,300,,Credit Card,Platinum,,M,15.0,Yes,Overnight,4.0,,Bob,+86-13800000000,
+Wang Ming,2023-12-23,Chengdu,Kids,Jeans,3.0,300,900.0,Cash,Platinum,Black,XL,10.0,No,,,,Alice,+86-13911112222,wrong_format
+Huang Lei,2023-01-29,Guangzhou,Men,Hat,5.0,500,2500.0,Credit Card,Gold,Blue,One Size,10.0,No,Standard,1.0,SALE50,Eva,+86-13800000000,huanglei@example.com
+Wang Fang,2023-01-12,Chengdu,Women,Jeans,,500,,Credit Card,,Green,L,10.0,No,Standard,,NEWYEAR2023,Eva,+86-13911112222,wangfang@example.com
+Chen Tao,2023-10-17,Shenzhen,Men,Blouse,2.0,300,600.0,Cash,Silver,Green,XL,10.0,Yes,Overnight,3.0,SALE50,Eva,+86-13911112222,chentao@example.com
+Yang Lei,2023-09-06,Shenzhen,Accessories,Jacket,3.0,300,900.0,Alipay,,Red,XL,,No,,5.0,SALE50,Eva,+86-13911112222,yanglei@example.com
+Zhang Hua,2023-07-17,Shanghai,Kids,Socks,,N/A,,WeChat Pay,Silver,Red,L,10.0,Yes,Standard,4.0,,Alice,+86-13911112222,wrong_format
+Zhou Ming,2023-03-18,Chengdu,Men,Dress,,N/A,,Credit Card,Gold,White,L,0.0,,Overnight,5.0,,Charlie,,wrong_format
+Chen Jun,2023-02-04,Guangzhou,Accessories,Jeans,,N/A,,Credit Card,Silver,,L,5.0,,Express,3.0,SALE50,Alice,+86-13800000000,wrong_format
+Chen Wei,2023-11-02,Guangzhou,Shoes,Sweater,,50,,WeChat Pay,Silver,White,XL,15.0,Yes,Overnight,2.0,,David,INVALID,chenwei@example.com
+Zhao Fang,2023-01-03,Guangzhou,Women,Suit,,500,,Alipay,Gold,Red,XL,10.0,Yes,Standard,5.0,,David,+86-13800000000,wrong_format
+Wang Yun,2023-01-01,Beijing,Accessories,T-Shirt,1.0,200,200.0,Credit Card,,,L,5.0,No,Standard,,SALE50,David,+86-13800000000,wangyun@example.com
+Zhao Qiang,2023-05-04,Shanghai,Women,Coat,1.0,300,300.0,Cash,Platinum,Black,One Size,5.0,No,Overnight,1.0,SALE50,Eva,+86-13800000000,zhaoqiang@example.com
+Yang Yun,2023-01-16,Shenzhen,Women,Sneakers,2.0,500,1000.0,WeChat Pay,,Black,L,0.0,,Express,4.0,SALE50,Eva,+86-13800000000,
+Li Jun,2023-08-03,Guangzhou,Accessories,Handbag,1.0,500,500.0,Cash,Silver,Blue,L,10.0,No,,3.0,NEWYEAR2023,Charlie,,lijun@example.com
+Wu Xia,2023-12-23,Guangzhou,Accessories,Handbag,1.0,100,100.0,Credit Card,Gold,,M,0.0,No,Overnight,3.0,NEWYEAR2023,David,+86-13800000000,
+Zhao Yun,2023-07-13,Chengdu,Men,Hat,1.0,200,200.0,Credit Card,Gold,Blue,XL,5.0,Yes,Express,2.0,SALE50,Charlie,+86-13911112222,
+Zhang Xia,2023-03-18,Chengdu,Kids,Handbag,3.0,200,600.0,Credit Card,Silver,,L,0.0,No,Overnight,2.0,SALE50,Charlie,INVALID,wrong_format
+Li Wei,2023-02-27,Shenzhen,Men,Belt,2.0,300,600.0,WeChat Pay,Gold,Green,L,10.0,Yes,Express,3.0,,Eva,INVALID,
+Li Wei,2023-07-21,Shenzhen,Accessories,Sneakers,5.0,500,2500.0,Credit Card,Silver,Blue,L,15.0,No,Express,4.0,NEWYEAR2023,Bob,+86-13800000000,
+Wu Tao,2023-01-10,Chengdu,Men,Handbag,,200,,Alipay,Gold,Blue,S,,No,,1.0,,Charlie,+86-13800000000,wutao@example.com
+Huang Wei,2023-12-03,Guangzhou,Accessories,Jacket,,100,,Cash,,,L,15.0,,Express,3.0,,Eva,+86-13800000000,
+Yang Jun,2023-09-25,Chengdu,Shoes,T-Shirt,1.0,500,500.0,Cash,,White,XL,10.0,No,Standard,1.0,NEWYEAR2023,Alice,,
+Li Wei,2023-12-13,Shenzhen,Kids,Sneakers,,50,,Cash,,Green,L,15.0,Yes,Standard,,SALE50,Alice,+86-13800000000,liwei@example.com
+Huang Wei,2023-09-04,Guangzhou,Men,Jeans,5.0,300,1500.0,WeChat Pay,Silver,,M,,Yes,Standard,1.0,SALE50,Alice,+86-13800000000,wrong_format
+Huang Wei,2023-12-09,Beijing,Women,Handbag,5.0,N/A,,WeChat Pay,Gold,Blue,XL,15.0,No,,2.0,NEWYEAR2023,Bob,INVALID,huangwei@example.com
+Zhang Jun,2023-04-18,Guangzhou,Shoes,Jeans,2.0,50,100.0,Cash,,White,One Size,10.0,Yes,Overnight,4.0,,Bob,+86-13911112222,zhangjun@example.com
+Wang Xia,2023-02-08,Chengdu,Accessories,Sweater,2.0,300,600.0,WeChat Pay,Silver,Red,One Size,5.0,No,,2.0,,Bob,+86-13911112222,wrong_format
+Yang Tao,2023-09-14,Guangzhou,Women,Jeans,3.0,200,600.0,Alipay,Gold,Blue,M,15.0,No,Express,,SALE50,Charlie,,
+Zhang Wei,2023-04-17,Guangzhou,Accessories,Dress,2.0,100,200.0,Credit Card,Gold,Red,M,15.0,,Standard,3.0,SALE50,Alice,,wrong_format
+Zhang Wei,2023-03-25,Shanghai,Men,Socks,5.0,200,1000.0,Cash,Silver,Blue,XL,,No,Standard,1.0,,David,+86-13800000000,
+Huang Qiang,2023-10-11,Chengdu,Kids,Belt,1.0,100,100.0,Credit Card,Platinum,Red,M,,No,Standard,4.0,SALE50,Charlie,+86-13911112222,huangqiang@example.com
+Wu Ming,2023-02-05,Shenzhen,Shoes,Blouse,2.0,N/A,,Alipay,Gold,White,L,5.0,,Standard,,NEWYEAR2023,Eva,+86-13800000000,
+Liu Qiang,2023-03-12,Guangzhou,Shoes,Suit,3.0,200,600.0,Cash,,Blue,S,,,Express,,,Eva,,
+Wu Jun,2023-09-07,Shanghai,Accessories,Socks,,100,,Alipay,,Black,One Size,5.0,,,,SALE50,Charlie,INVALID,wujun@example.com
+Wu Yun,2023-09-28,Shenzhen,Men,Scarf,5.0,50,250.0,Cash,Silver,White,S,,Yes,,2.0,,Eva,INVALID,wrong_format
+Huang Ming,2023-04-10,Shanghai,Men,Skirt,3.0,500,1500.0,WeChat Pay,Platinum,Blue,M,0.0,No,Overnight,1.0,SALE50,David,,wrong_format
+Wu Jun,2023-11-21,Shanghai,Accessories,Jacket,1.0,50,50.0,Credit Card,Silver,Green,L,15.0,No,Overnight,4.0,SALE50,Charlie,,
+Zhang Xia,2023-12-07,Chengdu,Shoes,Sweater,5.0,200,1000.0,Alipay,Silver,Black,XL,10.0,,Standard,3.0,,Charlie,+86-13911112222,wrong_format
+Chen Hua,2023-01-19,Shanghai,Women,Scarf,3.0,50,150.0,Alipay,Silver,White,S,0.0,,,3.0,NEWYEAR2023,David,INVALID,chenhua@example.com
+Chen Fang,2023-08-25,Chengdu,Shoes,Sneakers,2.0,100,200.0,WeChat Pay,Silver,Red,S,0.0,,,2.0,SALE50,David,+86-13911112222,
+Liu Jun,2023-06-22,Shenzhen,Kids,Sweater,1.0,100,100.0,Credit Card,Gold,Red,M,15.0,No,Overnight,3.0,,Eva,,wrong_format
+Li Qiang,2023-11-15,Shenzhen,Kids,Jeans,1.0,N/A,,WeChat Pay,,Blue,XL,5.0,,Express,4.0,,Eva,,wrong_format
+Wang Tao,2023-11-04,Beijing,Shoes,T-Shirt,5.0,200,1000.0,Cash,Platinum,Blue,S,0.0,,Overnight,5.0,,Bob,,wrong_format
+Wu Tao,2023-11-11,Shanghai,Shoes,Skirt,1.0,100,100.0,Cash,Platinum,,L,15.0,Yes,Express,2.0,NEWYEAR2023,Bob,+86-13800000000,wutao@example.com
+Zhang Hua,2023-04-24,Guangzhou,Shoes,T-Shirt,2.0,N/A,,WeChat Pay,Silver,Red,S,10.0,Yes,Overnight,2.0,NEWYEAR2023,Charlie,+86-13911112222,wrong_format
+Liu Fang,2023-08-31,Shenzhen,Kids,Belt,,100,,Cash,Platinum,Green,M,0.0,No,Standard,4.0,,Bob,,wrong_format
+Zhao Jun,2023-12-05,Shanghai,Men,Coat,,100,,Cash,Silver,Red,One Size,0.0,,Standard,1.0,,David,INVALID,zhaojun@example.com
+Zhang Qiang,2023-09-29,Shanghai,Men,Shorts,1.0,100,100.0,Alipay,Platinum,Black,L,,Yes,Standard,2.0,NEWYEAR2023,Bob,+86-13800000000,wrong_format
+Zhao Ming,2023-02-04,Guangzhou,Accessories,Shorts,1.0,300,300.0,Credit Card,Platinum,Green,One Size,15.0,Yes,Standard,3.0,NEWYEAR2023,Charlie,+86-13911112222,
+Chen Tao,2023-11-03,Chengdu,Women,Shorts,3.0,N/A,,WeChat Pay,Silver,Red,XL,,Yes,Overnight,4.0,SALE50,Alice,INVALID,chentao@example.com
+Zhao Fang,2023-02-15,Shenzhen,Kids,Dress,1.0,N/A,,Credit Card,Platinum,Black,One Size,0.0,Yes,Standard,,SALE50,Eva,INVALID,
+Li Tao,2023-12-27,Beijing,Women,Skirt,1.0,50,50.0,WeChat Pay,Platinum,Blue,S,5.0,Yes,Overnight,3.0,SALE50,David,+86-13911112222,wrong_format
+Zhao Hua,2023-04-25,Shenzhen,Men,Shorts,3.0,100,300.0,Cash,Gold,,XL,,No,Overnight,4.0,,Bob,+86-13911112222,zhaohua@example.com
+Chen Fang,2023-01-01,Shenzhen,Women,Suit,2.0,50,100.0,Credit Card,Platinum,Blue,M,0.0,,,1.0,NEWYEAR2023,Charlie,+86-13800000000,wrong_format
+Huang Qiang,2023-06-28,Shenzhen,Accessories,Jeans,1.0,300,300.0,Cash,Platinum,Blue,One Size,15.0,,Express,2.0,,Charlie,,huangqiang@example.com
+Liu Ming,2023-08-22,Shenzhen,Men,Belt,,50,,Credit Card,,Blue,L,,No,Standard,1.0,,Eva,+86-13800000000,wrong_format
+Wang Lei,2023-08-15,Beijing,Men,Blouse,1.0,N/A,,Alipay,Platinum,Red,S,0.0,No,,4.0,SALE50,Alice,+86-13911112222,
+Zhao Tao,2023-08-10,Shanghai,Kids,Handbag,2.0,200,400.0,Credit Card,Silver,,XL,5.0,Yes,,2.0,,Eva,INVALID,zhaotao@example.com
+Huang Tao,2023-04-19,Shenzhen,Accessories,Handbag,5.0,200,1000.0,Cash,Gold,Black,XL,5.0,,,5.0,SALE50,Eva,+86-13800000000,wrong_format
+Yang Yun,2023-09-19,Shanghai,Kids,Hat,1.0,200,200.0,WeChat Pay,Gold,,S,15.0,,Overnight,5.0,SALE50,Charlie,INVALID,yangyun@example.com
+Liu Hua,2023-08-03,Beijing,Shoes,Handbag,5.0,300,1500.0,Credit Card,,White,M,5.0,,Express,,NEWYEAR2023,David,INVALID,
+Huang Wei,2023-09-12,Beijing,Women,Skirt,1.0,500,500.0,Alipay,Gold,Black,M,0.0,No,Express,1.0,,Alice,+86-13911112222,
+Wu Xia,2023-01-04,Shenzhen,Men,Jeans,5.0,N/A,,WeChat Pay,,Green,XL,15.0,Yes,Standard,2.0,NEWYEAR2023,Charlie,INVALID,wuxia@example.com
+Zhao Yun,2023-02-21,Shanghai,Men,Scarf,3.0,50,150.0,WeChat Pay,Platinum,Green,M,5.0,,,4.0,SALE50,Bob,+86-13800000000,wrong_format
+Li Lei,2023-09-18,Shanghai,Accessories,Belt,5.0,100,500.0,WeChat Pay,Gold,Black,XL,0.0,No,Overnight,,NEWYEAR2023,David,+86-13911112222,lilei@example.com
+Huang Wei,2023-06-15,Chengdu,Shoes,Dress,,50,,Alipay,Silver,Black,S,,Yes,Standard,2.0,NEWYEAR2023,Bob,+86-13911112222,huangwei@example.com
+Zhang Ming,2023-02-23,Guangzhou,Kids,Hat,1.0,500,500.0,Alipay,,Red,XL,10.0,,,2.0,NEWYEAR2023,Eva,+86-13800000000,
+Huang Hua,2023-12-01,Beijing,Women,Belt,5.0,300,1500.0,Cash,Silver,Blue,XL,0.0,No,Overnight,4.0,,Bob,,huanghua@example.com
+Chen Lei,2023-12-01,Beijing,Women,Skirt,,100,,Alipay,,Blue,S,,No,Overnight,5.0,NEWYEAR2023,Bob,INVALID,chenlei@example.com
+Chen Qiang,2023-05-26,Shenzhen,Accessories,Dress,1.0,N/A,,WeChat Pay,,,One Size,10.0,,,5.0,,Bob,+86-13911112222,chenqiang@example.com
+Wang Ming,2023-07-22,Beijing,Kids,Scarf,1.0,N/A,,WeChat Pay,Platinum,Green,M,5.0,Yes,,,SALE50,Alice,+86-13911112222,wangming@example.com
+Liu Yun,2023-01-24,Shenzhen,Kids,Sweater,,300,,WeChat Pay,,Green,L,15.0,No,Express,2.0,NEWYEAR2023,Charlie,+86-13800000000,liuyun@example.com
+Zhou Wei,2023-11-08,Chengdu,Shoes,Socks,3.0,300,900.0,Cash,Silver,Red,M,0.0,,Express,5.0,NEWYEAR2023,Charlie,+86-13800000000,zhouwei@example.com
+Huang Jun,2023-04-11,Chengdu,Men,Socks,1.0,50,50.0,Alipay,,Red,XL,10.0,,Standard,3.0,NEWYEAR2023,Eva,,wrong_format
+Li Tao,2023-04-21,Chengdu,Men,Blouse,3.0,500,1500.0,Alipay,Silver,White,M,0.0,,,4.0,NEWYEAR2023,Charlie,+86-13800000000,
+Wu Xia,2023-08-28,Chengdu,Shoes,Suit,,200,,WeChat Pay,Platinum,Red,L,0.0,No,Overnight,2.0,SALE50,David,+86-13911112222,wrong_format
+Wang Hua,2023-01-12,Chengdu,Shoes,Handbag,,300,,Cash,Gold,Red,S,,No,Overnight,5.0,SALE50,Eva,+86-13911112222,wanghua@example.com
+Yang Ming,2023-01-24,Shenzhen,Accessories,Handbag,,50,,Cash,Silver,,M,15.0,No,Express,1.0,NEWYEAR2023,Bob,,
+Liu Fang,2023-04-26,Beijing,Shoes,Dress,5.0,N/A,,Alipay,Platinum,,One Size,5.0,No,Overnight,5.0,,Bob,+86-13800000000,liufang@example.com
+Zhou Yun,2023-11-05,Beijing,Shoes,Jeans,1.0,200,200.0,Alipay,Gold,Red,XL,0.0,No,Overnight,2.0,,Bob,+86-13911112222,wrong_format
+Chen Tao,2023-11-18,Chengdu,Women,Hat,5.0,50,250.0,WeChat Pay,Gold,Blue,One Size,0.0,Yes,Overnight,2.0,NEWYEAR2023,Charlie,+86-13911112222,chentao@example.com
+Liu Yun,2023-01-25,Guangzhou,Kids,Suit,3.0,300,900.0,Alipay,Platinum,,One Size,,Yes,Express,1.0,,Bob,+86-13911112222,
+Yang Lei,2023-12-14,Chengdu,Accessories,Shorts,,500,,Alipay,Gold,,XL,10.0,,,5.0,,David,+86-13911112222,
+Wang Yun,2023-03-16,Beijing,Women,Blouse,1.0,300,300.0,WeChat Pay,,Blue,S,15.0,No,Standard,3.0,SALE50,Bob,+86-13911112222,wangyun@example.com
+Wang Qiang,2023-01-11,Beijing,Shoes,Suit,,300,,Credit Card,Gold,White,M,10.0,No,Express,2.0,SALE50,Eva,,wangqiang@example.com
+Wu Yun,2023-04-03,Shanghai,Women,Hat,,N/A,,WeChat Pay,Gold,Green,XL,,,,3.0,NEWYEAR2023,Alice,,wrong_format
+Li Yun,2023-06-12,Shenzhen,Men,Dress,3.0,300,900.0,WeChat Pay,,Green,One Size,10.0,Yes,Overnight,2.0,NEWYEAR2023,Charlie,+86-13800000000,
+Huang Xia,2023-10-07,Chengdu,Accessories,Skirt,,50,,Credit Card,Silver,Black,L,15.0,No,Standard,1.0,NEWYEAR2023,Eva,+86-13800000000,wrong_format
+Zhao Wei,2023-05-17,Beijing,Men,T-Shirt,,50,,Cash,,Red,One Size,10.0,Yes,,2.0,,Eva,+86-13800000000,
+Yang Fang,2023-11-12,Guangzhou,Accessories,Jeans,5.0,50,250.0,Alipay,Silver,Black,M,15.0,,Express,3.0,SALE50,Bob,,
+Wu Lei,2023-03-03,Chengdu,Accessories,Dress,,200,,Alipay,Silver,Red,One Size,,Yes,Overnight,4.0,,Bob,INVALID,
+Zhou Ming,2023-02-18,Chengdu,Kids,Belt,3.0,N/A,,Cash,Platinum,Green,S,10.0,Yes,Standard,5.0,NEWYEAR2023,Alice,+86-13800000000,wrong_format
+Huang Xia,2023-04-26,Chengdu,Accessories,Dress,,300,,Alipay,Silver,Green,S,5.0,Yes,Express,4.0,NEWYEAR2023,Bob,INVALID,
+Huang Wei,2023-07-20,Beijing,Accessories,Hat,2.0,100,200.0,Cash,Gold,Green,M,15.0,,Overnight,,NEWYEAR2023,David,+86-13911112222,wrong_format
+Chen Ming,2023-10-19,Guangzhou,Kids,Scarf,1.0,300,300.0,WeChat Pay,Gold,Blue,XL,,,Overnight,4.0,,Eva,+86-13800000000,chenming@example.com
+Zhou Fang,2023-01-11,Shanghai,Accessories,Belt,3.0,200,600.0,Credit Card,Silver,Green,XL,15.0,No,,1.0,NEWYEAR2023,Bob,,wrong_format
+Wang Hua,2023-10-29,Beijing,Women,Coat,1.0,200,200.0,Alipay,Silver,White,L,10.0,Yes,,4.0,,Charlie,+86-13911112222,wanghua@example.com
+Yang Ming,2023-05-08,Shanghai,Accessories,Socks,3.0,500,1500.0,Alipay,,,XL,0.0,Yes,Overnight,2.0,,Alice,+86-13911112222,
+Huang Xia,2023-01-27,Shenzhen,Kids,Suit,3.0,200,600.0,WeChat Pay,Silver,Red,One Size,15.0,No,Express,2.0,NEWYEAR2023,Alice,INVALID,wrong_format
+Zhang Tao,2023-09-09,Beijing,Accessories,Sneakers,,100,,Cash,,Green,L,,Yes,Express,4.0,NEWYEAR2023,Eva,+86-13800000000,
+Wu Hua,2023-02-28,Chengdu,Women,Belt,2.0,300,600.0,Alipay,,Blue,M,,No,,,SALE50,Charlie,+86-13911112222,wrong_format
+Zhou Xia,2023-11-22,Shanghai,Shoes,Jeans,,500,,WeChat Pay,Silver,Red,XL,,,Standard,,NEWYEAR2023,David,+86-13800000000,wrong_format
+Huang Ming,2023-03-21,Shanghai,Shoes,T-Shirt,1.0,50,50.0,Alipay,Platinum,Black,XL,5.0,,Standard,,,Bob,INVALID,huangming@example.com
+Liu Xia,2023-09-02,Guangzhou,Accessories,Suit,3.0,50,150.0,Credit Card,,Red,L,5.0,No,,,,David,INVALID,wrong_format
+Zhao Xia,2023-01-02,Beijing,Men,Jacket,3.0,N/A,,Cash,,Green,L,0.0,No,Standard,1.0,SALE50,Charlie,+86-13911112222,
+Wu Qiang,2023-02-26,Guangzhou,Men,Dress,1.0,200,200.0,WeChat Pay,Gold,White,XL,10.0,,Overnight,5.0,SALE50,Charlie,INVALID,
+Huang Tao,2023-05-31,Beijing,Shoes,Scarf,3.0,50,150.0,WeChat Pay,Gold,Blue,L,15.0,,Standard,1.0,SALE50,David,,
+Yang Hua,2023-06-25,Beijing,Shoes,Coat,1.0,300,300.0,Credit Card,Silver,,XL,10.0,,,5.0,,David,INVALID,wrong_format
+Liu Qiang,2023-12-06,Shanghai,Accessories,Blouse,3.0,200,600.0,Cash,,,One Size,10.0,,Standard,2.0,,Charlie,+86-13911112222,
+Wang Yun,2023-06-14,Shenzhen,Women,Socks,5.0,200,1000.0,WeChat Pay,Silver,,S,,Yes,,,SALE50,David,+86-13800000000,wrong_format
+Liu Tao,2023-02-17,Beijing,Shoes,Jacket,3.0,N/A,,WeChat Pay,Gold,White,S,10.0,No,,3.0,NEWYEAR2023,Bob,+86-13911112222,
+Zhang Qiang,2023-08-23,Shanghai,Kids,Hat,1.0,50,50.0,WeChat Pay,,Black,M,0.0,,Standard,,SALE50,Eva,+86-13800000000,wrong_format
+Zhao Hua,2023-10-15,Beijing,Men,Belt,1.0,500,500.0,WeChat Pay,,,One Size,10.0,Yes,,4.0,SALE50,Bob,+86-13800000000,
+Zhang Hua,2023-09-27,Chengdu,Kids,Blouse,1.0,200,200.0,Cash,Silver,,One Size,15.0,,Express,4.0,NEWYEAR2023,Eva,+86-13800000000,wrong_format
+Huang Jun,2023-05-23,Shanghai,Men,Blouse,1.0,200,200.0,Cash,Silver,Blue,M,5.0,Yes,Overnight,4.0,NEWYEAR2023,Alice,+86-13911112222,huangjun@example.com
+Wu Jun,2023-08-17,Beijing,Kids,T-Shirt,3.0,50,150.0,WeChat Pay,,Green,M,0.0,Yes,Express,1.0,NEWYEAR2023,Alice,INVALID,
+Liu Yun,2023-01-02,Beijing,Men,Shorts,1.0,N/A,,Cash,Silver,White,XL,5.0,,Express,1.0,SALE50,David,,wrong_format
+Yang Jun,2023-05-24,Shanghai,Shoes,Jeans,5.0,200,1000.0,Cash,Gold,Green,L,0.0,Yes,Overnight,3.0,,Eva,,yangjun@example.com
+Liu Lei,2023-05-22,Beijing,Accessories,Jeans,1.0,500,500.0,Alipay,Gold,,M,,No,Standard,4.0,,Alice,INVALID,wrong_format
+Zhao Tao,2023-04-08,Guangzhou,Accessories,Belt,1.0,100,100.0,Alipay,Gold,Blue,One Size,,,Overnight,4.0,NEWYEAR2023,Bob,INVALID,wrong_format
+Wu Xia,2023-01-22,Shenzhen,Women,Jacket,,500,,Credit Card,Silver,Blue,M,,No,,4.0,NEWYEAR2023,David,+86-13800000000,wuxia@example.com
+Chen Wei,2023-03-28,Guangzhou,Accessories,Jacket,,500,,Alipay,Platinum,White,L,15.0,No,Standard,5.0,SALE50,Eva,+86-13911112222,
+Huang Ming,2023-07-24,Guangzhou,Shoes,Sneakers,1.0,200,200.0,Cash,,,L,15.0,,Express,1.0,,Eva,+86-13911112222,wrong_format
+Zhou Lei,2023-03-23,Beijing,Accessories,Sneakers,2.0,200,400.0,Credit Card,,Black,M,0.0,No,,3.0,SALE50,Alice,+86-13800000000,wrong_format
+Yang Yun,2023-02-22,Beijing,Kids,Suit,5.0,500,2500.0,Alipay,Gold,,XL,10.0,,Express,2.0,NEWYEAR2023,Eva,,yangyun@example.com
+Wu Tao,2023-07-11,Beijing,Men,Skirt,3.0,N/A,,WeChat Pay,Platinum,Green,XL,0.0,,Overnight,4.0,SALE50,Eva,+86-13800000000,
+Huang Jun,2023-04-08,Guangzhou,Men,Sweater,1.0,100,100.0,Alipay,Platinum,White,S,,No,Overnight,5.0,,Eva,+86-13911112222,wrong_format
+Huang Fang,2023-04-06,Chengdu,Men,Coat,,300,,Cash,,White,S,15.0,,Standard,5.0,,Charlie,,
+Zhao Lei,2023-07-11,Chengdu,Women,Shorts,5.0,100,500.0,Cash,Silver,White,One Size,,No,Standard,4.0,,Eva,+86-13800000000,wrong_format
+Huang Hua,2023-10-29,Shenzhen,Women,Sneakers,2.0,100,200.0,Credit Card,Silver,Green,S,10.0,Yes,Standard,5.0,NEWYEAR2023,Alice,,
+Zhou Hua,2023-12-06,Beijing,Shoes,Sneakers,1.0,100,100.0,Credit Card,Platinum,Black,S,5.0,,Standard,4.0,NEWYEAR2023,David,INVALID,
+Chen Hua,2023-03-15,Beijing,Accessories,Skirt,3.0,N/A,,WeChat Pay,Gold,White,One Size,10.0,Yes,Express,,NEWYEAR2023,Bob,,wrong_format
+Wang Jun,2023-10-18,Shanghai,Accessories,Belt,5.0,300,1500.0,Alipay,,Green,M,,No,Overnight,3.0,NEWYEAR2023,Eva,+86-13911112222,wrong_format
+Zhao Qiang,2023-02-02,Beijing,Shoes,Skirt,,200,,Alipay,,Black,L,10.0,Yes,Standard,5.0,,Eva,,zhaoqiang@example.com
+Zhang Jun,2023-07-15,Beijing,Accessories,T-Shirt,2.0,N/A,,Alipay,Platinum,,S,0.0,No,,3.0,,Charlie,+86-13800000000,zhangjun@example.com
+Yang Hua,2023-07-10,Shenzhen,Shoes,Shorts,2.0,300,600.0,Cash,Platinum,,L,15.0,Yes,Standard,2.0,SALE50,Eva,,
+Li Ming,2023-02-17,Beijing,Men,Belt,2.0,50,100.0,WeChat Pay,Platinum,Black,S,5.0,Yes,Standard,1.0,NEWYEAR2023,Eva,INVALID,
+Wu Tao,2023-07-23,Shanghai,Accessories,T-Shirt,2.0,100,200.0,Alipay,Silver,Blue,One Size,10.0,,Overnight,2.0,SALE50,Eva,,
+Huang Xia,2023-01-31,Chengdu,Shoes,Jacket,,500,,Cash,Platinum,White,L,0.0,,Overnight,1.0,NEWYEAR2023,David,+86-13800000000,huangxia@example.com
+Zhao Yun,2023-10-24,Shenzhen,Men,Socks,,200,,Credit Card,,White,M,15.0,,,2.0,,Bob,+86-13800000000,zhaoyun@example.com
+Wang Jun,2023-04-19,Shenzhen,Accessories,Suit,5.0,300,1500.0,Cash,,White,XL,10.0,,Express,3.0,NEWYEAR2023,Bob,+86-13911112222,wrong_format
+Zhao Jun,2023-08-06,Chengdu,Men,Jeans,,50,,WeChat Pay,Silver,White,L,5.0,Yes,,2.0,SALE50,Charlie,+86-13800000000,wrong_format
+Huang Ming,2023-09-05,Guangzhou,Women,Suit,3.0,200,600.0,WeChat Pay,Gold,Black,One Size,,,,5.0,SALE50,Alice,,huangming@example.com
+Yang Wei,2023-08-05,Beijing,Women,Sneakers,,500,,Cash,Platinum,Blue,One Size,10.0,Yes,,,,Charlie,INVALID,wrong_format
+Liu Ming,2023-01-02,Beijing,Women,Dress,3.0,300,900.0,Credit Card,Platinum,Red,XL,10.0,,Standard,,SALE50,Bob,+86-13800000000,liuming@example.com
+Chen Wei,2023-08-04,Shanghai,Kids,Skirt,3.0,50,150.0,Credit Card,Silver,,One Size,5.0,Yes,Standard,2.0,NEWYEAR2023,Eva,+86-13911112222,wrong_format
+Li Ming,2023-05-28,Chengdu,Women,Skirt,1.0,100,100.0,Credit Card,,,One Size,0.0,No,Standard,3.0,,Bob,INVALID,liming@example.com
+Wang Fang,2023-06-27,Chengdu,Women,Sweater,2.0,100,200.0,Cash,Platinum,Blue,M,5.0,,Standard,1.0,,Charlie,+86-13800000000,wrong_format
+Chen Lei,2023-11-19,Shenzhen,Shoes,Scarf,5.0,N/A,,Cash,Silver,Green,M,0.0,Yes,,1.0,,Alice,+86-13800000000,chenlei@example.com
+Chen Lei,2023-01-14,Shanghai,Women,Handbag,3.0,100,300.0,Cash,Platinum,Blue,L,0.0,Yes,,3.0,,Bob,INVALID,
+Huang Jun,2023-02-01,Shanghai,Kids,Jacket,5.0,100,500.0,Credit Card,,Blue,One Size,10.0,Yes,Standard,4.0,NEWYEAR2023,Alice,,wrong_format
+Chen Fang,2023-06-10,Guangzhou,Men,Handbag,2.0,100,200.0,WeChat Pay,Platinum,Green,M,0.0,Yes,,5.0,,Alice,INVALID,chenfang@example.com
+Wu Tao,2023-06-28,Shenzhen,Accessories,Socks,5.0,100,500.0,Credit Card,Gold,,M,10.0,,,,NEWYEAR2023,Charlie,+86-13800000000,wrong_format
+Liu Fang,2023-01-26,Guangzhou,Women,Socks,5.0,N/A,,Credit Card,Gold,Green,L,5.0,,,,,Eva,INVALID,wrong_format
+Huang Tao,2023-10-04,Guangzhou,Women,Jacket,5.0,500,2500.0,Cash,,Green,One Size,15.0,No,Express,1.0,NEWYEAR2023,Alice,INVALID,
+Li Jun,2023-02-17,Shanghai,Men,Sweater,5.0,N/A,,Credit Card,Silver,White,L,15.0,,Standard,,NEWYEAR2023,Charlie,+86-13911112222,lijun@example.com
+Wang Hua,2023-11-06,Shanghai,Accessories,Hat,5.0,50,250.0,Alipay,,,M,0.0,,Overnight,,,Charlie,+86-13911112222,wanghua@example.com
+Zhou Fang,2023-03-03,Shanghai,Men,Sneakers,3.0,100,300.0,Alipay,,Red,One Size,,No,,5.0,NEWYEAR2023,Alice,+86-13800000000,
+Zhao Fang,2023-01-18,Guangzhou,Accessories,T-Shirt,5.0,300,1500.0,WeChat Pay,Silver,Blue,L,5.0,No,,5.0,SALE50,Alice,+86-13911112222,zhaofang@example.com
+Yang Xia,2023-05-03,Chengdu,Women,Sweater,3.0,N/A,,WeChat Pay,Platinum,White,M,15.0,,,4.0,SALE50,Eva,+86-13911112222,wrong_format
+Liu Ming,2023-02-08,Shanghai,Accessories,Suit,5.0,500,2500.0,Alipay,Silver,Black,M,0.0,Yes,Overnight,3.0,,Alice,,liuming@example.com
+Wang Hua,2023-11-29,Chengdu,Women,T-Shirt,,500,,Cash,Silver,Black,S,5.0,No,Express,4.0,NEWYEAR2023,Charlie,+86-13800000000,wanghua@example.com
+Liu Yun,2023-07-23,Shenzhen,Men,Coat,,N/A,,Credit Card,Platinum,Red,S,0.0,Yes,Standard,1.0,SALE50,Eva,,
+Chen Ming,2023-12-01,Chengdu,Men,Sweater,,100,,WeChat Pay,Gold,Blue,L,15.0,Yes,Standard,3.0,,Alice,+86-13800000000,
+Wang Yun,2023-02-17,Guangzhou,Kids,Dress,,50,,Credit Card,,Blue,XL,10.0,,Overnight,,SALE50,David,INVALID,wrong_format
+Zhao Fang,2023-11-16,Shenzhen,Women,Sweater,1.0,200,200.0,Credit Card,Platinum,Blue,L,15.0,Yes,,,SALE50,Bob,+86-13911112222,
+Zhao Jun,2023-01-27,Guangzhou,Shoes,Sweater,3.0,200,600.0,WeChat Pay,Gold,Black,XL,5.0,Yes,Standard,1.0,SALE50,David,+86-13911112222,
+Zhao Lei,2023-09-10,Beijing,Shoes,Blouse,,50,,Alipay,Platinum,Red,L,5.0,,Standard,3.0,SALE50,Eva,INVALID,
+Chen Qiang,2023-08-12,Shenzhen,Men,Blouse,1.0,300,300.0,Cash,Platinum,Red,L,0.0,,Overnight,3.0,,Eva,,wrong_format
+Wu Fang,2023-04-28,Shenzhen,Women,Skirt,1.0,N/A,,Cash,Gold,,S,5.0,No,,1.0,NEWYEAR2023,David,INVALID,wrong_format
+Yang Ming,2023-09-28,Shanghai,Shoes,Socks,,N/A,,WeChat Pay,,White,L,5.0,No,Express,4.0,SALE50,Eva,,yangming@example.com
+Zhang Fang,2023-06-21,Chengdu,Men,Shorts,1.0,N/A,,Cash,,White,M,15.0,,Express,5.0,NEWYEAR2023,Charlie,+86-13911112222,
+Liu Yun,2023-08-18,Chengdu,Accessories,Blouse,1.0,500,500.0,Alipay,Gold,Red,L,0.0,No,Standard,3.0,NEWYEAR2023,David,INVALID,liuyun@example.com
+Li Lei,2023-09-22,Guangzhou,Shoes,Socks,5.0,N/A,,Cash,Platinum,Black,XL,10.0,No,Express,3.0,NEWYEAR2023,Eva,+86-13800000000,lilei@example.com
+Wang Qiang,2023-08-12,Beijing,Kids,Sweater,1.0,300,300.0,Credit Card,,White,S,15.0,No,Standard,3.0,,Alice,+86-13800000000,wangqiang@example.com
+Zhou Yun,2023-08-20,Guangzhou,Accessories,Scarf,3.0,100,300.0,WeChat Pay,Platinum,White,One Size,10.0,No,Overnight,2.0,,Eva,+86-13800000000,zhouyun@example.com
+Zhang Wei,2023-12-28,Guangzhou,Accessories,Scarf,2.0,100,200.0,Cash,Gold,White,M,0.0,No,Express,4.0,NEWYEAR2023,Charlie,+86-13800000000,wrong_format
+Huang Qiang,2023-07-09,Beijing,Women,Skirt,2.0,200,400.0,Credit Card,Platinum,Black,One Size,0.0,Yes,Overnight,,,Charlie,INVALID,huangqiang@example.com
+Zhao Hua,2023-11-19,Beijing,Kids,Suit,3.0,200,600.0,Alipay,Gold,Black,M,5.0,No,Overnight,1.0,SALE50,Eva,+86-13911112222,zhaohua@example.com
+Zhao Wei,2023-11-09,Shanghai,Kids,Suit,1.0,300,300.0,Cash,,Green,M,5.0,Yes,,4.0,,Bob,INVALID,zhaowei@example.com
+Huang Tao,2023-10-02,Guangzhou,Shoes,Coat,2.0,N/A,,Cash,,Blue,M,0.0,No,Express,,,Alice,,
+Chen Tao,2023-10-28,Guangzhou,Shoes,Skirt,1.0,300,300.0,Credit Card,Platinum,,L,10.0,No,Overnight,1.0,NEWYEAR2023,Charlie,,
+Zhao Fang,2023-11-05,Beijing,Men,Jeans,3.0,500,1500.0,WeChat Pay,Gold,Blue,XL,10.0,No,,4.0,SALE50,Alice,+86-13911112222,wrong_format
+Zhang Lei,2023-02-14,Shanghai,Men,Hat,1.0,100,100.0,Credit Card,,Blue,One Size,5.0,No,Overnight,1.0,,David,+86-13800000000,
+Yang Xia,2023-07-15,Chengdu,Accessories,Hat,,300,,Alipay,Platinum,,S,10.0,No,Standard,4.0,,Charlie,INVALID,yangxia@example.com
+Li Tao,2023-06-26,Chengdu,Women,T-Shirt,2.0,100,200.0,Cash,,Black,One Size,15.0,,Standard,3.0,,Eva,+86-13800000000,
+Wu Hua,2023-04-14,Guangzhou,Men,Blouse,3.0,500,1500.0,WeChat Pay,Silver,Red,M,0.0,,,2.0,SALE50,Bob,INVALID,wrong_format
+Zhang Jun,2023-04-17,Shanghai,Women,Suit,5.0,200,1000.0,Credit Card,Gold,White,S,,,Overnight,1.0,,Eva,INVALID,
+Liu Ming,2023-11-03,Guangzhou,Accessories,Belt,,200,,WeChat Pay,Platinum,Blue,L,,Yes,,,SALE50,Bob,+86-13911112222,wrong_format
+Zhang Tao,2023-10-28,Beijing,Kids,Sneakers,3.0,100,300.0,Alipay,,,One Size,,No,Overnight,4.0,,Alice,INVALID,wrong_format
+Yang Fang,2023-11-13,Guangzhou,Accessories,Coat,,500,,Cash,Silver,Black,XL,5.0,Yes,,3.0,,Bob,INVALID,yangfang@example.com
+Wu Fang,2023-09-05,Shanghai,Men,Sneakers,3.0,300,900.0,Alipay,,,L,5.0,,Standard,2.0,,Bob,INVALID,wrong_format
+Wu Jun,2023-10-12,Chengdu,Shoes,Sweater,1.0,100,100.0,Alipay,Gold,Red,One Size,0.0,No,,1.0,SALE50,Eva,+86-13911112222,
+Liu Lei,2023-06-06,Shenzhen,Men,Hat,,100,,Cash,Gold,Black,M,5.0,Yes,Overnight,2.0,SALE50,Bob,+86-13800000000,liulei@example.com
+Zhang Yun,2023-03-26,Guangzhou,Women,T-Shirt,2.0,100,200.0,Cash,Gold,White,M,15.0,No,Standard,3.0,NEWYEAR2023,Charlie,+86-13911112222,
+Wu Yun,2023-12-05,Guangzhou,Kids,T-Shirt,,200,,Cash,,,One Size,15.0,No,Overnight,5.0,NEWYEAR2023,Eva,+86-13911112222,wuyun@example.com
+Wu Yun,2023-02-04,Guangzhou,Women,Hat,,300,,Cash,Silver,Green,L,10.0,Yes,,5.0,,Eva,+86-13800000000,wrong_format
+Wu Yun,2023-01-28,Shenzhen,Shoes,Sweater,2.0,50,100.0,Credit Card,Platinum,Black,One Size,0.0,,Overnight,1.0,NEWYEAR2023,Bob,,wrong_format
+Zhao Lei,2023-09-30,Shenzhen,Accessories,Sneakers,5.0,200,1000.0,Credit Card,Silver,White,XL,5.0,Yes,,2.0,SALE50,Alice,INVALID,
+Yang Hua,2023-10-12,Guangzhou,Accessories,T-Shirt,1.0,50,50.0,Alipay,Gold,Black,L,15.0,,Overnight,4.0,,Charlie,+86-13800000000,wrong_format
+Zhou Hua,2023-09-12,Beijing,Kids,Handbag,1.0,50,50.0,Credit Card,Gold,Blue,S,5.0,Yes,,2.0,SALE50,Charlie,+86-13911112222,wrong_format
+Zhao Hua,2023-09-24,Chengdu,Shoes,Jacket,1.0,200,200.0,Cash,Silver,Black,M,5.0,,Standard,2.0,NEWYEAR2023,Alice,INVALID,wrong_format
+Chen Jun,2023-02-03,Shanghai,Men,Jeans,5.0,50,250.0,Alipay,Gold,Red,M,15.0,Yes,Overnight,4.0,NEWYEAR2023,Eva,+86-13911112222,wrong_format
+Chen Tao,2023-02-03,Shenzhen,Kids,Sweater,,50,,WeChat Pay,Platinum,Green,XL,10.0,,,,NEWYEAR2023,Eva,,wrong_format
+Zhou Hua,2023-07-20,Guangzhou,Kids,Scarf,5.0,N/A,,Alipay,Silver,Blue,One Size,,No,Overnight,1.0,,Alice,INVALID,
+Wu Jun,2023-10-07,Chengdu,Women,Skirt,5.0,200,1000.0,Alipay,,,XL,0.0,,Standard,2.0,,Alice,+86-13911112222,wrong_format
+Wu Yun,2023-01-19,Guangzhou,Women,Suit,3.0,100,300.0,Cash,,Green,One Size,10.0,Yes,Overnight,3.0,NEWYEAR2023,Charlie,,wuyun@example.com
+Liu Yun,2023-05-11,Guangzhou,Shoes,T-Shirt,,300,,Alipay,Silver,Black,M,15.0,No,Standard,4.0,SALE50,Alice,+86-13911112222,
+Chen Tao,2023-07-28,Chengdu,Men,T-Shirt,3.0,N/A,,Credit Card,Gold,,M,15.0,,,2.0,NEWYEAR2023,Bob,+86-13911112222,
+Zhao Tao,2023-03-28,Chengdu,Kids,Suit,2.0,100,200.0,Alipay,Silver,Red,One Size,0.0,Yes,Express,2.0,,David,,zhaotao@example.com
+Wang Jun,2023-12-26,Beijing,Men,Hat,2.0,500,1000.0,Credit Card,Gold,Black,XL,,Yes,Overnight,5.0,NEWYEAR2023,Charlie,+86-13800000000,wangjun@example.com
+Wang Yun,2023-02-17,Shanghai,Shoes,Handbag,3.0,300,900.0,Alipay,,Blue,XL,,,Overnight,1.0,,Bob,+86-13911112222,wangyun@example.com
+Huang Qiang,2023-05-14,Shanghai,Shoes,Dress,3.0,N/A,,WeChat Pay,Platinum,Green,M,0.0,Yes,Standard,4.0,SALE50,Bob,+86-13911112222,
+Chen Jun,2023-10-04,Beijing,Men,Handbag,2.0,N/A,,Alipay,,Black,XL,10.0,Yes,,2.0,,Bob,+86-13911112222,chenjun@example.com
+Wang Qiang,2023-05-09,Shenzhen,Men,Hat,3.0,N/A,,Cash,Platinum,,One Size,10.0,,Express,5.0,SALE50,Eva,INVALID,wrong_format
+Chen Wei,2023-11-20,Shenzhen,Shoes,T-Shirt,,50,,WeChat Pay,Platinum,,S,15.0,Yes,Express,1.0,,Alice,+86-13911112222,wrong_format
+Zhao Wei,2023-01-24,Guangzhou,Men,Skirt,5.0,300,1500.0,WeChat Pay,Silver,Green,L,5.0,Yes,Overnight,2.0,,Bob,INVALID,zhaowei@example.com
+Zhao Qiang,2023-03-01,Chengdu,Women,Scarf,,N/A,,Credit Card,Silver,Red,XL,15.0,No,,5.0,,Alice,,zhaoqiang@example.com
+Zhao Ming,2023-02-16,Chengdu,Men,Dress,,50,,WeChat Pay,Silver,,M,0.0,No,Standard,2.0,NEWYEAR2023,Alice,,zhaoming@example.com
+Zhao Fang,2023-07-17,Shanghai,Shoes,Blouse,2.0,200,400.0,Cash,Platinum,Black,XL,10.0,No,Overnight,,NEWYEAR2023,David,+86-13800000000,
+Liu Hua,2023-11-07,Beijing,Kids,Jeans,1.0,100,100.0,Alipay,Silver,Green,One Size,15.0,,Express,5.0,NEWYEAR2023,David,+86-13800000000,liuhua@example.com
+Yang Ming,2023-01-06,Shenzhen,Shoes,Jacket,3.0,50,150.0,WeChat Pay,Silver,Red,S,0.0,No,,2.0,,Alice,+86-13911112222,yangming@example.com
+Zhao Jun,2023-10-31,Beijing,Kids,Jeans,5.0,N/A,,Cash,Silver,Red,M,0.0,,Express,4.0,NEWYEAR2023,Alice,+86-13911112222,wrong_format
+Chen Ming,2023-02-25,Guangzhou,Men,Coat,5.0,300,1500.0,Credit Card,,Red,XL,15.0,Yes,Overnight,1.0,,Eva,+86-13800000000,chenming@example.com
+Zhao Tao,2023-03-13,Guangzhou,Kids,Dress,3.0,100,300.0,Alipay,,Blue,One Size,,Yes,,1.0,NEWYEAR2023,David,+86-13800000000,wrong_format
+Wu Hua,2023-05-27,Guangzhou,Kids,Socks,1.0,300,300.0,WeChat Pay,Platinum,Green,S,10.0,Yes,Overnight,1.0,NEWYEAR2023,Charlie,+86-13911112222,wuhua@example.com
+Wang Wei,2023-12-07,Shenzhen,Shoes,Jeans,3.0,50,150.0,WeChat Pay,Gold,White,XL,15.0,No,Express,5.0,SALE50,Eva,+86-13911112222,wangwei@example.com
+Yang Yun,2023-10-18,Beijing,Men,Hat,1.0,200,200.0,Credit Card,,,S,,No,Overnight,,,David,,yangyun@example.com
+Yang Hua,2023-11-27,Guangzhou,Men,Coat,3.0,300,900.0,Alipay,Silver,Blue,L,5.0,,,2.0,SALE50,Charlie,+86-13911112222,wrong_format
+Yang Lei,2023-12-04,Chengdu,Shoes,Shorts,5.0,500,2500.0,Cash,Platinum,White,M,10.0,,Standard,2.0,SALE50,David,INVALID,
+Huang Wei,2023-08-03,Guangzhou,Kids,Belt,1.0,100,100.0,Credit Card,Silver,Black,XL,10.0,Yes,,4.0,SALE50,David,INVALID,huangwei@example.com
+Wu Lei,2023-01-15,Shanghai,Shoes,Jacket,5.0,N/A,,Cash,,White,XL,10.0,No,Express,2.0,,David,+86-13911112222,wulei@example.com
+Wang Tao,2023-03-15,Guangzhou,Women,Coat,3.0,200,600.0,WeChat Pay,Silver,,One Size,15.0,,,2.0,SALE50,David,,wangtao@example.com
+Huang Yun,2023-11-21,Chengdu,Shoes,Handbag,2.0,50,100.0,Alipay,Silver,Red,L,,,,2.0,NEWYEAR2023,Alice,+86-13800000000,wrong_format
+Yang Wei,2023-07-03,Guangzhou,Women,Shorts,5.0,N/A,,Cash,,Green,L,5.0,,Standard,,SALE50,David,INVALID,yangwei@example.com
+Chen Lei,2023-09-19,Guangzhou,Accessories,Jeans,5.0,N/A,,WeChat Pay,Silver,,S,15.0,Yes,,2.0,SALE50,Alice,,chenlei@example.com
+Huang Yun,2023-08-27,Chengdu,Shoes,T-Shirt,,100,,Cash,Silver,Red,L,10.0,,Express,2.0,NEWYEAR2023,Eva,+86-13800000000,
+Yang Lei,2023-08-09,Chengdu,Accessories,Handbag,,50,,Alipay,,Green,XL,15.0,Yes,Standard,,SALE50,Charlie,,
+Zhao Tao,2023-05-03,Beijing,Women,T-Shirt,2.0,200,400.0,Alipay,,,S,5.0,Yes,Overnight,3.0,,Charlie,+86-13800000000,wrong_format
+Li Hua,2023-04-03,Shanghai,Kids,Coat,3.0,N/A,,Cash,Gold,,XL,,,Standard,,SALE50,Charlie,+86-13800000000,
+Zhou Qiang,2023-07-12,Beijing,Shoes,Jeans,5.0,500,2500.0,Credit Card,Gold,Green,M,15.0,,Overnight,1.0,NEWYEAR2023,Eva,,
+Chen Jun,2023-07-19,Beijing,Men,Suit,2.0,N/A,,WeChat Pay,,,L,10.0,,Overnight,5.0,SALE50,Bob,+86-13800000000,
+Liu Yun,2023-12-17,Beijing,Kids,Dress,5.0,300,1500.0,Cash,Platinum,,XL,15.0,No,,5.0,SALE50,David,+86-13911112222,wrong_format
+Li Hua,2023-07-28,Guangzhou,Kids,Coat,2.0,500,1000.0,WeChat Pay,Gold,White,XL,10.0,,Express,5.0,SALE50,Charlie,+86-13800000000,wrong_format
+Li Ming,2023-06-11,Shenzhen,Men,Belt,2.0,500,1000.0,Alipay,Platinum,,XL,,Yes,Express,5.0,,David,+86-13911112222,liming@example.com
+Liu Lei,2023-09-27,Chengdu,Kids,Dress,3.0,50,150.0,WeChat Pay,Platinum,Red,L,10.0,,Standard,4.0,,Eva,+86-13911112222,
+Liu Qiang,2023-07-16,Shenzhen,Shoes,Scarf,3.0,200,600.0,Alipay,Gold,White,One Size,5.0,,Express,4.0,,Eva,INVALID,wrong_format
+Li Qiang,2023-03-16,Shanghai,Accessories,Handbag,5.0,N/A,,WeChat Pay,Platinum,White,XL,0.0,Yes,,1.0,NEWYEAR2023,Charlie,,liqiang@example.com
+Wang Lei,2023-01-31,Shanghai,Women,Sweater,,500,,Credit Card,Gold,Green,S,0.0,No,,5.0,SALE50,Eva,,
+Chen Qiang,2023-07-05,Shenzhen,Shoes,Suit,3.0,100,300.0,Credit Card,Platinum,Green,One Size,5.0,No,Overnight,2.0,NEWYEAR2023,Eva,INVALID,chenqiang@example.com
+Zhao Yun,2023-04-01,Guangzhou,Accessories,Socks,1.0,100,100.0,Credit Card,Gold,Red,S,5.0,,,3.0,,David,+86-13911112222,zhaoyun@example.com
+Li Xia,2023-08-12,Beijing,Men,Coat,5.0,300,1500.0,Alipay,Platinum,Black,One Size,10.0,No,Express,1.0,NEWYEAR2023,Eva,+86-13911112222,
+Liu Tao,2023-03-23,Beijing,Shoes,Hat,2.0,200,400.0,Cash,Platinum,Red,L,15.0,Yes,Express,,NEWYEAR2023,Charlie,+86-13911112222,liutao@example.com
+Chen Hua,2023-06-19,Shanghai,Shoes,Blouse,2.0,500,1000.0,Cash,Silver,Red,XL,15.0,No,,4.0,,Alice,+86-13911112222,
+Zhang Xia,2023-04-26,Guangzhou,Women,Blouse,2.0,N/A,,Credit Card,,Blue,M,,Yes,,5.0,NEWYEAR2023,Charlie,,wrong_format
+Yang Lei,2023-05-05,Shenzhen,Women,Skirt,2.0,500,1000.0,Credit Card,Platinum,White,L,15.0,Yes,Express,3.0,NEWYEAR2023,David,INVALID,
+Zhang Xia,2023-06-17,Beijing,Shoes,Scarf,1.0,100,100.0,Alipay,,Blue,One Size,0.0,Yes,Standard,2.0,SALE50,Charlie,+86-13800000000,
+Zhang Hua,2023-02-04,Guangzhou,Men,Belt,,50,,Cash,Platinum,Black,XL,0.0,,Overnight,3.0,NEWYEAR2023,Eva,+86-13800000000,wrong_format
+Wu Yun,2023-06-22,Chengdu,Men,Hat,,100,,Cash,Platinum,Blue,S,0.0,Yes,Standard,4.0,NEWYEAR2023,David,,wuyun@example.com
+Wu Ming,2023-03-12,Shanghai,Accessories,Skirt,,300,,Cash,Gold,White,XL,0.0,Yes,,5.0,NEWYEAR2023,David,+86-13800000000,wrong_format
+Chen Xia,2023-07-28,Shenzhen,Kids,Scarf,5.0,100,500.0,Alipay,Platinum,Black,XL,5.0,,Overnight,5.0,NEWYEAR2023,Eva,+86-13911112222,chenxia@example.com
+Li Tao,2023-06-17,Shenzhen,Men,Coat,1.0,300,300.0,Alipay,Gold,Red,M,10.0,Yes,,1.0,SALE50,David,INVALID,
+Zhao Hua,2023-07-06,Guangzhou,Kids,Suit,3.0,100,300.0,Credit Card,Platinum,Red,S,10.0,No,Overnight,5.0,,Charlie,+86-13800000000,zhaohua@example.com
+Zhao Tao,2023-03-21,Beijing,Shoes,Handbag,,500,,Alipay,,,S,15.0,,Overnight,5.0,NEWYEAR2023,Charlie,+86-13800000000,zhaotao@example.com
+Huang Xia,2023-05-12,Chengdu,Shoes,Sweater,3.0,200,600.0,Alipay,,Blue,L,0.0,No,Express,5.0,SALE50,Charlie,+86-13800000000,huangxia@example.com
+Yang Tao,2023-03-09,Guangzhou,Men,Coat,1.0,100,100.0,WeChat Pay,,Red,S,,Yes,Standard,,SALE50,Bob,,wrong_format
+Zhao Jun,2023-03-27,Shenzhen,Accessories,Skirt,2.0,300,600.0,Credit Card,Silver,White,M,0.0,Yes,,3.0,NEWYEAR2023,Charlie,INVALID,
+Huang Fang,2023-04-28,Shanghai,Women,Skirt,1.0,100,100.0,Alipay,Platinum,Green,M,10.0,No,Express,1.0,NEWYEAR2023,Alice,+86-13800000000,
+Wu Jun,2023-09-17,Guangzhou,Women,Coat,3.0,200,600.0,Credit Card,Platinum,Blue,L,,No,,,SALE50,Charlie,+86-13911112222,wrong_format
+Liu Ming,2023-10-19,Shanghai,Kids,Socks,1.0,300,300.0,WeChat Pay,Platinum,Blue,XL,,No,Overnight,3.0,,Eva,+86-13800000000,
+Zhang Xia,2023-07-29,Shenzhen,Kids,Shorts,,50,,Cash,Gold,Black,S,10.0,Yes,Standard,4.0,NEWYEAR2023,Bob,+86-13800000000,
+Li Wei,2023-01-15,Beijing,Women,Jacket,2.0,100,200.0,Alipay,Platinum,Green,M,10.0,,,4.0,,Eva,+86-13800000000,liwei@example.com
+Yang Qiang,2023-10-02,Shanghai,Women,Shorts,,N/A,,Alipay,Platinum,Red,One Size,,No,Overnight,4.0,NEWYEAR2023,Alice,+86-13800000000,
+Zhang Wei,2023-03-18,Guangzhou,Shoes,Sneakers,5.0,50,250.0,Alipay,Gold,Black,M,,Yes,Express,1.0,SALE50,Eva,+86-13911112222,wrong_format
+Zhao Qiang,2023-10-23,Guangzhou,Women,Sneakers,5.0,300,1500.0,Alipay,,Blue,XL,5.0,,,4.0,SALE50,Bob,+86-13800000000,zhaoqiang@example.com
+Zhang Yun,2023-09-18,Guangzhou,Men,Socks,,50,,Credit Card,Platinum,Green,XL,5.0,No,,5.0,NEWYEAR2023,Bob,INVALID,
+Wang Lei,2023-07-09,Guangzhou,Shoes,Skirt,3.0,100,300.0,Alipay,Gold,Green,M,10.0,Yes,,4.0,SALE50,Alice,INVALID,wrong_format
+Zhao Xia,2023-10-28,Guangzhou,Kids,Sneakers,5.0,N/A,,Alipay,,Black,S,5.0,No,Standard,3.0,SALE50,Alice,+86-13800000000,wrong_format
+Wang Yun,2023-04-11,Guangzhou,Women,Suit,,100,,Cash,Gold,,S,5.0,No,Express,2.0,NEWYEAR2023,Alice,+86-13800000000,
+Chen Wei,2023-02-18,Shenzhen,Men,Socks,3.0,50,150.0,Alipay,,Blue,M,15.0,No,Standard,5.0,,Bob,INVALID,
+Li Jun,2023-06-01,Guangzhou,Shoes,Skirt,1.0,N/A,,Credit Card,,White,S,10.0,Yes,Standard,5.0,,Alice,+86-13911112222,lijun@example.com
+Huang Ming,2023-07-25,Shenzhen,Kids,Blouse,,300,,Alipay,Gold,Red,XL,15.0,Yes,Overnight,,,Bob,INVALID,
+Yang Jun,2023-08-24,Shanghai,Kids,Blouse,5.0,200,1000.0,WeChat Pay,Gold,Green,M,10.0,,Overnight,2.0,SALE50,Bob,+86-13800000000,yangjun@example.com
+Zhao Fang,2023-05-10,Shanghai,Women,Coat,2.0,200,400.0,Alipay,Silver,Green,S,10.0,No,Express,2.0,SALE50,Alice,+86-13911112222,wrong_format
+Liu Ming,2023-03-02,Shenzhen,Shoes,Suit,5.0,200,1000.0,WeChat Pay,Gold,Red,S,5.0,No,Standard,5.0,NEWYEAR2023,Eva,+86-13800000000,liuming@example.com
+Zhang Lei,2023-10-05,Shenzhen,Shoes,Skirt,,200,,Credit Card,Gold,,One Size,0.0,No,Overnight,4.0,NEWYEAR2023,David,INVALID,wrong_format
+Chen Jun,2023-12-07,Guangzhou,Accessories,Belt,1.0,50,50.0,Credit Card,,White,One Size,15.0,Yes,Standard,,SALE50,Bob,+86-13800000000,wrong_format
+Wang Wei,2023-09-16,Shanghai,Kids,Jacket,3.0,N/A,,Credit Card,Platinum,Green,S,10.0,No,,,,Bob,,wrong_format
+Zhou Hua,2023-03-24,Beijing,Accessories,Suit,,N/A,,Alipay,Silver,White,L,10.0,Yes,Overnight,2.0,NEWYEAR2023,Bob,+86-13800000000,
+Wu Fang,2023-04-08,Guangzhou,Kids,Scarf,1.0,N/A,,WeChat Pay,Gold,Red,L,0.0,No,Standard,5.0,SALE50,Eva,+86-13800000000,
+Yang Fang,2023-12-26,Chengdu,Kids,Belt,,100,,Credit Card,Platinum,White,XL,,Yes,,4.0,SALE50,Eva,+86-13800000000,wrong_format
+Wang Tao,2023-02-22,Shenzhen,Men,Blouse,2.0,300,600.0,Credit Card,Silver,,XL,10.0,,Overnight,3.0,SALE50,David,+86-13911112222,wrong_format
+Liu Hua,2023-07-20,Beijing,Women,Sneakers,1.0,50,50.0,Alipay,Gold,,XL,15.0,No,Overnight,1.0,,David,+86-13800000000,
+Li Yun,2023-02-17,Guangzhou,Women,Skirt,2.0,100,200.0,Cash,Platinum,Green,S,0.0,,Standard,4.0,,Bob,,liyun@example.com
+Yang Ming,2023-01-18,Guangzhou,Kids,Sweater,2.0,200,400.0,WeChat Pay,Silver,Green,S,10.0,,Standard,1.0,SALE50,Eva,+86-13800000000,wrong_format
+Zhao Yun,2023-01-23,Chengdu,Men,Jeans,3.0,100,300.0,Credit Card,Silver,White,XL,10.0,,Standard,4.0,NEWYEAR2023,Eva,INVALID,zhaoyun@example.com
+Wu Jun,2023-06-20,Guangzhou,Men,Belt,3.0,200,600.0,Alipay,Platinum,Red,M,0.0,Yes,,4.0,NEWYEAR2023,Alice,+86-13800000000,wujun@example.com
+Huang Qiang,2023-04-18,Shanghai,Accessories,Blouse,1.0,500,500.0,Alipay,Silver,White,M,,Yes,Standard,1.0,NEWYEAR2023,Charlie,+86-13800000000,wrong_format
+Zhao Xia,2023-02-18,Chengdu,Accessories,Suit,1.0,500,500.0,Credit Card,Gold,Blue,XL,5.0,Yes,Standard,5.0,SALE50,David,INVALID,zhaoxia@example.com
+Zhou Lei,2023-07-05,Shenzhen,Accessories,Blouse,,N/A,,Credit Card,Silver,White,XL,,,,5.0,NEWYEAR2023,Alice,+86-13911112222,wrong_format
+Chen Ming,2023-10-23,Shenzhen,Accessories,Coat,2.0,200,400.0,Credit Card,,Red,L,10.0,No,Standard,2.0,NEWYEAR2023,David,+86-13911112222,
+Wu Hua,2023-09-13,Shenzhen,Kids,Jacket,,200,,Cash,Silver,Blue,M,5.0,,Standard,3.0,,Alice,,wrong_format
+Wu Yun,2023-06-06,Shanghai,Accessories,Shorts,,200,,Alipay,,White,M,10.0,No,Standard,3.0,,Charlie,+86-13911112222,
+Zhang Qiang,2023-09-19,Guangzhou,Accessories,Sneakers,5.0,N/A,,WeChat Pay,,Green,M,0.0,Yes,,1.0,SALE50,Eva,INVALID,zhangqiang@example.com
+Wang Tao,2023-08-12,Shenzhen,Accessories,Jeans,2.0,500,1000.0,Cash,Gold,White,L,0.0,Yes,Express,4.0,NEWYEAR2023,Charlie,+86-13800000000,
+Chen Qiang,2023-06-18,Shanghai,Kids,Jeans,1.0,300,300.0,Credit Card,Gold,Black,L,15.0,,,1.0,SALE50,David,,chenqiang@example.com
+Zhang Hua,2023-10-26,Guangzhou,Shoes,Blouse,,300,,Credit Card,Gold,White,S,15.0,No,Express,,SALE50,David,INVALID,zhanghua@example.com
+Zhou Ming,2023-08-06,Guangzhou,Women,T-Shirt,,N/A,,Alipay,Silver,Green,XL,10.0,No,Standard,,,Bob,INVALID,wrong_format
+Zhang Lei,2023-04-20,Beijing,Women,T-Shirt,,100,,Cash,Silver,White,M,15.0,Yes,Standard,5.0,NEWYEAR2023,David,INVALID,zhanglei@example.com
+Wang Jun,2023-09-11,Beijing,Shoes,Dress,,300,,WeChat Pay,,,M,0.0,No,,,NEWYEAR2023,Bob,INVALID,wangjun@example.com
+Huang Yun,2023-09-12,Guangzhou,Kids,Jeans,2.0,200,400.0,Alipay,Platinum,White,S,0.0,,Standard,5.0,NEWYEAR2023,Eva,INVALID,huangyun@example.com
+Li Wei,2023-05-27,Beijing,Men,Jeans,1.0,300,300.0,Alipay,,,One Size,5.0,No,Overnight,,NEWYEAR2023,Bob,+86-13911112222,wrong_format
+Liu Qiang,2023-11-16,Beijing,Women,Scarf,5.0,500,2500.0,Alipay,,Green,S,10.0,,Overnight,,SALE50,Charlie,,wrong_format
+Wang Ming,2023-08-25,Guangzhou,Men,Suit,1.0,100,100.0,Alipay,Gold,Blue,XL,0.0,Yes,Standard,,NEWYEAR2023,Bob,,wrong_format
+Zhao Jun,2023-09-27,Guangzhou,Kids,Jeans,,300,,Cash,,Black,One Size,,No,Overnight,2.0,SALE50,David,+86-13911112222,
+Huang Hua,2023-07-01,Chengdu,Women,T-Shirt,3.0,N/A,,WeChat Pay,Silver,,M,10.0,,Standard,3.0,SALE50,Alice,,huanghua@example.com
+Li Qiang,2023-02-23,Guangzhou,Men,Dress,5.0,100,500.0,Cash,Platinum,,M,,,Overnight,,,David,+86-13800000000,liqiang@example.com
+Wang Ming,2023-12-31,Beijing,Shoes,Coat,2.0,500,1000.0,Alipay,Gold,Green,S,0.0,Yes,Overnight,4.0,NEWYEAR2023,Bob,+86-13911112222,wrong_format
+Chen Xia,2023-08-08,Shanghai,Men,Suit,2.0,50,100.0,Alipay,,Blue,L,0.0,,Standard,,,Charlie,+86-13911112222,
+Chen Qiang,2023-05-06,Shenzhen,Kids,Dress,,300,,Alipay,Silver,White,M,,,Standard,2.0,SALE50,David,+86-13800000000,
+Zhao Lei,2023-04-16,Chengdu,Women,Handbag,3.0,500,1500.0,WeChat Pay,Platinum,Red,One Size,5.0,,Overnight,3.0,,David,,
+Yang Qiang,2023-05-28,Chengdu,Men,Jeans,,200,,Alipay,Platinum,Red,One Size,15.0,No,,2.0,SALE50,Charlie,+86-13800000000,wrong_format
+Chen Lei,2023-08-22,Chengdu,Men,Dress,3.0,500,1500.0,WeChat Pay,Gold,Green,XL,,No,Overnight,,,Alice,,chenlei@example.com
+Li Tao,2023-07-29,Chengdu,Accessories,Skirt,5.0,500,2500.0,Alipay,Silver,Green,M,0.0,Yes,,1.0,SALE50,Bob,+86-13911112222,wrong_format
+Chen Tao,2023-07-28,Shenzhen,Women,Sweater,1.0,200,200.0,Credit Card,,Blue,S,10.0,,Standard,3.0,,Charlie,+86-13911112222,
+Li Jun,2023-03-25,Beijing,Kids,Sneakers,2.0,N/A,,WeChat Pay,Gold,,XL,10.0,,Overnight,1.0,SALE50,Bob,+86-13800000000,
+Liu Ming,2023-05-30,Shenzhen,Accessories,Suit,2.0,50,100.0,Alipay,,,L,5.0,,Overnight,4.0,NEWYEAR2023,Bob,+86-13800000000,
+Yang Hua,2023-03-20,Shenzhen,Shoes,Sweater,3.0,N/A,,Alipay,Platinum,Red,L,5.0,No,,5.0,NEWYEAR2023,Eva,INVALID,wrong_format
+Chen Qiang,2023-05-31,Shanghai,Accessories,Hat,,N/A,,Credit Card,Silver,Black,XL,10.0,Yes,Express,4.0,,Alice,,wrong_format
+Li Jun,2023-10-08,Chengdu,Men,Jeans,,300,,Alipay,Platinum,White,S,10.0,No,Overnight,2.0,NEWYEAR2023,Eva,+86-13800000000,wrong_format
+Li Lei,2023-09-30,Beijing,Women,Dress,3.0,500,1500.0,WeChat Pay,Platinum,,XL,,,Overnight,3.0,SALE50,David,+86-13911112222,lilei@example.com
+Wang Hua,2023-09-03,Beijing,Women,Hat,3.0,50,150.0,WeChat Pay,,Blue,One Size,10.0,Yes,,5.0,NEWYEAR2023,Alice,+86-13800000000,wrong_format
+Chen Lei,2023-07-23,Shanghai,Accessories,Skirt,1.0,300,300.0,WeChat Pay,Silver,Black,S,15.0,No,,,,Alice,,wrong_format
+Zhao Jun,2023-01-02,Beijing,Women,Dress,3.0,500,1500.0,Credit Card,,Red,XL,5.0,,Overnight,1.0,SALE50,Eva,INVALID,wrong_format
+Wang Fang,2023-09-20,Shanghai,Kids,T-Shirt,1.0,200,200.0,WeChat Pay,Gold,White,S,15.0,,,1.0,SALE50,David,+86-13800000000,
+Yang Tao,2023-09-06,Beijing,Women,Sweater,,200,,Cash,Platinum,Green,M,0.0,Yes,Express,3.0,NEWYEAR2023,David,+86-13911112222,
+Huang Jun,2023-08-29,Shenzhen,Shoes,Sweater,5.0,N/A,,Cash,,Black,S,0.0,,Overnight,4.0,SALE50,Eva,INVALID,wrong_format
+Wu Xia,2023-01-25,Chengdu,Accessories,Sneakers,2.0,500,1000.0,Cash,Platinum,Black,L,0.0,,Overnight,2.0,,Bob,+86-13911112222,wrong_format
+Liu Tao,2023-07-28,Shenzhen,Men,Suit,2.0,100,200.0,Alipay,Gold,,XL,10.0,Yes,Express,1.0,NEWYEAR2023,Alice,,
+Wang Qiang,2023-11-17,Chengdu,Women,Suit,1.0,200,200.0,Alipay,Platinum,Green,One Size,0.0,No,Express,,,Charlie,INVALID,
+Huang Tao,2023-05-11,Chengdu,Women,Handbag,2.0,300,600.0,Cash,Platinum,Black,M,0.0,Yes,,2.0,NEWYEAR2023,Bob,INVALID,huangtao@example.com
+Liu Fang,2023-05-17,Beijing,Kids,Dress,2.0,500,1000.0,Credit Card,Platinum,Green,XL,15.0,,,4.0,SALE50,Alice,,wrong_format
+Zhao Wei,2023-12-12,Chengdu,Shoes,Handbag,,500,,Cash,Platinum,Blue,S,0.0,,Standard,3.0,NEWYEAR2023,David,+86-13800000000,
+Zhao Fang,2023-05-26,Guangzhou,Accessories,Hat,3.0,200,600.0,Credit Card,Platinum,Red,S,0.0,,Standard,,NEWYEAR2023,Eva,+86-13911112222,zhaofang@example.com
+Huang Wei,2023-04-03,Beijing,Women,Belt,,300,,Cash,Gold,Red,L,15.0,Yes,Standard,1.0,NEWYEAR2023,Alice,,huangwei@example.com
+Zhao Lei,2023-06-11,Shenzhen,Kids,Blouse,3.0,300,900.0,Credit Card,,Green,M,,No,Express,1.0,NEWYEAR2023,David,,
+Zhang Xia,2023-12-20,Guangzhou,Women,Dress,5.0,500,2500.0,Credit Card,Gold,,One Size,5.0,Yes,Overnight,3.0,,Alice,+86-13800000000,zhangxia@example.com
+Zhao Jun,2023-06-23,Chengdu,Accessories,Skirt,,300,,WeChat Pay,Platinum,Black,M,0.0,,Express,,SALE50,Alice,,wrong_format
+Zhang Hua,2023-11-02,Shanghai,Accessories,Coat,5.0,N/A,,Credit Card,Platinum,Green,L,0.0,Yes,Overnight,4.0,SALE50,Charlie,+86-13911112222,
+Wu Fang,2023-08-23,Guangzhou,Shoes,Coat,3.0,N/A,,Credit Card,,,One Size,10.0,,Overnight,1.0,SALE50,Eva,,wufang@example.com
+Chen Yun,2023-04-29,Shenzhen,Shoes,Hat,5.0,N/A,,Alipay,Platinum,,S,10.0,Yes,Overnight,5.0,,David,+86-13911112222,chenyun@example.com
+Zhang Wei,2023-07-20,Shanghai,Shoes,Jacket,3.0,200,600.0,Credit Card,Platinum,White,XL,5.0,Yes,Overnight,1.0,,Alice,+86-13911112222,wrong_format
+Wang Fang,2023-12-05,Guangzhou,Accessories,Scarf,,500,,WeChat Pay,,White,One Size,10.0,,Standard,1.0,SALE50,Bob,INVALID,
+Zhao Yun,2023-01-20,Shenzhen,Accessories,Socks,2.0,N/A,,Cash,Platinum,Black,S,0.0,No,Overnight,,,David,INVALID,zhaoyun@example.com
+Wang Tao,2023-11-25,Chengdu,Shoes,Jacket,5.0,50,250.0,Credit Card,Gold,White,M,0.0,,Express,,SALE50,Alice,+86-13800000000,
+Liu Hua,2023-02-08,Beijing,Women,Hat,5.0,N/A,,Cash,,White,M,10.0,No,Overnight,5.0,NEWYEAR2023,David,INVALID,
+Wang Wei,2023-09-23,Chengdu,Men,Coat,1.0,200,200.0,Credit Card,Platinum,Blue,M,15.0,,Standard,1.0,NEWYEAR2023,Alice,,
+Zhang Yun,2023-01-29,Beijing,Kids,T-Shirt,2.0,50,100.0,WeChat Pay,Silver,Blue,L,,,Standard,3.0,,David,,
+Wang Qiang,2023-09-29,Beijing,Shoes,Shorts,3.0,500,1500.0,WeChat Pay,Gold,Black,S,15.0,Yes,Overnight,1.0,NEWYEAR2023,Alice,INVALID,
+Zhao Yun,2023-11-08,Shanghai,Men,Sweater,3.0,100,300.0,Credit Card,Silver,White,L,10.0,,Standard,5.0,NEWYEAR2023,David,+86-13800000000,
+Liu Xia,2023-02-19,Shenzhen,Men,Handbag,5.0,100,500.0,Alipay,,Red,L,10.0,,Express,5.0,NEWYEAR2023,Charlie,+86-13911112222,
+Chen Xia,2023-02-20,Guangzhou,Kids,Skirt,5.0,300,1500.0,Alipay,Silver,Green,L,10.0,Yes,,2.0,,Bob,INVALID,chenxia@example.com
+Zhao Fang,2023-01-18,Guangzhou,Shoes,Shorts,2.0,500,1000.0,WeChat Pay,,Blue,L,15.0,Yes,Express,4.0,NEWYEAR2023,Alice,+86-13911112222,wrong_format
+Zhang Fang,2023-08-22,Shanghai,Women,Handbag,2.0,50,100.0,Alipay,Platinum,Green,L,,Yes,Overnight,,NEWYEAR2023,David,+86-13800000000,
+Wu Hua,2023-09-29,Shanghai,Shoes,Shorts,5.0,N/A,,Credit Card,Gold,Red,M,5.0,No,Standard,2.0,SALE50,Charlie,+86-13911112222,wrong_format
+Wu Xia,2023-08-04,Chengdu,Kids,Dress,1.0,200,200.0,Cash,Platinum,,S,10.0,,Standard,1.0,,Eva,+86-13911112222,wrong_format
+Wu Qiang,2023-10-06,Chengdu,Men,Sweater,,50,,Cash,Silver,Blue,M,0.0,Yes,,2.0,,Eva,+86-13911112222,wrong_format
+Yang Xia,2023-07-20,Guangzhou,Accessories,Coat,1.0,50,50.0,Alipay,,Black,M,5.0,,Express,1.0,SALE50,David,+86-13911112222,yangxia@example.com
+Wu Fang,2023-03-01,Chengdu,Men,Shorts,1.0,200,200.0,Alipay,,Blue,S,15.0,No,Express,1.0,NEWYEAR2023,Alice,INVALID,wrong_format
+Zhao Xia,2023-03-14,Guangzhou,Accessories,Handbag,2.0,300,600.0,Alipay,Platinum,White,One Size,10.0,,,4.0,NEWYEAR2023,Bob,,wrong_format
+Chen Jun,2023-07-08,Guangzhou,Men,T-Shirt,2.0,100,200.0,Cash,Platinum,White,S,15.0,No,Overnight,5.0,SALE50,Charlie,+86-13911112222,
+Li Hua,2023-06-06,Chengdu,Shoes,Belt,,200,,WeChat Pay,Platinum,Blue,XL,0.0,Yes,Express,1.0,,Alice,+86-13800000000,lihua@example.com
+Zhang Hua,2023-08-20,Beijing,Accessories,Sweater,3.0,500,1500.0,Alipay,Gold,White,One Size,,No,,3.0,,Charlie,+86-13911112222,wrong_format
+Li Yun,2023-08-08,Beijing,Women,Suit,3.0,50,150.0,Credit Card,,Black,S,0.0,No,,2.0,SALE50,Bob,+86-13911112222,wrong_format
+Huang Qiang,2023-07-17,Shenzhen,Accessories,Coat,2.0,50,100.0,Cash,,White,S,15.0,Yes,Overnight,5.0,,Bob,+86-13911112222,
+Zhao Tao,2023-02-22,Guangzhou,Accessories,Sweater,1.0,300,300.0,Cash,Gold,White,M,,No,Express,3.0,NEWYEAR2023,Alice,+86-13911112222,wrong_format
+Wang Qiang,2023-05-07,Guangzhou,Shoes,Socks,,N/A,,WeChat Pay,,Black,M,,,Express,2.0,NEWYEAR2023,Charlie,,
+Li Wei,2023-11-04,Shenzhen,Shoes,Shorts,5.0,300,1500.0,Alipay,Gold,Black,M,,No,,1.0,,Alice,+86-13800000000,
+Liu Fang,2023-12-02,Shanghai,Women,Jacket,5.0,300,1500.0,Credit Card,Platinum,,XL,0.0,Yes,,2.0,SALE50,Charlie,+86-13800000000,
+Zhang Jun,2023-09-14,Shenzhen,Accessories,Jacket,1.0,300,300.0,Alipay,Platinum,,L,15.0,,Standard,4.0,NEWYEAR2023,Charlie,+86-13800000000,zhangjun@example.com
+Yang Lei,2023-01-10,Guangzhou,Accessories,Blouse,3.0,50,150.0,Cash,Gold,White,XL,0.0,Yes,Express,1.0,NEWYEAR2023,David,INVALID,yanglei@example.com
+Yang Fang,2023-07-31,Guangzhou,Shoes,Coat,5.0,200,1000.0,Cash,Gold,Blue,L,15.0,No,Express,4.0,,Charlie,,yangfang@example.com
+Huang Wei,2023-06-02,Guangzhou,Accessories,Socks,3.0,N/A,,Cash,Silver,Red,L,0.0,Yes,,4.0,SALE50,David,,wrong_format
+Zhou Qiang,2023-10-27,Chengdu,Men,Hat,5.0,N/A,,Cash,,Black,M,,,Standard,4.0,NEWYEAR2023,David,INVALID,wrong_format
+Wang Tao,2023-01-28,Shanghai,Accessories,Sneakers,5.0,50,250.0,Credit Card,Silver,White,L,5.0,,,4.0,,Bob,INVALID,wrong_format
+Liu Lei,2023-07-03,Shanghai,Men,Jacket,3.0,200,600.0,Credit Card,Silver,Black,XL,10.0,No,Overnight,2.0,SALE50,Eva,+86-13800000000,wrong_format
+Li Xia,2023-07-20,Guangzhou,Kids,Blouse,3.0,50,150.0,Cash,Silver,Blue,One Size,15.0,No,Express,,,David,,wrong_format
+Zhou Ming,2023-09-16,Shanghai,Women,Belt,,N/A,,Alipay,Gold,Black,S,5.0,No,,4.0,NEWYEAR2023,Bob,+86-13911112222,zhouming@example.com
+Li Tao,2023-05-23,Guangzhou,Accessories,Suit,5.0,300,1500.0,Cash,Silver,Black,M,0.0,,Standard,2.0,NEWYEAR2023,Bob,+86-13911112222,
+Li Wei,2023-04-22,Shanghai,Kids,Scarf,,N/A,,Cash,Silver,White,M,5.0,,,3.0,NEWYEAR2023,David,+86-13800000000,liwei@example.com
+Yang Lei,2023-10-08,Beijing,Women,Blouse,2.0,N/A,,Cash,Gold,White,XL,0.0,No,Standard,2.0,NEWYEAR2023,Charlie,+86-13911112222,
+Li Hua,2023-03-17,Beijing,Men,Shorts,2.0,100,200.0,Credit Card,,Blue,M,0.0,,Standard,2.0,SALE50,David,,wrong_format
+Zhao Jun,2023-04-04,Guangzhou,Women,Suit,3.0,300,900.0,Alipay,,Blue,M,10.0,No,Overnight,3.0,NEWYEAR2023,Charlie,INVALID,
+Yang Qiang,2023-06-19,Shenzhen,Accessories,Hat,1.0,100,100.0,Cash,Platinum,,L,5.0,Yes,Standard,4.0,NEWYEAR2023,Charlie,,
+Chen Wei,2023-01-21,Shanghai,Shoes,Jeans,2.0,300,600.0,Cash,,White,L,5.0,,,4.0,SALE50,Bob,INVALID,wrong_format
+Chen Qiang,2023-12-12,Chengdu,Shoes,Skirt,5.0,N/A,,Cash,Platinum,,XL,5.0,No,Express,3.0,SALE50,Eva,+86-13800000000,
+Wang Wei,2023-01-26,Chengdu,Women,Skirt,,100,,Alipay,Gold,Green,M,0.0,Yes,,2.0,SALE50,Bob,INVALID,
+Li Wei,2023-06-18,Guangzhou,Men,Belt,1.0,300,300.0,Cash,Gold,Blue,S,10.0,Yes,,1.0,NEWYEAR2023,Alice,INVALID,liwei@example.com
+Chen Hua,2023-05-20,Guangzhou,Accessories,Shorts,,200,,Cash,Gold,Green,M,0.0,Yes,,3.0,SALE50,David,+86-13911112222,
+Wang Ming,2023-12-24,Guangzhou,Kids,Hat,2.0,N/A,,WeChat Pay,,,L,15.0,Yes,Standard,4.0,,David,+86-13911112222,
+Wu Qiang,2023-09-26,Guangzhou,Accessories,Blouse,3.0,N/A,,Alipay,Platinum,Green,L,15.0,No,Express,,NEWYEAR2023,Bob,INVALID,wrong_format

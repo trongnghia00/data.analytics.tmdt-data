@@ -1,0 +1,401 @@
+OrderID,OrderDate,CustomerID,Region,Channel,Category,Product,UnitPrice_GBP,Quantity,DiscountRate,ShippingCost_GBP,Revenue_GBP,Profit_GBP
+ORD0001,2023-08-24,CUST1596,Manchester,Email Campaign,Electronics,Laptop,613.02,4,0.03,11.2,2378.52,585.87
+ORD0002,2023-05-01,CUST1615,Birmingham,Email Campaign,Electronics,Headphones,410.26,1,0.23,18.36,315.9,96.81
+ORD0003,2023-09-19,CUST1618,Liverpool,Website,Fashion,Jacket,362.98,4,0.21,18.13,1147.02,103.27
+ORD0004,2023-09-06,CUST1659,Liverpool,Website,Home & Living,Chair,578.25,3,0.18,12.84,1422.5,553.44
+ORD0005,2023-11-05,CUST1353,Birmingham,Email Campaign,Fashion,Watch,497.69,1,0.14,2.58,428.01,112.95
+ORD0006,2023-08-24,CUST1600,Manchester,Email Campaign,Books,Novel,329.07,5,0.11,14.12,1464.36,427.7
+ORD0007,2023-02-16,CUST1014,Leeds,Website,Electronics,Headphones,745.02,2,0.08,7.8,1370.84,398.08
+ORD0008,2023-05-21,CUST1289,Manchester,Email Campaign,Fashion,Watch,443.9,2,0.01,12.53,878.92,231.96
+ORD0009,2023-10-01,CUST1932,Liverpool,Social Media,Electronics,Smartphone,732.33,3,0.24,7.83,1669.71,445.92
+ORD0010,2023-01-23,CUST1743,London,Mobile App,Sports & Outdoors,Camping Tent,656.73,4,0.2,5.78,2101.54,758.17
+ORD0011,2023-02-02,CUST1988,Birmingham,Mobile App,Electronics,Headphones,109.67,3,0.04,5.16,315.85,33.92
+ORD0012,2023-10-11,CUST1095,London,Mobile App,Home & Living,Cookware Set,799.48,2,0.13,11.86,1391.1,186.91
+ORD0013,2023-03-13,CUST1119,Manchester,Email Campaign,Electronics,Smartphone,633.49,4,0.07,13.73,2356.58,601.99
+ORD0014,2023-07-30,CUST1335,Birmingham,Mobile App,Electronics,Smartphone,729.91,1,0.16,19.96,613.12,63.18
+ORD0015,2023-09-30,CUST1417,London,Email Campaign,Sports & Outdoors,Fitness Tracker,346.96,3,0.18,10.25,853.52,205.98
+ORD0016,2023-08-26,CUST1012,Manchester,Website,Electronics,Headphones,253.0,3,0.08,12.61,698.28,153.6
+ORD0017,2023-02-12,CUST1486,Leeds,Website,Fashion,Watch,292.1,3,0.18,13.03,718.57,202.18
+ORD0018,2023-11-20,CUST1926,London,Email Campaign,Fashion,Sneakers,303.37,1,0.16,14.06,254.83,28.85
+ORD0019,2023-10-19,CUST1379,London,Website,Books,Cookbook,435.19,3,0.12,6.66,1148.9,370.64
+ORD0020,2023-08-15,CUST1607,Leeds,Email Campaign,Electronics,Tablet,227.37,5,0.2,3.44,909.48,201.94
+ORD0021,2023-04-27,CUST1721,Liverpool,Email Campaign,Home & Living,Lamp,698.09,5,0.11,10.94,3106.5,701.19
+ORD0022,2023-06-05,CUST1511,Liverpool,Social Media,Home & Living,Bedding,439.89,3,0.1,10.37,1187.7,323.14
+ORD0023,2023-01-15,CUST1842,Leeds,Social Media,Sports & Outdoors,Camping Tent,115.19,4,0.04,6.89,442.33,163.75
+ORD0024,2023-04-24,CUST1539,Manchester,Website,Fashion,Sneakers,94.05,1,0.19,3.1,76.18,11.22
+ORD0025,2023-07-20,CUST1353,Leeds,Email Campaign,Sports & Outdoors,Running Shoes,489.69,1,0.25,7.71,367.27,112.3
+ORD0026,2023-12-19,CUST1302,Liverpool,Social Media,Electronics,Smartphone,295.63,3,0.2,3.73,709.51,128.04
+ORD0027,2023-11-23,CUST1511,Leeds,Mobile App,Home & Living,Bedding,381.81,3,0.2,11.4,916.34,161.85
+ORD0028,2023-07-29,CUST1532,Birmingham,Social Media,Books,Cookbook,44.58,1,0.19,12.5,36.11,1.26
+ORD0029,2023-07-19,CUST1843,Manchester,Mobile App,Books,Travel Book,448.59,1,0.11,18.7,399.25,51.67
+ORD0030,2023-03-28,CUST1733,Manchester,Social Media,Fashion,Sneakers,231.98,5,0.23,6.4,893.12,257.48
+ORD0031,2023-05-07,CUST1255,London,Website,Electronics,Laptop,122.48,2,0.11,18.23,218.01,53.33
+ORD0032,2024-01-01,CUST1140,London,Social Media,Sports & Outdoors,Camping Tent,410.34,5,0.19,16.86,1661.88,217.05
+ORD0033,2023-05-11,CUST1237,Birmingham,Website,Home & Living,Chair,205.64,2,0.18,5.59,337.25,127.56
+ORD0034,2023-01-08,CUST1433,Birmingham,Website,Fashion,Handbag,88.69,4,0.22,12.88,276.71,71.13
+ORD0035,2023-12-15,CUST1598,Leeds,Mobile App,Fashion,Handbag,150.31,5,0.03,16.28,729.0,169.17
+ORD0036,2023-09-06,CUST1839,Leeds,Social Media,Sports & Outdoors,Camping Tent,549.62,3,0.21,18.11,1302.6,113.71
+ORD0037,2023-06-04,CUST1538,Leeds,Website,Sports & Outdoors,Running Shoes,617.5,1,0.04,13.34,592.8,166.27
+ORD0038,2023-12-10,CUST1902,Leeds,Social Media,Books,Travel Book,221.15,4,0.14,16.03,760.76,265.56
+ORD0039,2023-04-23,CUST1527,Birmingham,Website,Electronics,Tablet,340.55,1,0.04,15.06,326.93,35.89
+ORD0040,2023-11-26,CUST1278,Leeds,Email Campaign,Books,Cookbook,227.29,2,0.25,12.1,340.94,111.24
+ORD0041,2023-05-06,CUST1403,Birmingham,Mobile App,Fashion,Watch,10.23,3,0.0,2.97,30.69,2.26
+ORD0042,2023-05-09,CUST1767,Leeds,Website,Sports & Outdoors,Running Shoes,639.53,4,0.09,10.15,2327.89,812.04
+ORD0043,2023-08-12,CUST1342,Birmingham,Email Campaign,Electronics,Headphones,762.43,2,0.19,18.34,1235.14,402.6
+ORD0044,2023-04-06,CUST1337,Liverpool,Website,Sports & Outdoors,Running Shoes,703.47,1,0.17,10.88,583.88,71.17
+ORD0045,2023-05-17,CUST1731,Leeds,Social Media,Home & Living,Bedding,667.2,4,0.13,5.83,2321.86,513.84
+ORD0046,2023-06-26,CUST1075,Manchester,Social Media,Fashion,Jacket,736.18,2,0.03,9.43,1428.19,478.41
+ORD0047,2023-03-08,CUST1919,Liverpool,Email Campaign,Books,Cookbook,252.62,2,0.01,16.45,500.19,85.7
+ORD0048,2023-06-04,CUST1602,Leeds,Website,Books,Novel,498.65,2,0.02,5.37,977.35,163.94
+ORD0049,2023-12-20,CUST1547,London,Social Media,Home & Living,Lamp,466.86,1,0.09,9.82,424.84,112.03
+ORD0050,2023-08-29,CUST1513,London,Email Campaign,Electronics,Headphones,409.51,4,0.15,2.11,1392.33,297.81
+ORD0051,2023-12-09,CUST1826,London,Social Media,Books,Cookbook,173.44,2,0.03,6.75,336.47,87.03
+ORD0052,2023-07-01,CUST1113,London,Email Campaign,Fashion,Handbag,535.04,3,0.08,18.33,1476.71,484.25
+ORD0053,2023-10-10,CUST1056,Manchester,Mobile App,Fashion,Jacket,619.2,2,0.2,16.6,990.72,276.11
+ORD0054,2023-06-11,CUST1953,Birmingham,Mobile App,Sports & Outdoors,Fitness Tracker,405.36,1,0.08,17.19,372.93,127.08
+ORD0055,2023-10-16,CUST1092,Liverpool,Mobile App,Fashion,Watch,458.64,5,0.22,12.54,1788.7,645.23
+ORD0056,2023-07-22,CUST1218,Liverpool,Website,Books,Novel,490.3,5,0.22,5.07,1912.17,359.84
+ORD0057,2023-07-17,CUST1269,London,Mobile App,Sports & Outdoors,Tennis Racket,173.38,2,0.03,6.3,336.36,114.92
+ORD0058,2023-04-10,CUST1045,Birmingham,Social Media,Home & Living,Lamp,256.6,2,0.04,5.53,492.67,142.04
+ORD0059,2023-10-20,CUST1641,Liverpool,Social Media,Home & Living,Chair,146.61,1,0.1,6.49,131.95,30.22
+ORD0060,2023-09-09,CUST1233,Leeds,Website,Electronics,Tablet,391.43,3,0.07,19.46,1092.09,134.23
+ORD0061,2023-08-05,CUST1765,Leeds,Mobile App,Electronics,Headphones,426.03,5,0.19,18.05,1725.42,408.15
+ORD0062,2023-02-03,CUST1994,London,Social Media,Electronics,Tablet,526.78,5,0.06,18.8,2475.87,885.23
+ORD0063,2023-05-22,CUST1591,Manchester,Social Media,Books,Cookbook,657.74,3,0.04,11.74,1894.29,277.7
+ORD0064,2023-07-31,CUST1328,Liverpool,Mobile App,Sports & Outdoors,Running Shoes,727.32,2,0.01,19.15,1440.09,418.45
+ORD0065,2023-04-13,CUST1488,London,Email Campaign,Fashion,Watch,97.48,3,0.15,6.21,248.57,87.38
+ORD0066,2023-04-28,CUST1031,London,Website,Sports & Outdoors,Camping Tent,188.32,2,0.24,4.17,286.25,47.9
+ORD0067,2023-12-23,CUST1690,Liverpool,Mobile App,Home & Living,Cookware Set,665.2,2,0.18,11.55,1090.93,249.57
+ORD0068,2023-02-27,CUST1313,Liverpool,Mobile App,Home & Living,Cookware Set,525.22,3,0.1,10.97,1418.09,386.24
+ORD0069,2023-08-24,CUST1916,Manchester,Website,Fashion,Jacket,501.75,5,0.23,8.39,1931.74,365.26
+ORD0070,2023-06-27,CUST1740,Birmingham,Social Media,Electronics,Headphones,554.35,5,0.19,19.74,2245.12,316.61
+ORD0071,2023-04-23,CUST1877,Liverpool,Website,Electronics,Smartphone,508.03,1,0.21,10.12,401.34,92.48
+ORD0072,2023-08-08,CUST1909,London,Mobile App,Fashion,Jacket,541.25,3,0.02,9.92,1591.27,530.67
+ORD0073,2023-01-14,CUST1335,Liverpool,Mobile App,Fashion,Jacket,165.4,3,0.23,5.94,382.07,66.09
+ORD0074,2023-03-06,CUST1232,Leeds,Social Media,Electronics,Laptop,771.32,2,0.02,12.03,1511.79,275.36
+ORD0075,2023-10-12,CUST1413,Liverpool,Social Media,Electronics,Headphones,515.59,1,0.24,10.33,391.85,47.79
+ORD0076,2023-08-05,CUST1141,Liverpool,Website,Home & Living,Chair,20.23,2,0.11,18.1,36.01,-11.03
+ORD0077,2023-12-11,CUST1055,Manchester,Mobile App,Sports & Outdoors,Camping Tent,28.69,2,0.09,5.99,52.22,10.98
+ORD0078,2023-05-03,CUST1251,Liverpool,Mobile App,Sports & Outdoors,Tennis Racket,551.19,2,0.09,4.92,1003.17,181.15
+ORD0079,2023-10-03,CUST1122,Birmingham,Website,Electronics,Laptop,667.63,5,0.15,2.88,2837.43,1071.31
+ORD0080,2023-02-12,CUST1580,London,Social Media,Books,Novel,127.96,2,0.12,3.51,225.21,50.16
+ORD0081,2023-08-28,CUST1185,Manchester,Website,Electronics,Laptop,369.91,3,0.05,4.81,1054.24,239.5
+ORD0082,2023-07-22,CUST1587,Liverpool,Mobile App,Sports & Outdoors,Fitness Tracker,460.65,3,0.19,10.98,1119.38,431.89
+ORD0083,2023-05-13,CUST1614,Birmingham,Website,Electronics,Tablet,226.01,2,0.02,2.35,442.98,141.71
+ORD0084,2023-04-16,CUST1973,London,Social Media,Home & Living,Lamp,652.39,1,0.12,13.3,574.1,58.97
+ORD0085,2023-02-16,CUST1902,Birmingham,Social Media,Fashion,Sneakers,418.84,3,0.06,7.81,1181.13,431.59
+ORD0086,2023-10-22,CUST1421,Birmingham,Social Media,Electronics,Laptop,779.32,5,0.24,8.3,2961.42,663.99
+ORD0087,2023-04-21,CUST1072,Manchester,Email Campaign,Home & Living,Chair,132.31,2,0.21,9.27,209.05,33.55
+ORD0088,2023-02-01,CUST1228,Birmingham,Email Campaign,Books,Business Guide,710.36,1,0.21,13.69,561.18,184.48
+ORD0089,2023-05-19,CUST1102,London,Social Media,Fashion,Jacket,729.06,1,0.16,4.56,612.41,113.09
+ORD0090,2023-03-23,CUST1568,Birmingham,Mobile App,Sports & Outdoors,Tennis Racket,476.23,1,0.13,11.15,414.32,147.01
+ORD0091,2023-02-06,CUST1382,Leeds,Mobile App,Fashion,Jacket,525.74,1,0.12,12.08,462.65,136.53
+ORD0092,2023-11-21,CUST1032,London,Website,Fashion,Jacket,685.2,3,0.13,5.21,1788.37,410.68
+ORD0093,2023-01-09,CUST1089,Liverpool,Website,Fashion,Watch,456.92,2,0.05,10.76,868.15,312.27
+ORD0094,2023-12-03,CUST1898,London,Social Media,Sports & Outdoors,Tennis Racket,262.39,2,0.14,6.96,451.31,149.16
+ORD0095,2023-09-01,CUST1533,Liverpool,Mobile App,Fashion,Handbag,711.43,1,0.12,19.94,626.06,143.79
+ORD0096,2023-01-02,CUST1360,Birmingham,Email Campaign,Sports & Outdoors,Tennis Racket,81.5,1,0.04,10.77,78.24,4.01
+ORD0097,2023-07-21,CUST1439,Leeds,Website,Home & Living,Lamp,791.59,4,0.06,9.22,2976.38,582.12
+ORD0098,2023-03-30,CUST1086,Birmingham,Email Campaign,Sports & Outdoors,Running Shoes,773.91,2,0.22,11.14,1207.3,333.2
+ORD0099,2023-06-02,CUST1957,Liverpool,Mobile App,Home & Living,Lamp,391.88,5,0.15,16.46,1665.49,538.95
+ORD0100,2023-05-26,CUST1233,Manchester,Email Campaign,Books,Travel Book,444.69,4,0.17,15.6,1476.37,369.66
+ORD0101,2023-02-12,CUST1128,Manchester,Email Campaign,Books,Business Guide,67.7,5,0.2,18.94,270.8,31.61
+ORD0102,2023-09-24,CUST1457,Liverpool,Website,Fashion,Handbag,201.33,2,0.1,8.64,362.39,120.26
+ORD0103,2023-07-30,CUST1989,Birmingham,Email Campaign,Electronics,Smartphone,469.42,1,0.24,4.77,356.76,57.5
+ORD0104,2023-11-07,CUST1068,Manchester,Website,Books,Travel Book,307.83,5,0.15,19.19,1308.28,457.66
+ORD0105,2023-02-27,CUST1130,Birmingham,Mobile App,Home & Living,Cookware Set,193.09,2,0.13,15.88,335.98,27.92
+ORD0106,2023-09-18,CUST1425,London,Website,Sports & Outdoors,Camping Tent,293.45,1,0.19,7.49,237.69,55.46
+ORD0107,2023-06-21,CUST1385,Leeds,Email Campaign,Sports & Outdoors,Camping Tent,447.82,1,0.1,11.96,403.04,143.02
+ORD0108,2023-06-04,CUST1754,Liverpool,Social Media,Fashion,Jacket,337.81,4,0.01,12.29,1337.73,350.79
+ORD0109,2023-01-20,CUST1725,Manchester,Mobile App,Electronics,Headphones,753.93,3,0.02,12.85,2216.55,668.62
+ORD0110,2023-11-29,CUST1585,Manchester,Social Media,Electronics,Tablet,177.83,5,0.12,18.07,782.45,202.67
+ORD0111,2023-12-25,CUST1024,Birmingham,Mobile App,Electronics,Laptop,189.89,2,0.03,12.15,368.39,55.76
+ORD0112,2023-12-25,CUST1478,London,Social Media,Sports & Outdoors,Fitness Tracker,63.79,3,0.16,6.84,160.75,31.56
+ORD0113,2023-09-26,CUST1063,Birmingham,Mobile App,Home & Living,Cookware Set,209.83,1,0.02,12.24,205.63,33.89
+ORD0114,2023-02-14,CUST1667,London,Website,Sports & Outdoors,Tennis Racket,561.0,5,0.06,3.8,2636.7,270.44
+ORD0115,2023-12-08,CUST1780,London,Mobile App,Fashion,Jacket,73.23,1,0.03,6.9,71.03,9.25
+ORD0116,2023-08-16,CUST1440,Birmingham,Website,Electronics,Tablet,230.95,4,0.08,17.22,849.9,98.55
+ORD0117,2023-07-20,CUST1476,Manchester,Mobile App,Books,Business Guide,14.94,4,0.02,19.36,58.56,-6.21
+ORD0118,2023-02-04,CUST1128,Manchester,Website,Home & Living,Chair,471.37,4,0.23,6.98,1451.82,529.02
+ORD0119,2023-02-12,CUST1513,Leeds,Mobile App,Electronics,Headphones,351.42,2,0.24,12.03,534.16,54.2
+ORD0120,2023-03-21,CUST1564,Birmingham,Social Media,Books,Business Guide,593.6,2,0.24,11.6,902.27,338.48
+ORD0121,2023-03-14,CUST1523,Liverpool,Mobile App,Home & Living,Lamp,367.53,2,0.05,2.98,698.31,134.0
+ORD0122,2023-11-25,CUST1924,London,Mobile App,Electronics,Tablet,90.5,5,0.13,17.06,393.68,77.74
+ORD0123,2023-01-07,CUST1801,London,Mobile App,Books,Novel,155.12,2,0.21,8.75,245.09,29.81
+ORD0124,2023-06-20,CUST1368,Liverpool,Social Media,Sports & Outdoors,Tennis Racket,624.61,3,0.02,18.28,1836.35,260.18
+ORD0125,2023-11-12,CUST1755,Manchester,Email Campaign,Books,Novel,583.34,2,0.11,18.79,1038.35,278.24
+ORD0126,2023-09-12,CUST1748,London,Mobile App,Home & Living,Chair,527.5,5,0.21,2.77,2083.62,366.55
+ORD0127,2023-11-21,CUST1820,London,Mobile App,Electronics,Laptop,148.18,2,0.07,11.09,275.61,90.21
+ORD0128,2023-12-09,CUST1473,Liverpool,Mobile App,Electronics,Laptop,618.09,4,0.0,17.89,2472.36,285.95
+ORD0129,2023-07-17,CUST1838,London,Website,Electronics,Tablet,224.37,1,0.21,4.23,177.25,14.77
+ORD0130,2023-10-06,CUST1483,London,Email Campaign,Sports & Outdoors,Fitness Tracker,725.16,3,0.0,8.51,2175.48,243.58
+ORD0131,2023-03-31,CUST1740,Liverpool,Email Campaign,Sports & Outdoors,Tennis Racket,612.89,4,0.12,7.8,2157.37,661.79
+ORD0132,2023-03-18,CUST1729,London,Email Campaign,Sports & Outdoors,Fitness Tracker,281.11,2,0.08,6.33,517.24,177.52
+ORD0133,2023-12-22,CUST1959,Leeds,Website,Books,Cookbook,606.59,3,0.18,19.99,1492.21,335.66
+ORD0134,2023-07-03,CUST1097,London,Mobile App,Sports & Outdoors,Tennis Racket,95.24,3,0.21,3.19,225.72,71.88
+ORD0135,2023-10-07,CUST1991,Manchester,Email Campaign,Books,Business Guide,325.73,4,0.03,6.13,1263.83,234.64
+ORD0136,2023-07-07,CUST1641,Birmingham,Website,Home & Living,Lamp,390.93,5,0.0,12.38,1954.65,519.79
+ORD0137,2023-07-08,CUST1768,Liverpool,Mobile App,Fashion,Handbag,523.92,2,0.23,14.45,806.84,260.64
+ORD0138,2023-01-01,CUST1203,Birmingham,Mobile App,Books,Business Guide,47.73,4,0.15,8.02,162.28,21.0
+ORD0139,2023-11-11,CUST1102,Manchester,Social Media,Fashion,Sneakers,468.67,2,0.01,3.56,927.97,233.91
+ORD0140,2023-09-14,CUST1882,Birmingham,Website,Sports & Outdoors,Fitness Tracker,452.64,4,0.22,12.18,1412.24,242.41
+ORD0141,2023-11-24,CUST1979,Leeds,Email Campaign,Sports & Outdoors,Running Shoes,117.18,3,0.13,15.79,305.84,30.3
+ORD0142,2023-09-27,CUST1641,Leeds,Website,Home & Living,Cookware Set,172.05,2,0.15,15.56,292.49,72.51
+ORD0143,2023-02-18,CUST1961,London,Website,Sports & Outdoors,Camping Tent,711.79,3,0.12,18.35,1879.13,423.55
+ORD0144,2023-12-22,CUST1401,Leeds,Website,Home & Living,Bedding,585.19,1,0.03,7.78,567.63,68.48
+ORD0145,2023-12-14,CUST1356,London,Email Campaign,Electronics,Headphones,454.54,5,0.07,3.95,2113.61,263.43
+ORD0146,2023-11-06,CUST1851,Birmingham,Mobile App,Home & Living,Cookware Set,560.1,4,0.23,18.3,1725.11,317.31
+ORD0147,2023-04-24,CUST1798,Liverpool,Mobile App,Sports & Outdoors,Camping Tent,93.55,5,0.19,8.56,378.88,115.83
+ORD0148,2023-11-15,CUST1631,Birmingham,Mobile App,Fashion,Sneakers,630.9,4,0.12,18.71,2220.77,317.73
+ORD0149,2023-02-05,CUST1326,Birmingham,Social Media,Sports & Outdoors,Fitness Tracker,386.14,3,0.03,18.45,1123.67,220.08
+ORD0150,2023-01-28,CUST1509,Leeds,Website,Books,Novel,417.69,5,0.13,11.54,1816.95,292.52
+ORD0151,2023-03-29,CUST1474,Birmingham,Social Media,Fashion,Handbag,163.17,1,0.17,10.7,135.43,22.14
+ORD0152,2023-09-10,CUST1986,Manchester,Email Campaign,Electronics,Laptop,755.63,2,0.1,13.4,1360.13,451.2
+ORD0153,2023-08-24,CUST1011,Leeds,Mobile App,Home & Living,Bedding,561.07,3,0.07,3.87,1565.39,260.02
+ORD0154,2023-03-28,CUST1232,London,Mobile App,Electronics,Tablet,761.44,2,0.24,6.37,1157.39,252.42
+ORD0155,2023-06-13,CUST1548,Liverpool,Email Campaign,Books,Cookbook,515.62,5,0.0,8.7,2578.1,972.09
+ORD0156,2023-02-27,CUST1430,Liverpool,Email Campaign,Fashion,Handbag,728.03,4,0.13,11.97,2533.54,460.72
+ORD0157,2023-04-15,CUST1688,Manchester,Email Campaign,Fashion,Watch,717.17,5,0.22,15.55,2796.96,929.24
+ORD0158,2023-01-30,CUST1847,Liverpool,Email Campaign,Home & Living,Chair,72.55,5,0.01,6.53,359.12,82.17
+ORD0159,2023-01-02,CUST1960,Liverpool,Email Campaign,Home & Living,Cookware Set,532.41,2,0.23,7.56,819.91,320.0
+ORD0160,2023-06-14,CUST1210,Liverpool,Mobile App,Sports & Outdoors,Fitness Tracker,330.18,2,0.09,6.72,600.93,223.26
+ORD0161,2023-12-19,CUST1129,Birmingham,Website,Sports & Outdoors,Fitness Tracker,155.07,1,0.04,17.85,148.87,32.32
+ORD0162,2023-02-24,CUST1573,Manchester,Mobile App,Fashion,Handbag,467.32,2,0.13,18.03,813.14,199.0
+ORD0163,2023-12-27,CUST1905,Liverpool,Mobile App,Fashion,Sneakers,751.5,4,0.06,2.35,2825.64,313.04
+ORD0164,2023-03-24,CUST1766,Birmingham,Website,Electronics,Headphones,384.35,1,0.24,5.26,292.11,83.63
+ORD0165,2023-12-30,CUST1408,Leeds,Mobile App,Electronics,Laptop,137.35,4,0.02,11.65,538.41,101.21
+ORD0166,2023-02-16,CUST1066,Manchester,Email Campaign,Electronics,Laptop,546.01,4,0.09,18.51,1987.48,599.05
+ORD0167,2023-01-28,CUST1758,Manchester,Mobile App,Sports & Outdoors,Camping Tent,322.08,2,0.23,8.43,496.0,189.04
+ORD0168,2023-08-11,CUST1811,Liverpool,Email Campaign,Electronics,Laptop,705.97,5,0.17,15.83,2929.78,559.72
+ORD0169,2023-10-28,CUST1603,Birmingham,Social Media,Fashion,Jacket,374.73,3,0.1,7.03,1011.77,388.84
+ORD0170,2023-10-08,CUST1080,Birmingham,Email Campaign,Books,Travel Book,265.32,3,0.24,11.3,604.93,136.82
+ORD0171,2023-08-11,CUST1976,Birmingham,Email Campaign,Home & Living,Cookware Set,649.78,4,0.04,15.1,2495.16,752.79
+ORD0172,2023-12-18,CUST1229,Birmingham,Website,Electronics,Headphones,758.91,1,0.08,11.97,698.2,210.15
+ORD0173,2023-07-01,CUST1255,London,Mobile App,Books,Business Guide,154.68,2,0.1,16.34,278.42,28.03
+ORD0174,2023-03-22,CUST1839,Manchester,Social Media,Books,Cookbook,436.71,1,0.22,5.34,340.63,52.66
+ORD0175,2023-02-05,CUST1943,Liverpool,Social Media,Home & Living,Lamp,552.15,1,0.22,15.46,430.68,118.29
+ORD0176,2023-08-17,CUST1199,London,Mobile App,Sports & Outdoors,Fitness Tracker,592.43,2,0.24,12.54,900.49,205.04
+ORD0177,2023-07-16,CUST1184,Manchester,Website,Books,Novel,256.12,2,0.17,13.54,425.16,110.7
+ORD0178,2023-02-01,CUST1221,Birmingham,Website,Sports & Outdoors,Fitness Tracker,696.71,1,0.21,5.31,550.4,209.86
+ORD0179,2023-12-27,CUST1867,Manchester,Website,Home & Living,Lamp,255.84,5,0.23,12.37,984.98,177.65
+ORD0180,2023-04-18,CUST1823,Liverpool,Website,Electronics,Smartphone,286.45,2,0.04,15.12,549.98,81.1
+ORD0181,2023-07-15,CUST1813,Manchester,Email Campaign,Fashion,Handbag,393.16,4,0.07,19.88,1462.56,173.54
+ORD0182,2023-08-08,CUST1376,Liverpool,Mobile App,Sports & Outdoors,Tennis Racket,148.44,4,0.21,4.74,469.07,154.35
+ORD0183,2023-04-13,CUST1527,London,Email Campaign,Books,Cookbook,60.76,2,0.08,15.14,111.8,9.36
+ORD0184,2023-10-21,CUST1748,Manchester,Mobile App,Books,Novel,60.08,3,0.24,13.65,136.98,21.2
+ORD0185,2023-02-24,CUST1716,Leeds,Email Campaign,Home & Living,Lamp,622.71,3,0.05,14.66,1774.72,371.13
+ORD0186,2023-12-24,CUST1270,Liverpool,Email Campaign,Sports & Outdoors,Camping Tent,608.12,2,0.25,16.09,912.18,348.1
+ORD0187,2023-11-18,CUST1925,London,Mobile App,Fashion,Handbag,160.52,1,0.1,15.08,144.47,5.51
+ORD0188,2023-03-30,CUST1759,Manchester,Social Media,Sports & Outdoors,Fitness Tracker,193.55,5,0.0,3.45,967.75,282.23
+ORD0189,2023-04-28,CUST1111,Leeds,Mobile App,Electronics,Headphones,542.21,3,0.05,8.68,1545.3,168.22
+ORD0190,2023-07-31,CUST1517,Leeds,Email Campaign,Fashion,Handbag,162.39,5,0.16,9.86,682.04,157.08
+ORD0191,2023-09-28,CUST1435,Birmingham,Website,Electronics,Laptop,144.75,2,0.18,7.72,237.39,77.67
+ORD0192,2023-10-29,CUST1878,Manchester,Mobile App,Electronics,Smartphone,730.68,4,0.19,17.93,2367.4,885.21
+ORD0193,2023-12-16,CUST1034,Liverpool,Website,Sports & Outdoors,Camping Tent,597.18,4,0.17,12.17,1982.64,222.22
+ORD0194,2023-03-14,CUST1302,Manchester,Social Media,Books,Business Guide,622.65,2,0.12,4.28,1095.86,310.79
+ORD0195,2023-07-20,CUST1029,Birmingham,Mobile App,Home & Living,Cookware Set,600.97,5,0.13,7.31,2614.22,425.34
+ORD0196,2023-03-02,CUST1962,Liverpool,Mobile App,Books,Cookbook,229.78,3,0.19,8.25,558.37,124.19
+ORD0197,2023-11-25,CUST1725,Manchester,Social Media,Sports & Outdoors,Fitness Tracker,74.74,3,0.24,5.59,170.41,46.7
+ORD0198,2023-01-26,CUST1292,London,Mobile App,Books,Travel Book,120.56,1,0.18,9.38,98.86,8.63
+ORD0199,2023-12-15,CUST1812,Leeds,Email Campaign,Home & Living,Lamp,583.57,4,0.16,17.93,1960.8,670.53
+ORD0200,2023-09-14,CUST1645,Birmingham,Website,Fashion,Handbag,459.56,5,0.2,13.91,1838.24,526.37
+ORD0201,2023-12-27,CUST1927,Liverpool,Website,Sports & Outdoors,Fitness Tracker,69.08,1,0.18,9.82,56.65,12.72
+ORD0202,2023-05-24,CUST1276,Manchester,Email Campaign,Sports & Outdoors,Running Shoes,612.32,5,0.2,5.45,2449.28,367.84
+ORD0203,2023-05-30,CUST1244,Manchester,Mobile App,Books,Travel Book,201.71,4,0.09,12.53,734.22,64.22
+ORD0204,2023-05-18,CUST1522,Manchester,Website,Sports & Outdoors,Tennis Racket,344.22,5,0.08,3.18,1583.41,281.39
+ORD0205,2023-07-02,CUST1833,Liverpool,Mobile App,Electronics,Headphones,231.8,2,0.04,17.94,445.06,109.71
+ORD0206,2023-07-10,CUST1271,Manchester,Social Media,Electronics,Headphones,300.99,1,0.06,3.33,282.93,76.57
+ORD0207,2023-02-14,CUST1100,Leeds,Social Media,Fashion,Watch,555.87,1,0.16,10.24,466.93,37.25
+ORD0208,2023-08-15,CUST1283,Leeds,Email Campaign,Sports & Outdoors,Camping Tent,767.48,3,0.24,19.71,1749.85,497.02
+ORD0209,2023-09-24,CUST1828,Manchester,Email Campaign,Fashion,Jacket,499.3,1,0.02,15.0,489.31,103.04
+ORD0210,2023-12-06,CUST1900,Manchester,Website,Sports & Outdoors,Fitness Tracker,649.27,1,0.24,9.52,493.45,150.0
+ORD0211,2023-12-11,CUST1850,Manchester,Website,Electronics,Laptop,203.21,1,0.16,5.87,170.7,23.55
+ORD0212,2023-08-15,CUST1983,Birmingham,Website,Fashion,Watch,351.65,2,0.01,4.62,696.27,186.72
+ORD0213,2023-03-01,CUST1341,London,Social Media,Home & Living,Lamp,333.97,4,0.25,19.09,1001.91,88.72
+ORD0214,2023-07-28,CUST1648,Birmingham,Email Campaign,Home & Living,Cookware Set,747.71,5,0.07,8.07,3476.85,717.07
+ORD0215,2023-03-09,CUST1274,Birmingham,Mobile App,Fashion,Jacket,20.63,1,0.22,2.42,16.09,1.23
+ORD0216,2023-03-11,CUST1591,London,Email Campaign,Books,Business Guide,241.19,1,0.11,6.46,214.66,21.59
+ORD0217,2023-03-30,CUST1101,Birmingham,Mobile App,Home & Living,Bedding,304.5,4,0.12,19.23,1071.84,253.3
+ORD0218,2023-02-25,CUST1373,Leeds,Social Media,Sports & Outdoors,Camping Tent,649.02,1,0.17,6.18,538.69,208.91
+ORD0219,2023-04-03,CUST1536,London,Mobile App,Home & Living,Bedding,10.34,5,0.12,5.28,45.5,12.27
+ORD0220,2023-01-31,CUST1150,Manchester,Website,Electronics,Tablet,37.78,5,0.02,17.58,185.12,8.41
+ORD0221,2023-01-14,CUST1288,Birmingham,Mobile App,Fashion,Watch,365.39,2,0.25,5.62,548.09,199.41
+ORD0222,2023-03-28,CUST1253,Birmingham,Email Campaign,Fashion,Sneakers,347.7,3,0.01,2.55,1032.67,156.87
+ORD0223,2023-10-26,CUST1332,Manchester,Email Campaign,Fashion,Handbag,478.89,5,0.03,6.84,2322.62,366.57
+ORD0224,2023-11-03,CUST1323,Liverpool,Mobile App,Electronics,Headphones,559.5,2,0.1,16.47,1007.1,106.64
+ORD0225,2023-05-16,CUST1015,Leeds,Website,Fashion,Jacket,547.42,3,0.16,16.26,1379.5,330.12
+ORD0226,2023-07-20,CUST1777,Manchester,Social Media,Sports & Outdoors,Tennis Racket,690.05,1,0.17,4.43,572.74,152.18
+ORD0227,2023-02-22,CUST1005,Birmingham,Mobile App,Books,Novel,537.53,1,0.06,19.23,505.28,127.22
+ORD0228,2023-06-23,CUST1870,London,Mobile App,Electronics,Tablet,53.79,3,0.12,9.33,142.01,26.89
+ORD0229,2023-12-20,CUST1021,Liverpool,Mobile App,Electronics,Laptop,262.63,2,0.22,19.78,409.7,78.78
+ORD0230,2023-07-19,CUST1485,London,Email Campaign,Sports & Outdoors,Tennis Racket,588.22,3,0.18,3.45,1447.02,557.01
+ORD0231,2023-07-03,CUST1396,London,Mobile App,Electronics,Laptop,276.03,5,0.15,11.42,1173.13,363.0
+ORD0232,2023-04-29,CUST1359,Leeds,Email Campaign,Home & Living,Chair,49.88,3,0.14,16.05,128.69,3.71
+ORD0233,2023-12-04,CUST1151,Liverpool,Email Campaign,Sports & Outdoors,Running Shoes,155.86,2,0.23,8.28,240.02,23.89
+ORD0234,2023-04-20,CUST1120,Manchester,Website,Books,Novel,58.24,5,0.06,18.81,273.73,89.04
+ORD0235,2023-05-13,CUST1792,London,Website,Sports & Outdoors,Fitness Tracker,67.96,1,0.2,3.13,54.37,3.96
+ORD0236,2023-12-19,CUST1437,Birmingham,Mobile App,Sports & Outdoors,Tennis Racket,676.4,4,0.0,13.39,2705.6,664.57
+ORD0237,2023-02-12,CUST1874,Birmingham,Mobile App,Electronics,Headphones,43.07,3,0.13,8.46,112.41,8.31
+ORD0238,2023-08-17,CUST1775,Leeds,Social Media,Home & Living,Chair,590.85,5,0.03,18.28,2865.62,640.11
+ORD0239,2023-10-22,CUST1726,Birmingham,Mobile App,Electronics,Headphones,616.16,3,0.21,16.75,1460.3,136.17
+ORD0240,2023-02-21,CUST1865,Manchester,Mobile App,Home & Living,Bedding,21.08,1,0.04,18.1,20.24,-14.07
+ORD0241,2023-05-05,CUST1318,Leeds,Social Media,Electronics,Tablet,473.04,3,0.07,3.73,1319.78,182.76
+ORD0242,2023-09-06,CUST1134,Leeds,Email Campaign,Electronics,Headphones,598.89,4,0.09,17.64,2179.96,837.81
+ORD0243,2023-10-11,CUST1583,Birmingham,Social Media,Home & Living,Bedding,450.06,1,0.03,6.61,436.56,100.8
+ORD0244,2023-10-27,CUST1004,Leeds,Mobile App,Books,Cookbook,124.42,3,0.09,2.96,339.67,113.62
+ORD0245,2023-10-14,CUST1114,Manchester,Website,Fashion,Watch,692.78,5,0.25,5.95,2597.92,259.63
+ORD0246,2023-12-17,CUST1352,Manchester,Mobile App,Home & Living,Bedding,463.07,1,0.22,14.69,361.19,61.02
+ORD0247,2023-10-22,CUST1595,Manchester,Email Campaign,Fashion,Watch,302.22,1,0.08,7.91,278.04,88.68
+ORD0248,2023-08-17,CUST1494,Birmingham,Website,Home & Living,Bedding,379.62,1,0.16,10.52,318.88,62.03
+ORD0249,2023-04-17,CUST1929,Birmingham,Website,Electronics,Headphones,746.18,3,0.13,2.03,1947.53,317.58
+ORD0250,2023-08-23,CUST1808,Birmingham,Email Campaign,Sports & Outdoors,Tennis Racket,194.94,4,0.08,11.12,717.38,119.55
+ORD0251,2023-08-12,CUST1011,London,Mobile App,Books,Travel Book,310.6,5,0.07,16.69,1444.29,292.33
+ORD0252,2023-01-19,CUST1134,London,Email Campaign,Books,Travel Book,448.02,1,0.09,14.4,407.7,117.86
+ORD0253,2023-03-17,CUST1786,Manchester,Mobile App,Home & Living,Bedding,375.65,4,0.07,17.66,1397.42,136.31
+ORD0254,2023-06-08,CUST1693,London,Mobile App,Fashion,Handbag,55.3,4,0.25,6.32,165.9,26.93
+ORD0255,2023-06-03,CUST1674,Birmingham,Email Campaign,Fashion,Jacket,179.81,3,0.0,11.27,539.43,89.1
+ORD0256,2023-10-03,CUST1444,Liverpool,Website,Electronics,Smartphone,178.4,5,0.06,12.27,838.48,302.44
+ORD0257,2023-09-28,CUST1713,Leeds,Mobile App,Books,Travel Book,271.07,5,0.09,17.57,1233.37,247.35
+ORD0258,2023-10-09,CUST1556,Liverpool,Email Campaign,Home & Living,Lamp,181.83,2,0.14,5.15,312.75,95.51
+ORD0259,2023-04-16,CUST1656,Birmingham,Social Media,Sports & Outdoors,Camping Tent,778.98,4,0.15,12.76,2648.53,525.97
+ORD0260,2023-09-08,CUST1125,Birmingham,Email Campaign,Fashion,Jacket,310.2,2,0.18,7.48,508.73,135.88
+ORD0261,2023-09-14,CUST1518,London,Email Campaign,Home & Living,Chair,23.7,2,0.07,16.04,44.08,-0.53
+ORD0262,2023-11-26,CUST1917,Leeds,Website,Sports & Outdoors,Fitness Tracker,400.24,1,0.06,12.19,376.23,58.54
+ORD0263,2023-12-12,CUST1071,Birmingham,Email Campaign,Home & Living,Chair,478.61,4,0.15,12.73,1627.27,285.81
+ORD0264,2023-08-10,CUST1471,Birmingham,Social Media,Sports & Outdoors,Running Shoes,373.94,2,0.03,18.91,725.44,192.81
+ORD0265,2023-08-21,CUST1232,Leeds,Email Campaign,Home & Living,Cookware Set,531.14,1,0.11,7.51,472.71,158.96
+ORD0266,2023-03-12,CUST1508,London,Social Media,Home & Living,Lamp,349.11,3,0.19,16.8,848.34,128.36
+ORD0267,2023-03-14,CUST1484,Manchester,Website,Books,Cookbook,511.09,2,0.0,4.47,1022.18,184.65
+ORD0268,2023-03-06,CUST1706,Liverpool,Website,Home & Living,Chair,669.72,3,0.2,17.99,1607.33,147.56
+ORD0269,2023-10-28,CUST1774,Manchester,Social Media,Electronics,Headphones,96.14,4,0.14,13.49,330.72,63.29
+ORD0270,2023-01-04,CUST1525,Liverpool,Social Media,Books,Business Guide,36.62,1,0.09,6.37,33.32,-1.75
+ORD0271,2023-10-21,CUST1397,Liverpool,Mobile App,Sports & Outdoors,Running Shoes,149.26,3,0.1,3.99,403.0,65.8
+ORD0272,2023-02-24,CUST1905,London,Email Campaign,Books,Novel,705.48,4,0.06,12.16,2652.6,462.99
+ORD0273,2023-12-07,CUST1092,Birmingham,Website,Sports & Outdoors,Camping Tent,286.98,1,0.1,4.2,258.28,73.54
+ORD0274,2023-06-06,CUST1251,Manchester,Website,Fashion,Handbag,548.66,1,0.23,4.54,422.47,83.53
+ORD0275,2023-03-18,CUST1605,Birmingham,Email Campaign,Books,Travel Book,206.47,3,0.08,6.11,569.86,118.55
+ORD0276,2023-10-21,CUST1672,Birmingham,Social Media,Home & Living,Bedding,144.31,3,0.09,7.02,393.97,98.64
+ORD0277,2023-08-08,CUST1154,London,Website,Fashion,Sneakers,595.16,5,0.14,11.95,2559.19,517.98
+ORD0278,2023-07-17,CUST1672,Leeds,Email Campaign,Books,Business Guide,601.6,2,0.21,11.65,950.53,232.04
+ORD0279,2023-07-04,CUST1486,Manchester,Website,Books,Business Guide,41.18,4,0.16,5.33,138.36,48.16
+ORD0280,2023-08-28,CUST1573,Manchester,Website,Home & Living,Lamp,288.62,5,0.04,18.09,1385.38,168.36
+ORD0281,2023-12-22,CUST1655,London,Social Media,Books,Travel Book,258.59,2,0.13,3.46,449.95,54.44
+ORD0282,2023-08-14,CUST1944,London,Email Campaign,Fashion,Jacket,640.0,1,0.07,18.22,595.2,153.68
+ORD0283,2023-03-10,CUST1823,Leeds,Mobile App,Home & Living,Cookware Set,236.66,1,0.23,5.11,182.23,59.91
+ORD0284,2023-12-09,CUST1500,Liverpool,Website,Books,Business Guide,419.37,4,0.16,18.73,1409.08,408.95
+ORD0285,2023-03-27,CUST1131,Manchester,Website,Books,Novel,225.27,2,0.05,15.36,428.01,59.83
+ORD0286,2023-01-19,CUST1661,London,Mobile App,Sports & Outdoors,Fitness Tracker,255.0,5,0.15,10.14,1083.75,250.04
+ORD0287,2023-12-29,CUST1009,Leeds,Social Media,Electronics,Laptop,432.38,5,0.21,5.63,1707.9,530.77
+ORD0288,2023-06-22,CUST1450,Birmingham,Mobile App,Books,Novel,698.93,1,0.02,2.02,684.95,185.01
+ORD0289,2023-10-08,CUST1745,Manchester,Email Campaign,Books,Business Guide,548.43,4,0.01,4.99,2171.78,637.4
+ORD0290,2023-02-13,CUST1111,London,Social Media,Sports & Outdoors,Fitness Tracker,440.48,2,0.13,9.75,766.44,124.74
+ORD0291,2023-09-05,CUST1179,Leeds,Email Campaign,Electronics,Laptop,668.11,2,0.04,17.4,1282.77,137.54
+ORD0292,2023-05-15,CUST1463,London,Social Media,Home & Living,Bedding,684.67,1,0.13,8.67,595.66,183.44
+ORD0293,2023-07-31,CUST1709,Manchester,Email Campaign,Books,Cookbook,372.98,4,0.08,14.42,1372.57,309.79
+ORD0294,2023-05-29,CUST1145,Liverpool,Email Campaign,Home & Living,Cookware Set,385.88,2,0.17,9.1,640.56,145.58
+ORD0295,2023-08-08,CUST1723,Leeds,Social Media,Books,Travel Book,227.98,5,0.22,7.54,889.12,332.99
+ORD0296,2023-02-17,CUST1615,Manchester,Email Campaign,Books,Travel Book,517.25,1,0.1,5.32,465.53,154.65
+ORD0297,2023-04-24,CUST1213,Birmingham,Website,Sports & Outdoors,Running Shoes,135.74,1,0.04,9.73,130.31,13.42
+ORD0298,2023-06-27,CUST1316,Leeds,Website,Sports & Outdoors,Running Shoes,146.21,3,0.12,17.23,385.99,26.07
+ORD0299,2023-09-14,CUST1273,Manchester,Mobile App,Books,Business Guide,208.78,2,0.23,3.4,321.52,84.82
+ORD0300,2023-03-27,CUST1316,Liverpool,Mobile App,Home & Living,Bedding,181.32,2,0.19,4.1,293.74,70.55
+ORD0301,2023-09-05,CUST1186,Birmingham,Mobile App,Books,Travel Book,711.66,1,0.24,19.07,540.86,115.21
+ORD0302,2023-02-13,CUST1331,Birmingham,Mobile App,Home & Living,Cookware Set,496.62,5,0.21,14.29,1961.65,560.92
+ORD0303,2023-12-31,CUST1992,Manchester,Website,Sports & Outdoors,Camping Tent,437.51,3,0.08,9.83,1207.53,205.69
+ORD0304,2023-01-23,CUST1620,Manchester,Website,Home & Living,Chair,83.62,1,0.22,8.44,65.22,1.48
+ORD0305,2023-05-21,CUST1368,Leeds,Social Media,Sports & Outdoors,Camping Tent,71.97,1,0.23,13.47,55.42,6.06
+ORD0306,2023-08-28,CUST1231,London,Mobile App,Fashion,Jacket,210.38,3,0.03,8.61,612.21,64.01
+ORD0307,2023-08-16,CUST1232,Liverpool,Email Campaign,Home & Living,Lamp,493.81,5,0.05,19.99,2345.6,412.95
+ORD0308,2023-10-23,CUST1214,Manchester,Website,Home & Living,Bedding,498.83,4,0.23,14.5,1536.4,504.59
+ORD0309,2023-01-17,CUST1907,Liverpool,Social Media,Fashion,Handbag,407.29,1,0.16,13.71,342.12,91.65
+ORD0310,2023-07-30,CUST1960,London,Mobile App,Fashion,Sneakers,607.44,2,0.11,16.26,1081.24,377.43
+ORD0311,2023-02-27,CUST1044,Liverpool,Mobile App,Home & Living,Cookware Set,370.62,5,0.21,11.4,1463.95,241.38
+ORD0312,2023-12-31,CUST1793,Manchester,Mobile App,Sports & Outdoors,Running Shoes,564.07,2,0.02,9.33,1105.58,323.89
+ORD0313,2023-12-09,CUST1765,Liverpool,Website,Books,Cookbook,493.93,5,0.18,12.33,2025.11,305.02
+ORD0314,2023-10-03,CUST1091,London,Email Campaign,Electronics,Smartphone,361.46,3,0.19,18.66,878.35,327.21
+ORD0315,2023-02-11,CUST1647,Liverpool,Mobile App,Home & Living,Bedding,721.04,1,0.07,9.26,670.57,245.06
+ORD0316,2023-05-02,CUST1476,London,Social Media,Fashion,Handbag,172.73,2,0.23,3.56,266.0,78.15
+ORD0317,2023-11-10,CUST1448,London,Website,Fashion,Sneakers,649.34,1,0.05,11.69,616.87,59.2
+ORD0318,2023-04-19,CUST1795,Leeds,Mobile App,Sports & Outdoors,Fitness Tracker,314.39,4,0.08,7.4,1156.96,260.22
+ORD0319,2023-04-30,CUST1381,Birmingham,Email Campaign,Electronics,Headphones,406.48,4,0.12,9.94,1430.81,244.94
+ORD0320,2023-02-20,CUST1882,Birmingham,Website,Fashion,Watch,718.73,1,0.19,9.09,582.17,160.59
+ORD0321,2023-01-15,CUST1615,Birmingham,Email Campaign,Home & Living,Bedding,367.97,5,0.03,17.98,1784.65,381.33
+ORD0322,2023-02-20,CUST1116,Liverpool,Social Media,Fashion,Handbag,410.29,2,0.13,15.49,713.9,135.75
+ORD0323,2023-10-06,CUST1630,Birmingham,Email Campaign,Electronics,Tablet,450.93,5,0.18,8.82,1848.81,264.71
+ORD0324,2023-01-12,CUST1883,Liverpool,Website,Fashion,Handbag,136.63,5,0.09,14.06,621.67,147.27
+ORD0325,2023-10-16,CUST1556,London,Email Campaign,Sports & Outdoors,Tennis Racket,457.25,3,0.15,10.99,1165.99,130.7
+ORD0326,2023-02-20,CUST1922,Leeds,Email Campaign,Home & Living,Cookware Set,656.1,3,0.24,11.55,1495.91,440.81
+ORD0327,2023-11-15,CUST1259,Liverpool,Email Campaign,Sports & Outdoors,Camping Tent,727.05,3,0.05,2.6,2072.09,519.2
+ORD0328,2023-06-19,CUST1595,Birmingham,Email Campaign,Home & Living,Bedding,542.77,2,0.23,5.71,835.87,83.07
+ORD0329,2023-07-13,CUST1046,Liverpool,Website,Books,Novel,298.12,2,0.22,16.94,465.07,95.02
+ORD0330,2023-05-13,CUST1961,Birmingham,Website,Books,Travel Book,529.76,3,0.03,15.07,1541.6,285.8
+ORD0331,2023-04-28,CUST1282,Birmingham,Mobile App,Fashion,Sneakers,230.74,3,0.03,7.91,671.45,136.48
+ORD0332,2023-11-17,CUST1015,Birmingham,Website,Home & Living,Lamp,283.64,3,0.22,15.49,663.72,116.83
+ORD0333,2023-04-10,CUST1444,Liverpool,Social Media,Electronics,Tablet,461.67,2,0.12,18.1,812.54,271.14
+ORD0334,2023-03-12,CUST1926,Manchester,Social Media,Home & Living,Chair,440.64,5,0.12,8.2,1938.82,526.86
+ORD0335,2023-02-24,CUST1550,Birmingham,Mobile App,Home & Living,Lamp,455.95,3,0.04,16.67,1313.14,139.01
+ORD0336,2023-09-15,CUST1055,Leeds,Social Media,Electronics,Headphones,709.1,1,0.04,7.15,680.74,87.94
+ORD0337,2023-08-14,CUST1223,Manchester,Email Campaign,Electronics,Smartphone,492.31,5,0.01,4.13,2436.93,501.06
+ORD0338,2023-06-13,CUST1661,Birmingham,Website,Sports & Outdoors,Fitness Tracker,749.87,4,0.18,15.08,2459.57,951.41
+ORD0339,2023-06-01,CUST1605,Liverpool,Social Media,Home & Living,Bedding,740.97,5,0.07,12.47,3445.51,972.93
+ORD0340,2023-10-05,CUST1111,London,Website,Electronics,Tablet,612.98,4,0.0,8.71,2451.92,790.18
+ORD0341,2023-06-16,CUST1855,Liverpool,Mobile App,Books,Business Guide,239.72,5,0.05,18.75,1138.67,421.31
+ORD0342,2023-08-17,CUST1686,London,Social Media,Electronics,Headphones,89.47,3,0.08,2.74,246.94,90.12
+ORD0343,2023-12-17,CUST1735,London,Mobile App,Fashion,Watch,436.18,2,0.18,14.21,715.34,126.33
+ORD0344,2023-11-06,CUST1644,Liverpool,Email Campaign,Fashion,Sneakers,305.38,4,0.21,8.55,965.0,97.91
+ORD0345,2023-01-03,CUST1015,Manchester,Email Campaign,Sports & Outdoors,Running Shoes,455.19,2,0.08,10.18,837.55,99.84
+ORD0346,2023-01-16,CUST1770,Birmingham,Social Media,Electronics,Laptop,580.43,5,0.04,15.46,2786.06,935.09
+ORD0347,2023-11-21,CUST1987,London,Social Media,Books,Travel Book,290.16,2,0.21,7.27,458.45,166.15
+ORD0348,2023-12-01,CUST1110,Leeds,Email Campaign,Electronics,Headphones,66.58,1,0.0,7.18,66.58,0.26
+ORD0349,2023-09-25,CUST1661,Manchester,Social Media,Sports & Outdoors,Fitness Tracker,99.27,3,0.18,11.78,244.2,37.98
+ORD0350,2023-07-27,CUST1731,Leeds,Social Media,Books,Travel Book,317.66,3,0.15,13.62,810.03,280.43
+ORD0351,2023-10-14,CUST1207,Birmingham,Email Campaign,Books,Business Guide,74.18,1,0.0,2.76,74.18,22.99
+ORD0352,2023-09-23,CUST1005,Liverpool,Email Campaign,Fashion,Jacket,220.67,1,0.23,6.52,169.92,22.14
+ORD0353,2023-06-24,CUST1897,Birmingham,Email Campaign,Electronics,Smartphone,689.85,3,0.08,11.58,1903.99,360.54
+ORD0354,2023-11-24,CUST1310,Leeds,Mobile App,Sports & Outdoors,Fitness Tracker,357.54,5,0.21,3.33,1412.28,365.63
+ORD0355,2023-04-25,CUST1853,Manchester,Website,Electronics,Laptop,11.16,3,0.16,4.16,28.12,2.18
+ORD0356,2023-07-09,CUST1311,Liverpool,Social Media,Sports & Outdoors,Fitness Tracker,318.27,4,0.0,4.04,1273.08,455.02
+ORD0357,2023-04-17,CUST1684,Leeds,Email Campaign,Sports & Outdoors,Camping Tent,589.77,4,0.07,3.44,2193.94,842.37
+ORD0358,2023-06-04,CUST1218,Leeds,Website,Home & Living,Lamp,52.51,4,0.17,15.31,174.33,37.36
+ORD0359,2023-01-20,CUST1720,Liverpool,Email Campaign,Sports & Outdoors,Fitness Tracker,721.86,2,0.16,8.21,1212.72,191.25
+ORD0360,2023-03-31,CUST1237,Birmingham,Social Media,Sports & Outdoors,Camping Tent,443.33,4,0.24,3.04,1347.72,229.37
+ORD0361,2023-07-30,CUST1766,Birmingham,Website,Books,Novel,576.22,1,0.05,4.01,547.41,171.03
+ORD0362,2023-02-26,CUST1984,Liverpool,Email Campaign,Fashion,Sneakers,239.32,2,0.03,14.63,464.28,34.44
+ORD0363,2023-04-17,CUST1112,Liverpool,Mobile App,Sports & Outdoors,Running Shoes,719.78,1,0.18,14.88,590.22,203.96
+ORD0364,2023-05-09,CUST1772,Liverpool,Social Media,Sports & Outdoors,Running Shoes,656.94,3,0.05,9.95,1872.28,439.03
+ORD0365,2023-05-09,CUST1172,Birmingham,Mobile App,Sports & Outdoors,Fitness Tracker,610.65,4,0.06,14.69,2296.04,880.18
+ORD0366,2023-01-23,CUST1761,London,Social Media,Electronics,Tablet,113.69,3,0.07,3.56,317.2,102.27
+ORD0367,2023-02-12,CUST1037,Birmingham,Email Campaign,Fashion,Watch,421.79,4,0.05,19.15,1602.8,468.7
+ORD0368,2023-06-04,CUST1199,Liverpool,Website,Sports & Outdoors,Camping Tent,416.3,1,0.24,17.35,316.39,58.2
+ORD0369,2023-07-22,CUST1442,Birmingham,Social Media,Electronics,Smartphone,247.99,2,0.06,15.37,466.22,77.3
+ORD0370,2023-11-05,CUST1167,Liverpool,Mobile App,Sports & Outdoors,Fitness Tracker,300.19,1,0.07,10.72,279.18,91.24
+ORD0371,2023-10-24,CUST1763,Manchester,Website,Fashion,Jacket,710.95,4,0.01,3.81,2815.36,663.6
+ORD0372,2023-12-17,CUST1217,Manchester,Mobile App,Electronics,Headphones,621.07,3,0.14,18.36,1602.36,508.98
+ORD0373,2023-02-03,CUST1658,Birmingham,Email Campaign,Home & Living,Cookware Set,359.51,1,0.13,12.25,312.77,97.5
+ORD0374,2023-04-08,CUST1240,Birmingham,Website,Home & Living,Lamp,699.13,4,0.08,10.3,2572.8,602.55
+ORD0375,2023-06-13,CUST1222,Leeds,Email Campaign,Books,Travel Book,13.37,1,0.21,13.76,10.56,-10.14
+ORD0376,2023-05-06,CUST1241,London,Email Campaign,Electronics,Laptop,380.66,1,0.19,6.43,308.33,41.82
+ORD0377,2023-05-26,CUST1010,Manchester,Mobile App,Fashion,Sneakers,402.9,5,0.2,19.53,1611.6,509.09
+ORD0378,2023-08-12,CUST1139,London,Mobile App,Electronics,Tablet,257.74,3,0.11,11.57,688.17,116.45
+ORD0379,2023-04-29,CUST1004,Manchester,Social Media,Home & Living,Chair,344.57,1,0.06,10.98,323.9,39.79
+ORD0380,2023-02-20,CUST1198,Manchester,Mobile App,Home & Living,Chair,244.75,4,0.25,14.67,734.25,227.27
+ORD0381,2023-08-21,CUST1085,London,Social Media,Sports & Outdoors,Tennis Racket,117.96,5,0.19,18.33,477.74,163.43
+ORD0382,2023-06-29,CUST1668,Birmingham,Email Campaign,Home & Living,Cookware Set,21.8,1,0.07,3.12,20.27,2.71
+ORD0383,2023-02-07,CUST1106,Leeds,Website,Sports & Outdoors,Running Shoes,419.03,4,0.09,15.67,1525.27,181.44
+ORD0384,2023-06-27,CUST1342,Birmingham,Social Media,Fashion,Sneakers,145.24,2,0.15,17.58,246.91,66.45
+ORD0385,2023-07-17,CUST1898,Liverpool,Email Campaign,Home & Living,Cookware Set,549.9,5,0.09,9.06,2502.05,460.23
+ORD0386,2023-05-20,CUST1474,London,Website,Sports & Outdoors,Fitness Tracker,587.34,5,0.18,8.64,2408.09,903.59
+ORD0387,2023-12-09,CUST1612,London,Mobile App,Fashion,Handbag,557.45,1,0.06,19.52,524.0,99.87
+ORD0388,2023-10-28,CUST1554,London,Email Campaign,Sports & Outdoors,Fitness Tracker,285.17,5,0.06,18.38,1340.3,441.84
+ORD0389,2023-01-13,CUST1066,London,Mobile App,Sports & Outdoors,Fitness Tracker,593.61,2,0.2,18.73,949.78,132.77
+ORD0390,2023-06-21,CUST1574,Liverpool,Social Media,Home & Living,Bedding,220.51,3,0.24,19.77,502.76,88.68
+ORD0391,2023-08-29,CUST1806,London,Mobile App,Sports & Outdoors,Camping Tent,97.22,1,0.06,2.24,91.39,20.93
+ORD0392,2023-04-21,CUST1560,Liverpool,Website,Electronics,Tablet,697.22,1,0.0,13.5,697.22,112.64
+ORD0393,2023-10-14,CUST1765,Leeds,Website,Sports & Outdoors,Tennis Racket,155.46,4,0.22,19.42,485.04,99.45
+ORD0394,2023-05-11,CUST1092,Manchester,Website,Fashion,Sneakers,426.49,2,0.19,15.93,690.91,246.04
+ORD0395,2023-06-21,CUST1212,Leeds,Website,Sports & Outdoors,Fitness Tracker,621.5,2,0.1,14.97,1118.7,408.33
+ORD0396,2023-08-23,CUST1263,Birmingham,Website,Sports & Outdoors,Tennis Racket,212.82,4,0.07,5.39,791.69,125.74
+ORD0397,2023-05-11,CUST1424,Birmingham,Website,Fashion,Watch,378.01,5,0.09,15.21,1719.95,436.79
+ORD0398,2023-10-07,CUST1561,Liverpool,Social Media,Books,Cookbook,779.48,5,0.03,17.4,3780.48,1067.0
+ORD0399,2023-10-07,CUST1488,Liverpool,Website,Home & Living,Lamp,30.05,4,0.1,17.98,108.18,3.96
+ORD0400,2023-03-24,CUST1915,Birmingham,Website,Sports & Outdoors,Running Shoes,456.62,3,0.03,4.15,1328.76,281.37

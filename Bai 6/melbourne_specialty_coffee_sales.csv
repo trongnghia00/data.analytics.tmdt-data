@@ -1,0 +1,301 @@
+OrderID,Date,CoffeeType,Location,Quantity,UnitPrice_AUD,TotalRevenue_AUD,PaymentMethod,CustomerSegment,CustomerAge
+ORD1000,2024-11-23,Espresso,Carlton,2,3.96,7.92,Cash,Office Worker,56
+ORD1001,2024-02-27,Cappuccino,St Kilda,1,5.16,5.16,Mobile Payment,Local Resident,46
+ORD1002,2024-01-13,Latte,Richmond,2,6.95,13.9,Mobile Payment,Student,32
+ORD1003,2024-05-20,Espresso,Carlton,1,7.19,7.19,Mobile Payment,Local Resident,60
+ORD1004,2024-05-05,Latte,St Kilda,4,5.36,21.44,Credit Card,Tourist,25
+ORD1005,2024-04-24,Flat White,Richmond,4,5.42,21.68,Mobile Payment,Local Resident,38
+ORD1006,2024-03-12,Cappuccino,Richmond,5,7.17,35.85,Credit Card,Tourist,56
+ORD1007,2024-02-22,Espresso,Melbourne CBD,2,5.85,11.7,Credit Card,Local Resident,36
+ORD1008,2024-12-12,Cold Brew,Richmond,5,3.63,18.15,Mobile Payment,Local Resident,40
+ORD1009,2024-10-06,Cappuccino,Melbourne CBD,2,7.15,14.3,Mobile Payment,Office Worker,28
+ORD1010,2024-02-14,Cappuccino,Fitzroy,5,4.49,22.45,Credit Card,Office Worker,28
+ORD1011,2024-10-29,Latte,Fitzroy,3,5.81,17.43,Credit Card,Tourist,41
+ORD1012,2024-08-04,Latte,St Kilda,3,4.16,12.48,Credit Card,Office Worker,53
+ORD1013,2024-01-17,Latte,Melbourne CBD,3,3.64,10.92,Mobile Payment,Student,57
+ORD1014,2024-01-16,Cappuccino,Fitzroy,3,4.75,14.25,Cash,Student,41
+ORD1015,2024-02-17,Latte,Fitzroy,1,6.62,6.62,Credit Card,Tourist,20
+ORD1016,2024-04-21,Cappuccino,Fitzroy,3,4.61,13.83,Cash,Student,39
+ORD1017,2024-04-29,Cold Brew,Richmond,4,4.38,17.52,Credit Card,Student,19
+ORD1018,2024-09-15,Mocha,Melbourne CBD,4,4.35,17.4,Credit Card,Local Resident,41
+ORD1019,2024-11-04,Latte,Fitzroy,1,5.56,5.56,Mobile Payment,Office Worker,61
+ORD1020,2024-01-14,Cold Brew,Melbourne CBD,3,7.4,22.2,Mobile Payment,Student,47
+ORD1021,2024-10-14,Latte,Carlton,3,5.34,16.02,Mobile Payment,Student,55
+ORD1022,2024-04-11,Espresso,Carlton,3,5.73,17.19,Mobile Payment,Office Worker,19
+ORD1023,2024-11-28,Cappuccino,Richmond,5,6.94,34.7,Cash,Student,38
+ORD1024,2024-12-25,Cappuccino,Carlton,2,5.64,11.28,Mobile Payment,Student,50
+ORD1025,2024-10-06,Mocha,St Kilda,5,4.24,21.2,Credit Card,Office Worker,29
+ORD1026,2024-08-02,Espresso,Melbourne CBD,2,4.7,9.4,Credit Card,Local Resident,39
+ORD1027,2024-04-22,Latte,Fitzroy,3,4.74,14.22,Credit Card,Student,61
+ORD1028,2024-08-17,Latte,St Kilda,3,5.09,15.27,Cash,Office Worker,42
+ORD1029,2024-10-28,Cappuccino,St Kilda,5,5.21,26.05,Credit Card,Student,44
+ORD1030,2024-05-22,Flat White,Carlton,5,6.7,33.5,Credit Card,Student,59
+ORD1031,2024-01-04,Cappuccino,Melbourne CBD,2,4.9,9.8,Cash,Local Resident,45
+ORD1032,2024-03-22,Espresso,Fitzroy,4,5.37,21.48,Credit Card,Tourist,33
+ORD1033,2024-12-23,Cold Brew,St Kilda,2,6.0,12.0,Credit Card,Tourist,32
+ORD1034,2024-08-04,Latte,Richmond,5,5.01,25.05,Credit Card,Office Worker,64
+ORD1035,2024-06-23,Latte,Fitzroy,5,6.85,34.25,Credit Card,Tourist,61
+ORD1036,2024-05-22,Mocha,Carlton,1,5.85,5.85,Credit Card,Office Worker,20
+ORD1037,2024-03-20,Flat White,Melbourne CBD,5,4.68,23.4,Credit Card,Tourist,54
+ORD1038,2024-04-20,Latte,Richmond,1,6.36,6.36,Cash,Local Resident,24
+ORD1039,2024-06-21,Cold Brew,Fitzroy,4,5.61,22.44,Credit Card,Office Worker,38
+ORD1040,2024-02-22,Latte,Fitzroy,2,5.64,11.28,Credit Card,Tourist,26
+ORD1041,2024-02-17,Cold Brew,St Kilda,2,5.42,10.84,Mobile Payment,Local Resident,56
+ORD1042,2024-07-13,Cappuccino,Fitzroy,1,5.49,5.49,Credit Card,Tourist,35
+ORD1043,2024-02-19,Cappuccino,Melbourne CBD,2,6.56,13.12,Cash,Student,21
+ORD1044,2024-07-02,Cold Brew,Melbourne CBD,5,3.91,19.55,Credit Card,Student,42
+ORD1045,2024-06-25,Espresso,Fitzroy,3,4.84,14.52,Mobile Payment,Local Resident,31
+ORD1046,2024-11-05,Latte,St Kilda,1,3.8,3.8,Credit Card,Student,26
+ORD1047,2024-05-15,Latte,Richmond,2,6.51,13.02,Credit Card,Student,43
+ORD1048,2024-01-23,Espresso,Richmond,1,4.59,4.59,Mobile Payment,Office Worker,19
+ORD1049,2024-08-23,Latte,St Kilda,1,7.09,7.09,Credit Card,Tourist,37
+ORD1050,2024-10-01,Latte,Carlton,3,5.61,16.83,Credit Card,Office Worker,45
+ORD1051,2024-03-04,Cappuccino,Melbourne CBD,5,6.7,33.5,Credit Card,Tourist,64
+ORD1052,2024-07-12,Latte,Carlton,1,7.42,7.42,Credit Card,Student,24
+ORD1053,2024-02-10,Flat White,St Kilda,2,6.86,13.72,Credit Card,Office Worker,61
+ORD1054,2024-10-09,Cold Brew,Carlton,4,6.97,27.88,Credit Card,Tourist,25
+ORD1055,2024-05-30,Espresso,St Kilda,1,5.13,5.13,Credit Card,Tourist,64
+ORD1056,2024-11-17,Espresso,Richmond,1,5.71,5.71,Cash,Office Worker,52
+ORD1057,2024-11-12,Cold Brew,Richmond,3,4.52,13.56,Credit Card,Local Resident,31
+ORD1058,2024-07-04,Flat White,Carlton,5,4.28,21.4,Credit Card,Tourist,34
+ORD1059,2024-10-22,Latte,Carlton,4,5.52,22.08,Credit Card,Student,53
+ORD1060,2024-04-08,Latte,Melbourne CBD,2,5.88,11.76,Credit Card,Tourist,57
+ORD1061,2024-12-26,Latte,Richmond,4,4.86,19.44,Credit Card,Student,21
+ORD1062,2024-02-05,Espresso,Melbourne CBD,2,5.78,11.56,Credit Card,Office Worker,19
+ORD1063,2024-01-24,Mocha,Carlton,5,7.05,35.25,Credit Card,Tourist,23
+ORD1064,2024-12-04,Latte,St Kilda,2,5.73,11.46,Mobile Payment,Student,59
+ORD1065,2024-04-26,Flat White,Richmond,3,6.38,19.14,Mobile Payment,Student,21
+ORD1066,2024-05-28,Latte,St Kilda,3,6.72,20.16,Cash,Office Worker,46
+ORD1067,2024-02-10,Latte,Melbourne CBD,3,7.45,22.35,Credit Card,Tourist,35
+ORD1068,2024-04-29,Cappuccino,Melbourne CBD,3,5.91,17.73,Credit Card,Tourist,43
+ORD1069,2024-02-21,Espresso,Fitzroy,4,6.73,26.92,Credit Card,Office Worker,61
+ORD1070,2024-07-13,Flat White,Richmond,5,7.35,36.75,Cash,Tourist,51
+ORD1071,2024-05-22,Espresso,Richmond,2,7.28,14.56,Cash,Office Worker,27
+ORD1072,2024-08-20,Espresso,Melbourne CBD,2,4.06,8.12,Mobile Payment,Tourist,53
+ORD1073,2024-11-21,Espresso,St Kilda,3,5.13,15.39,Credit Card,Local Resident,31
+ORD1074,2024-07-05,Flat White,Richmond,3,4.8,14.4,Mobile Payment,Tourist,48
+ORD1075,2024-03-24,Latte,Melbourne CBD,1,3.85,3.85,Cash,Student,32
+ORD1076,2024-07-08,Latte,Fitzroy,5,6.03,30.15,Credit Card,Student,25
+ORD1077,2024-06-30,Espresso,Carlton,4,6.44,25.76,Credit Card,Local Resident,31
+ORD1078,2024-04-17,Cappuccino,Richmond,2,6.89,13.78,Credit Card,Tourist,40
+ORD1079,2024-12-09,Latte,Carlton,1,3.99,3.99,Cash,Student,57
+ORD1080,2024-05-16,Mocha,St Kilda,1,7.01,7.01,Cash,Student,38
+ORD1081,2024-12-25,Espresso,Fitzroy,2,6.07,12.14,Credit Card,Tourist,33
+ORD1082,2024-12-15,Latte,Richmond,4,6.32,25.28,Credit Card,Office Worker,62
+ORD1083,2024-11-27,Cappuccino,Carlton,1,7.14,7.14,Mobile Payment,Tourist,35
+ORD1084,2024-02-06,Cappuccino,Carlton,1,6.0,6.0,Credit Card,Office Worker,64
+ORD1085,2024-11-07,Latte,Melbourne CBD,5,4.84,24.2,Mobile Payment,Local Resident,41
+ORD1086,2024-11-21,Latte,Carlton,4,6.8,27.2,Mobile Payment,Local Resident,43
+ORD1087,2024-03-28,Latte,St Kilda,1,4.95,4.95,Credit Card,Student,42
+ORD1088,2024-09-30,Latte,Carlton,4,3.64,14.56,Credit Card,Student,62
+ORD1089,2024-05-05,Cold Brew,St Kilda,2,6.82,13.64,Credit Card,Student,58
+ORD1090,2024-03-24,Flat White,St Kilda,3,4.88,14.64,Credit Card,Office Worker,46
+ORD1091,2024-08-24,Mocha,Melbourne CBD,1,6.6,6.6,Mobile Payment,Student,32
+ORD1092,2024-07-13,Latte,Fitzroy,5,4.95,24.75,Mobile Payment,Tourist,62
+ORD1093,2024-05-18,Espresso,St Kilda,2,6.94,13.88,Mobile Payment,Office Worker,18
+ORD1094,2024-11-23,Espresso,Carlton,4,4.38,17.52,Cash,Local Resident,42
+ORD1095,2024-12-18,Espresso,Carlton,2,7.4,14.8,Mobile Payment,Office Worker,24
+ORD1096,2024-10-12,Latte,St Kilda,1,6.62,6.62,Cash,Student,26
+ORD1097,2024-04-22,Latte,Carlton,4,3.96,15.84,Credit Card,Tourist,41
+ORD1098,2024-12-16,Mocha,Richmond,3,5.76,17.28,Credit Card,Tourist,18
+ORD1099,2024-06-15,Latte,Melbourne CBD,2,7.44,14.88,Credit Card,Student,61
+ORD1100,2024-01-29,Cold Brew,Carlton,1,5.38,5.38,Credit Card,Tourist,25
+ORD1101,2024-04-27,Latte,Melbourne CBD,5,4.23,21.15,Cash,Office Worker,41
+ORD1102,2024-01-17,Flat White,St Kilda,4,5.44,21.76,Cash,Office Worker,28
+ORD1103,2024-06-10,Latte,St Kilda,2,5.55,11.1,Credit Card,Student,34
+ORD1104,2024-07-24,Cappuccino,St Kilda,2,6.47,12.94,Credit Card,Tourist,25
+ORD1105,2024-05-17,Mocha,Melbourne CBD,3,6.3,18.9,Cash,Local Resident,52
+ORD1106,2024-02-03,Cappuccino,Carlton,3,5.11,15.33,Mobile Payment,Office Worker,52
+ORD1107,2024-04-18,Espresso,Richmond,5,4.37,21.85,Credit Card,Office Worker,50
+ORD1108,2024-10-17,Espresso,Melbourne CBD,5,6.08,30.4,Credit Card,Office Worker,22
+ORD1109,2024-06-10,Cold Brew,Richmond,1,5.19,5.19,Mobile Payment,Office Worker,59
+ORD1110,2024-04-18,Latte,Carlton,1,4.03,4.03,Cash,Local Resident,56
+ORD1111,2024-12-01,Flat White,Carlton,5,7.1,35.5,Cash,Student,58
+ORD1112,2024-09-12,Espresso,Melbourne CBD,5,6.26,31.3,Mobile Payment,Office Worker,45
+ORD1113,2024-07-21,Cappuccino,Fitzroy,4,6.23,24.92,Credit Card,Tourist,24
+ORD1114,2024-11-25,Latte,Richmond,3,6.79,20.37,Credit Card,Local Resident,26
+ORD1115,2024-08-22,Espresso,St Kilda,1,5.62,5.62,Mobile Payment,Office Worker,25
+ORD1116,2024-03-14,Flat White,Richmond,3,6.76,20.28,Credit Card,Tourist,29
+ORD1117,2024-05-15,Espresso,Carlton,3,5.49,16.47,Mobile Payment,Office Worker,51
+ORD1118,2024-03-12,Latte,Carlton,5,3.77,18.85,Cash,Student,50
+ORD1119,2024-05-06,Latte,Melbourne CBD,4,5.12,20.48,Credit Card,Local Resident,40
+ORD1120,2024-10-14,Latte,Fitzroy,2,5.49,10.98,Credit Card,Student,41
+ORD1121,2024-10-02,Flat White,St Kilda,4,6.38,25.52,Credit Card,Local Resident,54
+ORD1122,2024-05-14,Espresso,Richmond,4,3.93,15.72,Cash,Office Worker,52
+ORD1123,2024-10-26,Cappuccino,Fitzroy,3,4.06,12.18,Cash,Office Worker,61
+ORD1124,2024-08-07,Cold Brew,St Kilda,4,4.55,18.2,Credit Card,Local Resident,57
+ORD1125,2024-10-25,Espresso,Carlton,1,4.57,4.57,Cash,Tourist,39
+ORD1126,2024-07-23,Cold Brew,Carlton,3,6.43,19.29,Credit Card,Tourist,44
+ORD1127,2024-07-04,Espresso,Melbourne CBD,1,4.5,4.5,Cash,Office Worker,52
+ORD1128,2024-04-22,Espresso,Melbourne CBD,2,6.03,12.06,Credit Card,Office Worker,18
+ORD1129,2024-03-11,Latte,Richmond,3,5.48,16.44,Credit Card,Student,52
+ORD1130,2024-09-17,Espresso,Fitzroy,2,5.79,11.58,Mobile Payment,Office Worker,54
+ORD1131,2024-09-09,Espresso,Fitzroy,3,6.85,20.55,Cash,Local Resident,64
+ORD1132,2024-02-16,Cold Brew,St Kilda,5,5.12,25.6,Credit Card,Tourist,31
+ORD1133,2024-01-25,Flat White,Richmond,4,6.58,26.32,Credit Card,Tourist,20
+ORD1134,2024-02-26,Latte,Melbourne CBD,5,5.19,25.95,Cash,Student,18
+ORD1135,2024-03-19,Flat White,Richmond,2,4.92,9.84,Credit Card,Tourist,22
+ORD1136,2024-11-17,Cappuccino,Carlton,4,7.33,29.32,Mobile Payment,Tourist,43
+ORD1137,2024-03-22,Mocha,Melbourne CBD,3,4.24,12.72,Credit Card,Local Resident,31
+ORD1138,2024-12-14,Flat White,Fitzroy,4,3.86,15.44,Credit Card,Tourist,56
+ORD1139,2024-08-04,Espresso,Melbourne CBD,1,6.58,6.58,Credit Card,Student,44
+ORD1140,2024-11-01,Cappuccino,Carlton,4,3.77,15.08,Mobile Payment,Student,26
+ORD1141,2024-02-02,Latte,Melbourne CBD,1,6.85,6.85,Credit Card,Tourist,32
+ORD1142,2024-07-16,Espresso,Fitzroy,4,5.25,21.0,Mobile Payment,Office Worker,32
+ORD1143,2024-07-14,Latte,Carlton,1,7.16,7.16,Mobile Payment,Tourist,43
+ORD1144,2024-11-01,Latte,St Kilda,2,6.39,12.78,Credit Card,Student,59
+ORD1145,2024-08-27,Latte,Richmond,5,5.94,29.7,Cash,Student,30
+ORD1146,2024-09-27,Latte,St Kilda,3,7.3,21.9,Mobile Payment,Local Resident,49
+ORD1147,2024-05-08,Latte,Carlton,4,5.09,20.36,Credit Card,Tourist,56
+ORD1148,2024-10-10,Cold Brew,Carlton,5,7.32,36.6,Credit Card,Tourist,49
+ORD1149,2024-01-06,Flat White,Carlton,3,4.04,12.12,Credit Card,Local Resident,21
+ORD1150,2024-12-14,Latte,Fitzroy,3,5.44,16.32,Credit Card,Student,47
+ORD1151,2024-02-28,Cold Brew,Carlton,1,4.58,4.58,Credit Card,Local Resident,54
+ORD1152,2024-12-15,Espresso,Richmond,2,5.66,11.32,Mobile Payment,Office Worker,40
+ORD1153,2024-10-01,Mocha,Fitzroy,2,4.15,8.3,Mobile Payment,Tourist,56
+ORD1154,2024-05-16,Mocha,Carlton,5,6.87,34.35,Credit Card,Student,62
+ORD1155,2024-11-24,Cappuccino,Fitzroy,2,6.89,13.78,Mobile Payment,Local Resident,32
+ORD1156,2024-06-23,Latte,Richmond,4,7.32,29.28,Credit Card,Student,60
+ORD1157,2024-02-27,Latte,Richmond,2,4.12,8.24,Credit Card,Office Worker,46
+ORD1158,2024-05-30,Flat White,Fitzroy,5,5.99,29.95,Credit Card,Tourist,53
+ORD1159,2024-08-10,Cappuccino,Melbourne CBD,2,5.4,10.8,Credit Card,Local Resident,30
+ORD1160,2024-03-21,Espresso,St Kilda,4,4.88,19.52,Mobile Payment,Student,49
+ORD1161,2024-08-20,Cold Brew,Carlton,1,4.91,4.91,Credit Card,Tourist,24
+ORD1162,2024-01-02,Mocha,St Kilda,5,5.15,25.75,Credit Card,Tourist,39
+ORD1163,2024-05-14,Latte,Richmond,1,6.32,6.32,Cash,Student,45
+ORD1164,2024-09-13,Espresso,St Kilda,1,5.89,5.89,Credit Card,Tourist,19
+ORD1165,2024-04-01,Cold Brew,Melbourne CBD,1,5.34,5.34,Cash,Tourist,59
+ORD1166,2024-09-16,Latte,St Kilda,3,3.8,11.4,Mobile Payment,Local Resident,62
+ORD1167,2024-02-24,Cappuccino,St Kilda,3,3.81,11.43,Credit Card,Tourist,23
+ORD1168,2024-11-16,Mocha,Richmond,1,3.51,3.51,Mobile Payment,Local Resident,45
+ORD1169,2024-06-01,Cappuccino,Richmond,5,7.37,36.85,Credit Card,Tourist,45
+ORD1170,2024-11-23,Cappuccino,Carlton,4,3.52,14.08,Credit Card,Office Worker,61
+ORD1171,2024-09-16,Cappuccino,Fitzroy,4,3.91,15.64,Credit Card,Office Worker,61
+ORD1172,2024-11-07,Mocha,Carlton,2,4.76,9.52,Mobile Payment,Local Resident,37
+ORD1173,2024-04-11,Cold Brew,Richmond,5,6.73,33.65,Credit Card,Local Resident,47
+ORD1174,2024-03-19,Mocha,Carlton,3,7.35,22.05,Credit Card,Office Worker,28
+ORD1175,2024-07-10,Cold Brew,St Kilda,1,6.66,6.66,Credit Card,Tourist,45
+ORD1176,2024-03-23,Cold Brew,St Kilda,2,6.26,12.52,Credit Card,Local Resident,42
+ORD1177,2024-10-03,Mocha,Richmond,4,5.59,22.36,Credit Card,Student,56
+ORD1178,2024-09-28,Flat White,Richmond,3,3.85,11.55,Mobile Payment,Tourist,50
+ORD1179,2024-01-01,Mocha,Carlton,3,7.33,21.99,Credit Card,Tourist,18
+ORD1180,2024-11-02,Cappuccino,Carlton,1,6.53,6.53,Credit Card,Office Worker,44
+ORD1181,2024-06-14,Espresso,St Kilda,4,6.06,24.24,Cash,Local Resident,30
+ORD1182,2024-09-07,Cappuccino,Fitzroy,5,6.54,32.7,Credit Card,Tourist,58
+ORD1183,2024-01-10,Latte,Fitzroy,3,6.4,19.2,Cash,Local Resident,20
+ORD1184,2024-02-27,Cappuccino,Richmond,1,6.05,6.05,Mobile Payment,Local Resident,56
+ORD1185,2024-07-04,Espresso,Carlton,5,7.42,37.1,Cash,Local Resident,23
+ORD1186,2024-06-06,Espresso,Fitzroy,4,7.11,28.44,Credit Card,Office Worker,25
+ORD1187,2024-05-02,Mocha,Carlton,3,6.09,18.27,Cash,Local Resident,44
+ORD1188,2024-01-30,Flat White,Melbourne CBD,5,6.27,31.35,Mobile Payment,Office Worker,26
+ORD1189,2024-05-03,Mocha,St Kilda,5,3.71,18.55,Credit Card,Student,54
+ORD1190,2024-10-17,Flat White,Carlton,5,6.18,30.9,Credit Card,Tourist,50
+ORD1191,2024-02-10,Mocha,Carlton,3,3.68,11.04,Credit Card,Tourist,59
+ORD1192,2024-02-13,Cappuccino,Carlton,3,5.85,17.55,Cash,Student,61
+ORD1193,2024-09-05,Espresso,Fitzroy,2,7.5,15.0,Mobile Payment,Office Worker,41
+ORD1194,2024-02-05,Latte,Carlton,4,5.72,22.88,Credit Card,Tourist,32
+ORD1195,2024-09-29,Espresso,Melbourne CBD,1,5.39,5.39,Mobile Payment,Office Worker,49
+ORD1196,2024-03-05,Espresso,Fitzroy,5,4.75,23.75,Cash,Office Worker,49
+ORD1197,2024-03-06,Espresso,Richmond,2,3.98,7.96,Cash,Office Worker,41
+ORD1198,2024-12-03,Cappuccino,Richmond,1,6.42,6.42,Cash,Student,58
+ORD1199,2024-08-31,Latte,St Kilda,2,4.27,8.54,Cash,Student,29
+ORD1200,2024-10-08,Cappuccino,Melbourne CBD,3,3.96,11.88,Cash,Office Worker,56
+ORD1201,2024-03-25,Espresso,Carlton,5,5.19,25.95,Mobile Payment,Local Resident,19
+ORD1202,2024-05-15,Latte,Melbourne CBD,1,6.68,6.68,Mobile Payment,Student,20
+ORD1203,2024-09-27,Cappuccino,Richmond,1,6.48,6.48,Credit Card,Local Resident,54
+ORD1204,2024-11-06,Mocha,Carlton,1,3.72,3.72,Credit Card,Local Resident,34
+ORD1205,2024-08-04,Cappuccino,Melbourne CBD,1,5.32,5.32,Mobile Payment,Office Worker,19
+ORD1206,2024-04-18,Cold Brew,Fitzroy,1,5.59,5.59,Mobile Payment,Local Resident,19
+ORD1207,2024-10-03,Flat White,Carlton,2,6.08,12.16,Mobile Payment,Local Resident,45
+ORD1208,2024-12-19,Flat White,Fitzroy,5,6.1,30.5,Mobile Payment,Local Resident,40
+ORD1209,2024-04-12,Espresso,Melbourne CBD,3,4.96,14.88,Credit Card,Office Worker,54
+ORD1210,2024-12-31,Espresso,Carlton,3,5.74,17.22,Cash,Office Worker,49
+ORD1211,2024-06-08,Latte,St Kilda,3,5.42,16.26,Credit Card,Student,50
+ORD1212,2024-07-23,Cappuccino,St Kilda,3,7.04,21.12,Cash,Student,18
+ORD1213,2024-12-09,Cold Brew,Richmond,2,5.62,11.24,Cash,Local Resident,36
+ORD1214,2024-11-28,Espresso,Carlton,4,5.26,21.04,Credit Card,Office Worker,19
+ORD1215,2024-07-10,Mocha,Melbourne CBD,5,5.12,25.6,Cash,Office Worker,61
+ORD1216,2024-08-12,Latte,St Kilda,1,5.79,5.79,Credit Card,Local Resident,43
+ORD1217,2024-09-21,Espresso,Richmond,4,6.72,26.88,Cash,Student,49
+ORD1218,2024-08-19,Espresso,Carlton,3,5.65,16.95,Cash,Office Worker,23
+ORD1219,2024-03-02,Cold Brew,St Kilda,4,6.15,24.6,Cash,Student,49
+ORD1220,2024-05-06,Espresso,Carlton,5,6.45,32.25,Credit Card,Local Resident,21
+ORD1221,2024-04-25,Latte,Richmond,1,5.58,5.58,Cash,Office Worker,28
+ORD1222,2024-02-02,Mocha,Melbourne CBD,1,5.21,5.21,Mobile Payment,Local Resident,34
+ORD1223,2024-06-22,Cappuccino,Richmond,5,7.01,35.05,Credit Card,Tourist,55
+ORD1224,2024-01-11,Cold Brew,Melbourne CBD,5,5.17,25.85,Mobile Payment,Local Resident,41
+ORD1225,2024-10-28,Cold Brew,Fitzroy,3,5.35,16.05,Cash,Local Resident,22
+ORD1226,2024-10-10,Latte,St Kilda,1,7.46,7.46,Credit Card,Local Resident,51
+ORD1227,2024-04-27,Latte,Fitzroy,4,3.5,14.0,Cash,Office Worker,23
+ORD1228,2024-10-28,Espresso,Melbourne CBD,2,4.24,8.48,Cash,Local Resident,39
+ORD1229,2024-04-22,Cold Brew,Carlton,2,5.04,10.08,Mobile Payment,Local Resident,28
+ORD1230,2024-01-04,Cappuccino,Melbourne CBD,5,7.23,36.15,Credit Card,Tourist,33
+ORD1231,2024-02-06,Cappuccino,Melbourne CBD,3,3.78,11.34,Credit Card,Office Worker,50
+ORD1232,2024-12-28,Latte,Carlton,2,3.54,7.08,Credit Card,Tourist,26
+ORD1233,2024-11-19,Cappuccino,Fitzroy,1,3.71,3.71,Mobile Payment,Local Resident,23
+ORD1234,2024-01-31,Espresso,St Kilda,5,3.85,19.25,Cash,Office Worker,33
+ORD1235,2024-04-27,Cappuccino,Melbourne CBD,4,3.65,14.6,Credit Card,Tourist,46
+ORD1236,2024-02-04,Cold Brew,Melbourne CBD,5,5.42,27.1,Mobile Payment,Local Resident,20
+ORD1237,2024-01-17,Mocha,St Kilda,4,5.82,23.28,Mobile Payment,Student,37
+ORD1238,2024-06-18,Cappuccino,Melbourne CBD,5,4.59,22.95,Mobile Payment,Tourist,53
+ORD1239,2024-02-06,Espresso,St Kilda,5,5.09,25.45,Credit Card,Office Worker,36
+ORD1240,2024-09-20,Flat White,St Kilda,5,3.87,19.35,Credit Card,Tourist,43
+ORD1241,2024-05-01,Flat White,St Kilda,4,4.85,19.4,Credit Card,Tourist,20
+ORD1242,2024-05-22,Latte,Carlton,4,5.59,22.36,Credit Card,Tourist,36
+ORD1243,2024-12-08,Latte,Fitzroy,5,6.43,32.15,Credit Card,Student,37
+ORD1244,2024-09-05,Latte,Fitzroy,2,3.51,7.02,Cash,Office Worker,49
+ORD1245,2024-04-19,Latte,Richmond,3,5.37,16.11,Cash,Office Worker,24
+ORD1246,2024-10-03,Espresso,Carlton,3,4.69,14.07,Mobile Payment,Office Worker,58
+ORD1247,2024-03-08,Mocha,Richmond,3,6.91,20.73,Credit Card,Local Resident,50
+ORD1248,2024-10-19,Espresso,Fitzroy,4,6.36,25.44,Credit Card,Office Worker,57
+ORD1249,2024-10-22,Espresso,Fitzroy,4,5.86,23.44,Credit Card,Office Worker,56
+ORD1250,2024-08-30,Latte,Fitzroy,2,4.61,9.22,Credit Card,Student,35
+ORD1251,2024-05-04,Espresso,Melbourne CBD,3,7.14,21.42,Credit Card,Local Resident,57
+ORD1252,2024-08-30,Mocha,Richmond,3,3.68,11.04,Credit Card,Local Resident,18
+ORD1253,2024-07-27,Cold Brew,Carlton,5,3.94,19.7,Credit Card,Tourist,28
+ORD1254,2024-04-07,Espresso,Richmond,4,5.07,20.28,Cash,Local Resident,45
+ORD1255,2024-02-18,Cappuccino,Fitzroy,3,4.0,12.0,Cash,Local Resident,42
+ORD1256,2024-02-19,Mocha,Carlton,2,7.33,14.66,Credit Card,Student,40
+ORD1257,2024-12-03,Espresso,Richmond,2,6.69,13.38,Credit Card,Office Worker,48
+ORD1258,2024-08-08,Mocha,Fitzroy,3,4.54,13.62,Credit Card,Local Resident,47
+ORD1259,2024-06-30,Flat White,Fitzroy,4,5.85,23.4,Cash,Local Resident,59
+ORD1260,2024-08-04,Cold Brew,Carlton,2,7.43,14.86,Mobile Payment,Student,52
+ORD1261,2024-07-29,Cold Brew,St Kilda,5,7.04,35.2,Cash,Local Resident,24
+ORD1262,2024-08-27,Cappuccino,Carlton,2,5.9,11.8,Credit Card,Local Resident,33
+ORD1263,2024-01-28,Cappuccino,St Kilda,1,7.11,7.11,Mobile Payment,Student,43
+ORD1264,2024-12-10,Cappuccino,Melbourne CBD,1,7.46,7.46,Credit Card,Tourist,19
+ORD1265,2024-11-30,Cappuccino,Carlton,4,6.47,25.88,Mobile Payment,Tourist,18
+ORD1266,2024-11-26,Espresso,St Kilda,3,3.76,11.28,Credit Card,Local Resident,29
+ORD1267,2024-02-20,Mocha,Richmond,4,5.11,20.44,Cash,Local Resident,22
+ORD1268,2024-02-01,Espresso,Fitzroy,4,6.85,27.4,Mobile Payment,Office Worker,54
+ORD1269,2024-07-25,Cold Brew,Melbourne CBD,4,4.42,17.68,Mobile Payment,Local Resident,49
+ORD1270,2024-06-22,Espresso,Carlton,4,6.82,27.28,Mobile Payment,Office Worker,26
+ORD1271,2024-02-25,Flat White,St Kilda,5,3.98,19.9,Credit Card,Tourist,58
+ORD1272,2024-05-07,Cappuccino,Richmond,5,3.69,18.45,Cash,Local Resident,52
+ORD1273,2024-04-08,Espresso,St Kilda,2,5.04,10.08,Cash,Local Resident,36
+ORD1274,2024-04-07,Cappuccino,Carlton,1,3.65,3.65,Credit Card,Student,33
+ORD1275,2024-10-01,Flat White,St Kilda,4,7.33,29.32,Cash,Local Resident,20
+ORD1276,2024-08-17,Latte,Carlton,2,6.8,13.6,Credit Card,Tourist,37
+ORD1277,2024-03-12,Flat White,St Kilda,1,6.7,6.7,Mobile Payment,Local Resident,41
+ORD1278,2024-08-04,Mocha,Fitzroy,3,6.02,18.06,Credit Card,Office Worker,50
+ORD1279,2024-04-03,Espresso,Carlton,5,4.37,21.85,Cash,Local Resident,41
+ORD1280,2024-05-22,Flat White,Carlton,1,5.57,5.57,Cash,Office Worker,28
+ORD1281,2024-08-24,Latte,Melbourne CBD,3,5.89,17.67,Cash,Student,25
+ORD1282,2024-05-07,Flat White,Fitzroy,1,5.6,5.6,Cash,Local Resident,53
+ORD1283,2024-02-08,Cold Brew,Carlton,5,4.54,22.7,Credit Card,Student,55
+ORD1284,2024-08-14,Cold Brew,Richmond,5,5.56,27.8,Credit Card,Student,57
+ORD1285,2024-10-08,Cappuccino,St Kilda,2,5.46,10.92,Mobile Payment,Local Resident,37
+ORD1286,2024-02-20,Cold Brew,Richmond,4,7.49,29.96,Credit Card,Office Worker,52
+ORD1287,2024-01-26,Cold Brew,St Kilda,1,7.09,7.09,Mobile Payment,Local Resident,42
+ORD1288,2024-11-29,Espresso,St Kilda,1,5.35,5.35,Mobile Payment,Office Worker,52
+ORD1289,2024-10-03,Flat White,Melbourne CBD,3,5.99,17.97,Credit Card,Student,42
+ORD1290,2024-01-08,Cappuccino,Carlton,5,6.49,32.45,Mobile Payment,Tourist,46
+ORD1291,2024-02-17,Flat White,St Kilda,1,3.64,3.64,Mobile Payment,Local Resident,35
+ORD1292,2024-05-01,Flat White,Melbourne CBD,5,7.08,35.4,Credit Card,Tourist,63
+ORD1293,2024-03-26,Cold Brew,Richmond,1,6.94,6.94,Cash,Office Worker,35
+ORD1294,2024-07-27,Cold Brew,Melbourne CBD,2,5.33,10.66,Mobile Payment,Local Resident,19
+ORD1295,2024-09-05,Flat White,Richmond,4,5.06,20.24,Credit Card,Tourist,52
+ORD1296,2024-09-03,Mocha,Carlton,1,4.59,4.59,Credit Card,Tourist,33
+ORD1297,2024-04-19,Latte,St Kilda,5,5.41,27.05,Credit Card,Local Resident,58
+ORD1298,2024-07-24,Mocha,Fitzroy,2,3.68,7.36,Credit Card,Tourist,53
+ORD1299,2024-01-31,Flat White,Richmond,1,6.91,6.91,Credit Card,Local Resident,50

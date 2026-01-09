@@ -1,0 +1,13 @@
+ProductID,ProductName,Category,PriceUSD
+P001,Toy Car,Toy - Vehicle,12.0
+P002,Princess Doll,Toy - Roleplay,15.0
+P003,Lego Set,Toy - Educational,35.0
+P004,Panda Plush,Toy - Plush,20.0
+P005,RC Car,Toy - Electronic,50.0
+P006,Mini Chess Set,Toy - Educational,10.0
+P007,Toy Piano,Toy - Musical,18.0
+P008,Kids Cooking Set,Toy - Roleplay,25.0
+P009,Infant Milk Powder,Milk,32.0
+P010,Toddler Growing-up Milk,Milk,28.0
+P011,Baby Rice Cereal,Baby Food,15.0
+P012,Fruit Puree Pouch,Baby Food,18.0

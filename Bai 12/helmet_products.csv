@@ -1,0 +1,11 @@
+ProductID,ProductName,Category,Brand,UnitPrice
+PROD200,Helmet Model 0,Full Face,HelmetPro,1190
+PROD201,Helmet Model 1,Off-Road,SafeRide,1080
+PROD202,Helmet Model 2,Half Face,MotoKing,760
+PROD203,Helmet Model 3,Half Face,Guardian,1370
+PROD204,Helmet Model 4,Half Face,Guardian,830
+PROD205,Helmet Model 5,Open Face,HelmetPro,1360
+PROD206,Helmet Model 6,Half Face,MotoKing,910
+PROD207,Helmet Model 7,Half Face,RoadX,1050
+PROD208,Helmet Model 8,Off-Road,SafeRide,500
+PROD209,Helmet Model 9,Off-Road,Guardian,840

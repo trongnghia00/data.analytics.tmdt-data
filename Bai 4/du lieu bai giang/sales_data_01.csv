@@ -1,0 +1,1001 @@
+order_id,customer_id,order_date,gender,age_group,region,channel,product_category,quantity,unit_price,revenue,visits,time_on_site_sec
+1,1800,2025-02-13,Male,25-34,South,Paid Search,Electronics,1,1123.42,1151.76,11,223
+2,1915,2025-01-02,Female,25-34,South,Social,Home & Living,1,147.61,152.23,3,83
+3,1955,2025-05-24,Female,45-54,North,Social,Beauty,2,36.38,68.25,1,10
+4,1175,2025-03-10,Female,25-34,South,Organic,Beauty,1,27.12,25.08,3,110
+5,1319,2025-06-07,Male,25-34,Central,Organic,Sports,1,109.96,105.86,2,110
+6,1285,2025-03-09,Male,35-44,South,Organic,Beauty,3,22.59,65.52,2,32
+7,1875,2025-06-13,Male,25-34,South,Organic,Beauty,1,34.98,36.3,2,85
+8,1328,2025-01-27,Female,35-44,North,Organic,Beauty,1,36.26,35.14,3,104
+9,1876,2025-02-04,Female,18-24,South,Paid Search,Clothing,1,36.41,34.85,4,98
+10,1752,2025-03-10,Female,25-34,North,Organic,Home & Living,1,143.73,139.34,3,66
+11,1656,2025-03-23,Male,18-24,Central,Organic,Electronics,1,959.16,1012.81,7,160
+12,1355,2025-03-11,Female,18-24,North,Organic,Sports,1,101.16,101.22,2,68
+13,1013,2025-06-02,Female,45-54,North,Paid Search,Sports,3,91.91,273.26,4,55
+14,1274,2025-01-20,Male,18-24,North,Organic,Electronics,1,1297.43,1290.3,8,79
+15,1070,2025-03-12,Male,35-44,South,Paid Search,Sports,1,73.61,78.37,3,128
+16,1826,2025-06-17,Male,25-34,North,Organic,Sports,1,74.43,71.65,3,108
+17,1194,2025-01-14,Male,25-34,South,Social,Electronics,1,869.88,927.09,9,153
+18,1864,2025-07-08,Female,45-54,Central,Social,Home & Living,1,133.99,135.4,5,97
+19,1811,2025-07-17,Male,18-24,North,Organic,Sports,1,93.23,92.48,1,54
+20,1927,2025-01-18,Male,35-44,South,Organic,Electronics,1,1457.71,1639.99,12,148
+21,1878,2025-02-28,Female,55+,North,Organic,Home & Living,1,165.02,156.31,1,57
+22,1522,2025-03-16,Male,35-44,Central,Organic,Electronics,2,1153.49,2266.17,15,146
+23,1105,2025-06-05,Male,55+,South,Paid Search,Sports,2,114.47,214.83,2,58
+24,1769,2025-04-30,Male,18-24,North,Social,Sports,1,101.84,106.69,1,61
+25,1985,2025-05-09,Male,25-34,North,Paid Search,Sports,1,113.23,122.79,3,108
+26,1892,2025-06-01,Female,25-34,North,Social,Home & Living,1,152.48,165.21,1,69
+27,1195,2025-01-24,Male,35-44,South,Organic,Sports,2,76.98,163.38,1,94
+28,1144,2025-06-16,Female,55+,South,Organic,Beauty,1,21.95,21.73,2,120
+29,1976,2025-05-22,Female,25-34,South,Social,Clothing,1,51.1,50.17,2,112
+30,1731,2025-04-26,Male,35-44,South,Organic,Sports,1,69.55,63.74,2,94
+31,1349,2025-06-27,Female,25-34,North,Paid Search,Electronics,1,1058.0,1165.7,6,120
+32,1423,2025-05-21,Male,35-44,Central,Organic,Home & Living,1,152.92,156.51,2,51
+33,1470,2025-02-10,Male,25-34,South,Organic,Electronics,1,1246.38,1215.72,9,172
+34,1685,2025-03-27,Female,55+,North,Email,Clothing,1,47.72,50.88,3,140
+35,1215,2025-04-09,Female,35-44,North,Organic,Electronics,1,959.7,913.03,7,140
+36,1092,2025-01-12,Female,25-34,North,Email,Home & Living,1,139.18,142.01,4,158
+37,1259,2025-07-10,Male,18-24,Central,Email,Electronics,1,1284.38,1273.29,9,104
+38,1933,2025-01-26,Male,18-24,South,Social,Sports,2,115.37,238.11,2,45
+39,1574,2025-05-20,Female,25-34,North,Paid Search,Electronics,1,1363.89,1359.56,9,176
+40,1540,2025-04-12,Male,25-34,Central,Paid Search,Electronics,2,1504.27,2790.29,15,218
+41,1786,2025-01-06,Male,45-54,North,Social,Home & Living,1,173.6,174.26,3,129
+42,1858,2025-07-04,Female,35-44,South,Organic,Beauty,1,31.65,33.31,4,100
+43,1284,2025-06-20,Male,25-34,North,Organic,Electronics,1,978.26,976.83,8,114
+44,1483,2025-04-15,Female,18-24,Central,Paid Search,Home & Living,1,165.0,171.4,5,104
+45,1930,2025-02-15,Male,45-54,South,Organic,Sports,1,96.66,91.61,2,34
+46,1371,2025-01-25,Female,35-44,South,Organic,Home & Living,1,159.22,159.01,5,76
+47,1069,2025-03-14,Male,18-24,Central,Organic,Electronics,1,1192.65,1155.4,8,169
+48,1378,2025-02-21,Female,35-44,North,Paid Search,Electronics,1,1220.63,1266.22,11,196
+49,1278,2025-04-12,Female,35-44,North,Social,Beauty,1,27.02,27.06,2,91
+50,1742,2025-07-13,Male,18-24,North,Organic,Electronics,2,1213.91,2511.58,17,178
+51,1301,2025-04-25,Female,25-34,North,Email,Beauty,1,24.56,25.89,4,89
+52,1254,2025-06-27,Female,25-34,Central,Paid Search,Home & Living,3,177.47,550.81,5,73
+53,1683,2025-05-11,Female,18-24,North,Social,Sports,1,73.03,74.03,3,125
+54,1943,2025-04-06,Female,55+,North,Paid Search,Beauty,1,22.53,21.4,4,82
+55,1691,2025-06-20,Female,45-54,South,Social,Sports,1,86.56,86.55,2,47
+56,1263,2025-04-05,Female,35-44,South,Organic,Clothing,1,49.27,47.96,1,71
+57,1694,2025-06-23,Male,25-34,South,Social,Sports,1,86.64,85.15,6,101
+58,1833,2025-02-28,Male,25-34,North,Organic,Clothing,1,38.97,38.24,2,125
+59,1716,2025-01-26,Male,35-44,North,Social,Clothing,1,46.57,44.29,2,58
+60,1423,2025-06-21,Male,35-44,South,Email,Beauty,1,27.25,24.58,4,58
+61,1760,2025-04-28,Male,18-24,North,Organic,Sports,1,113.37,109.59,2,15
+62,1212,2025-06-27,Male,25-34,North,Organic,Sports,1,112.82,113.91,1,69
+63,1670,2025-07-07,Female,45-54,Central,Social,Beauty,1,30.04,28.02,3,73
+64,1943,2025-01-11,Male,25-34,South,Organic,Clothing,1,40.35,40.38,1,27
+65,1099,2025-04-11,Male,18-24,South,Social,Clothing,1,51.4,56.29,2,116
+66,1828,2025-03-16,Female,45-54,North,Organic,Beauty,1,21.66,22.77,2,100
+67,1111,2025-05-06,Male,25-34,North,Organic,Electronics,1,1181.83,1278.95,8,139
+68,1307,2025-06-08,Female,25-34,South,Email,Clothing,1,40.58,41.37,1,111
+69,1677,2025-02-26,Male,18-24,North,Paid Search,Clothing,1,56.35,59.64,5,130
+70,1474,2025-04-22,Other,25-34,South,Social,Clothing,1,31.82,30.67,2,55
+71,1547,2025-05-22,Female,35-44,South,Organic,Clothing,2,46.43,89.86,5,79
+72,1111,2025-01-27,Male,25-34,South,Paid Search,Electronics,1,1373.28,1185.2,8,165
+73,1086,2025-06-12,Male,25-34,North,Paid Search,Electronics,1,1189.21,1259.74,7,142
+74,1182,2025-05-02,Female,45-54,North,Paid Search,Electronics,1,901.49,970.92,8,145
+75,1596,2025-07-09,Female,45-54,Central,Paid Search,Sports,1,115.51,112.32,2,55
+76,1780,2025-03-09,Female,45-54,South,Paid Search,Clothing,1,45.49,44.91,1,88
+77,1164,2025-01-22,Female,25-34,South,Organic,Clothing,1,48.08,46.27,4,77
+78,1814,2025-04-12,Male,25-34,North,Organic,Beauty,1,25.26,25.74,1,67
+79,1089,2025-01-18,Male,55+,North,Social,Electronics,1,1188.12,1254.95,6,163
+80,1999,2025-07-13,Male,35-44,South,Organic,Sports,1,86.17,78.66,4,80
+81,1454,2025-01-08,Female,18-24,South,Paid Search,Beauty,1,22.35,22.81,1,23
+82,1237,2025-05-31,Female,18-24,South,Organic,Electronics,3,916.44,2711.27,16,188
+83,1998,2025-04-16,Male,25-34,North,Paid Search,Clothing,1,54.11,54.42,1,100
+84,1533,2025-03-15,Male,45-54,Central,Social,Sports,1,75.95,77.69,5,118
+85,1678,2025-01-14,Male,35-44,South,Organic,Sports,1,73.53,72.84,1,66
+86,1726,2025-05-05,Male,25-34,South,Organic,Clothing,1,45.13,44.9,2,65
+87,1057,2025-04-28,Female,18-24,Central,Organic,Home & Living,1,174.19,172.32,4,115
+88,1541,2025-02-26,Female,35-44,North,Paid Search,Clothing,1,33.17,34.78,3,65
+89,1913,2025-07-02,Female,45-54,Central,Social,Sports,1,94.15,96.12,2,89
+90,1617,2025-03-02,Male,25-34,North,Organic,Electronics,1,925.83,936.04,4,78
+91,1401,2025-03-31,Male,35-44,Central,Social,Sports,1,64.97,60.84,1,43
+92,1841,2025-04-19,Female,55+,South,Organic,Home & Living,1,109.75,107.67,3,71
+93,1678,2025-01-21,Female,25-34,North,Organic,Home & Living,1,180.07,188.17,2,69
+94,1861,2025-07-06,Female,25-34,South,Email,Home & Living,1,115.62,115.84,3,89
+95,1665,2025-03-16,Female,25-34,North,Organic,Clothing,1,32.72,33.8,3,97
+96,1838,2025-01-17,Female,45-54,South,Organic,Clothing,1,43.32,47.15,4,10
+97,1518,2025-03-19,Female,35-44,South,Organic,Clothing,1,54.29,57.11,1,46
+98,1196,2025-05-01,Male,35-44,North,Organic,Electronics,2,1028.93,2067.45,16,208
+99,1832,2025-04-13,Male,45-54,North,Organic,Sports,1,85.77,83.58,4,145
+100,1045,2025-05-19,Male,25-34,Central,Organic,Clothing,2,32.58,56.84,2,48
+101,1529,2025-01-12,Male,45-54,North,Paid Search,Electronics,1,1163.34,1153.54,10,165
+102,1396,2025-02-26,Female,35-44,South,Organic,Sports,1,94.19,92.66,6,165
+103,1664,2025-06-13,Male,18-24,South,Paid Search,Sports,1,93.83,95.66,1,31
+104,1999,2025-01-16,Female,35-44,Central,Organic,Sports,2,80.95,160.66,3,102
+105,1775,2025-06-21,Female,45-54,North,Organic,Sports,1,80.04,78.76,1,46
+106,1073,2025-01-19,Male,25-34,Central,Paid Search,Electronics,1,916.77,835.2,7,115
+107,1415,2025-06-16,Male,45-54,South,Email,Clothing,1,41.4,39.46,3,66
+108,1656,2025-03-14,Female,45-54,North,Organic,Beauty,1,22.79,23.33,2,58
+109,1613,2025-05-03,Male,25-34,Central,Social,Beauty,1,34.8,37.78,1,152
+110,1334,2025-01-31,Male,55+,South,Paid Search,Electronics,2,1535.72,3056.46,15,235
+111,1846,2025-01-14,Male,18-24,South,Paid Search,Sports,3,115.38,351.83,4,133
+112,1632,2025-02-13,Male,25-34,North,Paid Search,Electronics,1,1462.85,1532.52,12,195
+113,1687,2025-01-26,Female,25-34,South,Organic,Clothing,2,47.72,91.57,2,32
+114,1574,2025-03-04,Female,45-54,North,Organic,Home & Living,1,168.08,171.16,4,112
+115,1295,2025-04-13,Female,35-44,North,Paid Search,Home & Living,1,130.67,125.83,1,102
+116,1083,2025-04-28,Female,18-24,South,Organic,Home & Living,1,161.77,168.76,4,74
+117,1014,2025-06-07,Female,25-34,South,Email,Electronics,1,1168.07,1176.91,8,169
+118,1866,2025-05-12,Male,35-44,North,Organic,Sports,3,89.03,271.07,2,101
+119,1133,2025-05-02,Female,18-24,North,Organic,Clothing,1,51.96,49.93,1,126
+120,1477,2025-03-24,Female,45-54,North,Social,Clothing,1,39.11,40.49,2,67
+121,1632,2025-04-05,Female,45-54,North,Organic,Beauty,1,26.72,29.51,3,57
+122,1318,2025-03-24,Female,25-34,North,Paid Search,Sports,1,112.93,107.24,1,59
+123,1391,2025-06-18,Male,55+,North,Paid Search,Sports,1,66.04,64.91,2,123
+124,1478,2025-02-16,Male,25-34,Central,Email,Sports,3,89.22,270.77,3,35
+125,1639,2025-01-02,Male,55+,South,Social,Beauty,1,37.43,38.9,1,10
+126,1367,2025-05-11,Male,35-44,South,Paid Search,Home & Living,1,159.93,155.46,6,123
+127,1366,2025-02-10,Female,35-44,South,Paid Search,Electronics,1,1233.41,1058.7,6,107
+128,1287,2025-06-28,Female,18-24,North,Email,Clothing,1,38.24,40.84,1,70
+129,1812,2025-06-21,Male,45-54,South,Organic,Clothing,1,40.77,42.32,1,98
+130,1377,2025-01-16,Female,25-34,South,Organic,Clothing,1,54.51,49.76,5,93
+131,1691,2025-01-22,Male,18-24,South,Organic,Sports,1,93.2,90.37,3,34
+132,1462,2025-04-10,Male,18-24,South,Organic,Clothing,1,45.4,48.96,1,131
+133,1593,2025-05-02,Male,35-44,South,Paid Search,Electronics,1,911.7,977.7,9,120
+134,1012,2025-02-24,Male,25-34,Central,Paid Search,Electronics,1,851.54,891.5,7,98
+135,1535,2025-05-24,Female,35-44,North,Paid Search,Home & Living,1,191.73,190.04,3,123
+136,1167,2025-04-29,Male,45-54,South,Organic,Electronics,1,1111.43,1116.04,7,118
+137,1269,2025-03-06,Female,18-24,South,Social,Beauty,1,31.86,31.65,1,68
+138,1987,2025-01-06,Female,35-44,South,Organic,Home & Living,2,112.17,237.0,4,114
+139,1970,2025-05-31,Male,25-34,Central,Paid Search,Clothing,1,49.94,47.76,1,103
+140,1069,2025-02-12,Female,45-54,North,Paid Search,Home & Living,1,188.93,181.32,6,110
+141,1317,2025-06-16,Female,45-54,North,Organic,Beauty,1,31.36,32.95,1,116
+142,1375,2025-03-26,Male,35-44,South,Organic,Electronics,1,930.8,928.74,9,86
+143,1088,2025-04-26,Female,35-44,Central,Organic,Home & Living,1,157.35,168.2,3,113
+144,1700,2025-06-24,Male,25-34,Central,Social,Home & Living,2,173.97,336.26,4,75
+145,1256,2025-06-22,Male,25-34,North,Email,Electronics,1,1132.62,1129.52,9,191
+146,1216,2025-03-16,Male,45-54,North,Paid Search,Sports,1,110.51,105.41,2,84
+147,1449,2025-02-11,Female,25-34,South,Organic,Beauty,1,32.68,32.69,3,70
+148,1893,2025-06-05,Female,25-34,South,Organic,Home & Living,1,185.93,172.19,1,90
+149,1543,2025-03-28,Male,25-34,South,Social,Sports,1,96.67,94.31,1,97
+150,1140,2025-02-08,Male,45-54,Central,Social,Sports,2,70.09,130.11,1,89
+151,1160,2025-06-30,Female,25-34,South,Organic,Beauty,1,26.57,27.5,1,39
+152,1031,2025-02-09,Male,18-24,North,Organic,Sports,1,73.9,76.54,2,65
+153,1823,2025-01-06,Male,35-44,South,Social,Beauty,1,37.36,34.13,3,90
+154,1151,2025-01-05,Female,45-54,Central,Organic,Home & Living,1,173.44,185.0,4,99
+155,1858,2025-05-05,Other,18-24,Central,Organic,Home & Living,1,165.88,186.59,3,112
+156,1259,2025-05-13,Male,25-34,South,Organic,Sports,1,79.25,79.43,1,10
+157,1727,2025-03-04,Female,18-24,South,Paid Search,Clothing,1,36.47,35.3,3,100
+158,1278,2025-03-06,Female,25-34,North,Social,Beauty,1,34.62,39.5,2,71
+159,1284,2025-03-09,Male,25-34,South,Email,Sports,1,88.6,82.76,4,75
+160,1609,2025-05-17,Female,35-44,North,Paid Search,Electronics,1,1002.57,1003.58,9,128
+161,1916,2025-01-12,Male,35-44,Central,Paid Search,Sports,1,96.3,97.16,3,84
+162,1541,2025-07-05,Female,35-44,North,Organic,Clothing,1,32.59,34.78,1,10
+163,1601,2025-02-14,Female,25-34,North,Paid Search,Clothing,1,40.31,41.03,1,49
+164,1147,2025-07-19,Female,45-54,Central,Organic,Beauty,1,29.43,28.7,1,44
+165,1655,2025-02-04,Male,25-34,North,Paid Search,Electronics,1,946.53,901.51,6,136
+166,1066,2025-06-04,Female,55+,Central,Organic,Beauty,1,38.72,38.06,3,66
+167,1944,2025-02-14,Male,35-44,South,Organic,Sports,1,74.29,70.55,3,84
+168,1868,2025-01-17,Male,18-24,North,Organic,Home & Living,3,116.73,351.03,4,146
+169,1569,2025-06-24,Male,35-44,South,Organic,Electronics,1,986.55,958.71,7,160
+170,1999,2025-06-21,Female,25-34,Central,Organic,Clothing,1,52.26,48.36,2,107
+171,1939,2025-03-22,Female,35-44,South,Organic,Home & Living,1,143.3,152.29,2,65
+172,1792,2025-05-21,Male,18-24,North,Email,Sports,1,93.53,91.21,1,86
+173,1278,2025-04-22,Female,18-24,North,Organic,Home & Living,1,106.89,100.11,1,63
+174,1747,2025-06-20,Male,45-54,North,Paid Search,Electronics,1,864.79,857.52,6,114
+175,1442,2025-03-05,Female,25-34,North,Social,Home & Living,1,145.12,145.62,3,102
+176,1896,2025-04-15,Male,45-54,North,Email,Home & Living,1,178.5,162.91,2,62
+177,1864,2025-04-08,Female,25-34,South,Paid Search,Beauty,1,36.93,37.55,2,125
+178,1398,2025-03-12,Male,35-44,South,Social,Electronics,1,902.43,855.18,7,125
+179,1127,2025-06-28,Female,35-44,South,Organic,Beauty,1,30.69,33.32,3,109
+180,1336,2025-02-03,Male,25-34,South,Organic,Home & Living,1,187.19,192.09,1,114
+181,1481,2025-01-30,Male,25-34,North,Organic,Sports,1,83.95,82.27,4,131
+182,1720,2025-04-26,Male,25-34,North,Paid Search,Electronics,1,1437.29,1383.74,11,128
+183,1947,2025-05-12,Female,18-24,North,Paid Search,Home & Living,1,117.03,116.42,1,83
+184,1185,2025-02-08,Female,25-34,North,Organic,Sports,3,113.51,350.97,3,116
+185,1168,2025-03-20,Male,35-44,Central,Organic,Electronics,1,1381.02,1379.26,11,197
+186,1683,2025-07-09,Female,55+,Central,Paid Search,Sports,1,113.83,112.6,2,47
+187,1259,2025-02-19,Female,45-54,North,Organic,Home & Living,1,165.9,166.38,1,50
+188,1716,2025-05-14,Female,35-44,North,Paid Search,Electronics,1,1101.65,1068.39,6,150
+189,1963,2025-05-29,Female,45-54,South,Paid Search,Clothing,1,56.83,55.86,2,57
+190,1646,2025-03-31,Male,35-44,South,Social,Sports,1,77.88,69.76,1,61
+191,1557,2025-07-07,Male,25-34,North,Social,Electronics,1,1079.16,1131.7,7,177
+192,1506,2025-05-28,Female,45-54,South,Social,Home & Living,1,168.07,170.58,3,89
+193,1520,2025-04-02,Female,35-44,South,Organic,Clothing,1,52.16,50.15,4,78
+194,1470,2025-04-24,Female,35-44,North,Social,Home & Living,2,188.65,413.11,4,74
+195,1160,2025-05-19,Male,18-24,North,Paid Search,Electronics,1,987.46,991.75,9,160
+196,1288,2025-04-29,Male,25-34,Central,Organic,Sports,1,106.09,100.6,5,70
+197,1339,2025-06-25,Female,25-34,South,Organic,Sports,1,102.88,107.29,5,103
+198,1899,2025-03-13,Female,45-54,South,Organic,Sports,1,66.44,67.77,3,100
+199,1832,2025-03-01,Female,35-44,North,Organic,Beauty,1,27.97,28.52,1,109
+200,1501,2025-02-12,Female,25-34,North,Paid Search,Clothing,1,39.13,38.3,3,110
+201,1105,2025-01-08,Female,55+,Central,Social,Beauty,1,26.48,27.08,4,79
+202,1801,2025-01-09,Male,18-24,Central,Organic,Electronics,1,1547.72,1527.47,10,195
+203,1474,2025-06-24,Male,25-34,North,Organic,Electronics,2,1302.8,2678.03,19,241
+204,1852,2025-05-16,Female,18-24,South,Email,Clothing,1,50.88,46.03,4,63
+205,1599,2025-05-13,Female,35-44,South,Organic,Home & Living,1,192.9,188.71,4,95
+206,1462,2025-05-03,Male,45-54,South,Organic,Sports,2,83.37,181.1,5,153
+207,1482,2025-06-19,Male,25-34,South,Paid Search,Beauty,1,35.43,34.07,3,95
+208,1703,2025-04-07,Female,45-54,South,Paid Search,Clothing,1,43.23,41.93,1,70
+209,1152,2025-06-24,Male,25-34,Central,Organic,Electronics,1,1466.06,1433.23,9,199
+210,1822,2025-03-13,Male,45-54,South,Organic,Sports,1,72.76,68.34,4,57
+211,1648,2025-07-05,Female,35-44,North,Organic,Clothing,1,57.09,50.78,1,31
+212,1784,2025-05-20,Female,45-54,South,Paid Search,Home & Living,1,124.69,123.25,2,32
+213,1148,2025-02-21,Female,18-24,North,Paid Search,Clothing,1,40.31,40.58,1,81
+214,1187,2025-04-23,Male,55+,South,Organic,Sports,1,103.83,103.56,5,115
+215,1652,2025-04-17,Female,35-44,North,Paid Search,Home & Living,1,140.44,139.42,5,156
+216,1130,2025-01-28,Male,25-34,North,Social,Electronics,1,1277.91,1280.66,8,147
+217,1451,2025-04-29,Male,45-54,North,Organic,Electronics,1,1160.09,1219.42,9,138
+218,1515,2025-03-04,Female,25-34,North,Organic,Home & Living,1,171.81,170.18,2,80
+219,1490,2025-01-11,Female,45-54,South,Paid Search,Home & Living,1,125.55,121.95,4,104
+220,1475,2025-07-09,Female,18-24,South,Organic,Clothing,1,33.08,32.61,3,40
+221,1262,2025-05-09,Female,35-44,Central,Organic,Sports,1,79.2,81.49,4,181
+222,1537,2025-06-25,Female,35-44,North,Paid Search,Clothing,1,44.31,47.43,3,106
+223,1458,2025-05-16,Male,18-24,North,Social,Clothing,1,36.04,34.9,7,136
+224,1535,2025-03-13,Male,25-34,North,Social,Sports,1,82.16,82.57,1,88
+225,1777,2025-04-13,Male,18-24,North,Paid Search,Clothing,1,42.3,43.02,1,91
+226,1740,2025-05-16,Male,25-34,South,Social,Beauty,1,22.03,20.94,2,76
+227,1780,2025-07-12,Female,25-34,North,Organic,Clothing,1,47.25,47.3,1,51
+228,1636,2025-02-20,Male,35-44,North,Paid Search,Electronics,3,1476.73,4105.52,22,298
+229,1683,2025-06-24,Female,25-34,North,Organic,Sports,1,71.19,64.9,1,82
+230,1745,2025-07-04,Female,25-34,North,Organic,Clothing,1,47.64,48.51,1,46
+231,1294,2025-05-15,Female,35-44,Central,Social,Beauty,1,32.97,32.33,1,113
+232,1914,2025-07-06,Female,18-24,South,Paid Search,Clothing,2,42.82,86.51,3,99
+233,1434,2025-03-21,Female,45-54,North,Organic,Clothing,1,50.43,50.38,2,102
+234,1274,2025-07-10,Female,45-54,North,Email,Electronics,1,1135.73,1080.28,8,182
+235,1587,2025-05-21,Male,35-44,North,Organic,Beauty,1,30.08,30.02,4,101
+236,1307,2025-01-09,Female,35-44,North,Organic,Clothing,1,31.7,29.74,1,80
+237,1725,2025-07-01,Male,45-54,North,Organic,Sports,1,100.35,107.33,2,104
+238,1942,2025-04-07,Male,25-34,South,Social,Clothing,1,49.36,46.01,3,68
+239,1996,2025-04-03,Female,18-24,South,Social,Sports,2,65.07,128.87,1,72
+240,1375,2025-04-24,Male,25-34,Central,Organic,Electronics,2,1105.14,2095.09,10,164
+241,1157,2025-01-30,Female,45-54,Central,Paid Search,Beauty,2,38.62,79.45,3,61
+242,1813,2025-04-04,Female,18-24,Central,Organic,Beauty,1,28.57,28.1,3,160
+243,1203,2025-06-16,Female,35-44,Central,Social,Beauty,1,30.04,29.26,5,68
+244,1988,2025-01-04,Male,55+,South,Organic,Sports,1,112.14,116.92,3,51
+245,1660,2025-02-24,Male,45-54,South,Organic,Sports,1,101.73,101.88,4,139
+246,1074,2025-01-01,Female,25-34,North,Email,Home & Living,1,157.39,161.45,3,111
+247,1379,2025-03-25,Male,18-24,Central,Organic,Electronics,1,1414.42,1345.02,10,129
+248,1740,2025-05-26,Female,45-54,Central,Organic,Electronics,1,1462.34,1359.63,12,198
+249,1303,2025-06-09,Female,35-44,South,Paid Search,Sports,1,87.67,88.14,1,114
+250,1061,2025-07-09,Female,18-24,South,Email,Home & Living,1,147.76,145.4,3,89
+251,1569,2025-05-02,Male,18-24,Central,Organic,Sports,1,83.85,86.47,6,198
+252,1785,2025-02-20,Male,45-54,North,Organic,Clothing,1,57.6,57.37,3,38
+253,1107,2025-07-04,Female,35-44,South,Organic,Clothing,1,50.32,50.84,5,131
+254,1186,2025-06-05,Male,45-54,North,Paid Search,Electronics,1,899.92,826.87,6,155
+255,1986,2025-04-25,Male,45-54,North,Organic,Beauty,1,36.53,39.98,2,107
+256,1228,2025-05-20,Female,35-44,North,Paid Search,Clothing,1,44.48,44.11,2,74
+257,1047,2025-07-04,Female,25-34,South,Email,Clothing,1,33.36,34.52,1,61
+258,1830,2025-05-23,Female,25-34,North,Organic,Home & Living,1,154.47,148.02,1,83
+259,1267,2025-03-15,Female,25-34,North,Organic,Electronics,1,1140.36,1157.92,7,154
+260,1726,2025-05-23,Male,25-34,South,Organic,Home & Living,1,184.0,172.01,4,118
+261,1801,2025-01-09,Female,35-44,North,Organic,Clothing,1,37.01,37.84,4,131
+262,1253,2025-03-19,Other,35-44,Central,Social,Beauty,2,35.88,70.48,3,59
+263,1956,2025-03-23,Male,45-54,Central,Organic,Electronics,1,1241.54,1243.35,10,153
+264,1869,2025-02-03,Female,25-34,North,Organic,Home & Living,3,109.91,341.25,4,72
+265,1086,2025-01-05,Female,35-44,South,Paid Search,Electronics,1,1539.73,1444.84,12,168
+266,1180,2025-01-27,Female,35-44,North,Organic,Electronics,1,1209.08,1167.7,8,170
+267,1024,2025-05-11,Female,35-44,Central,Paid Search,Clothing,3,39.35,120.76,3,93
+268,1957,2025-06-10,Female,35-44,Central,Organic,Home & Living,1,147.25,162.69,2,158
+269,1387,2025-07-17,Male,25-34,South,Social,Beauty,1,36.44,36.19,3,96
+270,1221,2025-03-11,Male,25-34,South,Email,Electronics,1,1059.53,1090.85,7,132
+271,1989,2025-04-30,Female,18-24,North,Paid Search,Home & Living,1,122.34,121.69,4,103
+272,1396,2025-07-07,Female,25-34,North,Email,Beauty,2,23.32,51.18,1,51
+273,1937,2025-02-03,Female,25-34,South,Organic,Beauty,1,26.36,24.06,1,68
+274,1510,2025-05-24,Female,35-44,Central,Organic,Electronics,1,1401.63,1408.27,11,204
+275,1560,2025-05-31,Female,55+,South,Paid Search,Home & Living,1,147.45,135.46,3,93
+276,1845,2025-01-18,Female,35-44,South,Paid Search,Clothing,1,37.64,32.92,1,46
+277,1439,2025-06-22,Female,35-44,South,Organic,Clothing,1,35.99,36.52,4,72
+278,1174,2025-06-12,Female,25-34,Central,Organic,Sports,1,80.97,81.53,2,66
+279,1903,2025-01-07,Female,35-44,North,Organic,Clothing,1,56.88,56.07,2,82
+280,1310,2025-01-19,Female,18-24,South,Organic,Home & Living,1,135.87,135.15,5,146
+281,1983,2025-01-10,Female,25-34,Central,Organic,Home & Living,1,193.93,223.97,6,80
+282,1273,2025-03-08,Male,25-34,North,Social,Sports,1,89.2,88.05,5,100
+283,1034,2025-04-12,Male,25-34,South,Organic,Home & Living,1,121.12,124.21,2,84
+284,1216,2025-04-17,Male,18-24,South,Organic,Electronics,1,1481.62,1433.52,12,125
+285,1720,2025-02-23,Female,18-24,Central,Paid Search,Clothing,1,43.93,44.58,1,45
+286,1671,2025-07-02,Male,25-34,North,Paid Search,Home & Living,1,168.87,166.86,2,60
+287,1407,2025-03-15,Male,55+,North,Social,Electronics,2,1548.27,3032.99,15,186
+288,1518,2025-01-10,Female,25-34,South,Paid Search,Clothing,1,32.85,35.84,5,116
+289,1268,2025-03-02,Male,25-34,South,Organic,Electronics,3,909.62,2889.48,16,215
+290,1637,2025-04-17,Female,25-34,North,Social,Electronics,1,1358.73,1368.02,9,133
+291,1474,2025-03-23,Male,35-44,North,Paid Search,Clothing,1,39.11,34.6,1,83
+292,1879,2025-02-24,Male,25-34,South,Organic,Electronics,1,972.7,955.14,8,192
+293,1324,2025-01-27,Female,25-34,North,Paid Search,Home & Living,3,108.54,369.64,3,139
+294,1355,2025-06-13,Male,25-34,Central,Email,Beauty,1,21.39,21.15,1,12
+295,1089,2025-07-19,Male,18-24,South,Organic,Sports,2,104.82,221.21,4,117
+296,1041,2025-03-07,Female,18-24,North,Organic,Clothing,2,35.13,75.32,1,65
+297,1364,2025-03-18,Female,25-34,South,Organic,Clothing,1,44.13,44.61,1,75
+298,1670,2025-05-04,Male,18-24,North,Organic,Electronics,1,1276.25,1222.53,5,98
+299,1201,2025-05-24,Female,18-24,North,Organic,Home & Living,1,143.55,126.07,1,74
+300,1365,2025-03-20,Male,25-34,South,Paid Search,Sports,1,64.46,66.67,3,95
+301,1793,2025-06-30,Male,45-54,Central,Organic,Electronics,1,1404.12,1346.92,6,103
+302,1981,2025-04-23,Female,35-44,South,Email,Sports,1,63.57,64.13,1,43
+303,1843,2025-04-01,Female,25-34,Central,Social,Electronics,1,1388.56,1301.79,9,137
+304,1287,2025-05-10,Female,25-34,North,Paid Search,Home & Living,1,185.4,182.94,2,87
+305,1602,2025-07-10,Female,55+,North,Social,Beauty,1,28.79,28.84,5,128
+306,1480,2025-06-08,Female,25-34,North,Organic,Beauty,1,30.64,31.05,5,136
+307,1636,2025-01-09,Female,18-24,North,Organic,Beauty,1,29.59,27.94,1,55
+308,1500,2025-03-08,Male,35-44,North,Paid Search,Sports,1,84.02,89.05,3,99
+309,1637,2025-04-05,Female,18-24,North,Social,Clothing,1,55.46,53.81,3,119
+310,1051,2025-03-04,Male,25-34,Central,Social,Sports,1,111.27,101.96,2,115
+311,1915,2025-05-21,Male,25-34,South,Organic,Electronics,1,1081.79,1075.89,6,118
+312,1102,2025-06-15,Male,45-54,South,Email,Sports,1,96.21,96.38,3,83
+313,1360,2025-05-27,Male,25-34,South,Organic,Home & Living,1,188.42,189.93,3,96
+314,1423,2025-07-17,Female,35-44,North,Social,Beauty,1,38.32,40.93,2,46
+315,1698,2025-02-24,Female,55+,North,Email,Home & Living,1,150.81,149.02,3,84
+316,1204,2025-06-24,Female,18-24,South,Organic,Home & Living,2,145.75,289.76,2,102
+317,1013,2025-06-03,Male,25-34,Central,Social,Home & Living,1,130.08,122.91,1,89
+318,1939,2025-03-14,Male,25-34,North,Organic,Sports,1,114.78,119.49,3,82
+319,1615,2025-05-27,Male,25-34,South,Organic,Electronics,1,942.83,951.51,8,147
+320,1628,2025-01-21,Male,25-34,South,Paid Search,Electronics,1,1257.48,1231.07,7,105
+321,1469,2025-06-07,Female,45-54,Central,Paid Search,Clothing,1,39.13,35.4,4,121
+322,1465,2025-04-17,Female,35-44,North,Email,Clothing,1,39.03,41.85,1,68
+323,1303,2025-02-28,Female,35-44,South,Paid Search,Beauty,1,28.29,26.55,1,62
+324,1604,2025-05-12,Male,25-34,Central,Organic,Electronics,1,1559.13,1513.04,10,149
+325,1426,2025-05-09,Female,45-54,South,Social,Sports,1,65.97,67.15,1,68
+326,1655,2025-02-11,Female,55+,South,Email,Clothing,1,47.12,44.3,1,57
+327,1109,2025-01-07,Female,45-54,South,Organic,Clothing,3,33.73,93.63,5,130
+328,1674,2025-03-28,Female,18-24,Central,Email,Beauty,1,23.78,21.26,1,58
+329,1564,2025-04-24,Male,35-44,North,Organic,Beauty,1,28.91,29.95,6,168
+330,1929,2025-06-25,Male,18-24,South,Social,Clothing,1,45.28,44.05,3,134
+331,1514,2025-07-05,Male,25-34,South,Organic,Home & Living,1,128.29,147.07,3,63
+332,1067,2025-04-16,Female,18-24,South,Organic,Beauty,1,26.7,25.37,3,92
+333,1245,2025-05-31,Male,35-44,North,Organic,Electronics,1,902.62,861.03,10,140
+334,1388,2025-03-29,Male,35-44,North,Paid Search,Sports,1,79.37,77.13,1,60
+335,1649,2025-05-30,Male,18-24,South,Organic,Sports,1,115.19,116.59,1,130
+336,1307,2025-02-10,Male,25-34,South,Organic,Beauty,1,38.0,37.11,1,61
+337,1924,2025-03-16,Female,25-34,South,Paid Search,Clothing,1,40.54,41.78,2,91
+338,1351,2025-05-07,Female,25-34,South,Email,Home & Living,1,156.38,148.73,1,86
+339,1798,2025-01-04,Male,18-24,Central,Organic,Electronics,1,1494.91,1391.64,10,130
+340,1065,2025-05-25,Male,25-34,South,Organic,Electronics,1,844.45,768.53,9,124
+341,1459,2025-06-17,Female,35-44,South,Organic,Clothing,1,53.39,47.45,2,44
+342,1346,2025-03-21,Male,18-24,Central,Organic,Clothing,1,57.11,55.63,2,53
+343,1324,2025-03-31,Male,18-24,South,Social,Sports,1,67.93,66.91,1,10
+344,1932,2025-06-20,Male,25-34,North,Social,Sports,1,71.72,69.45,4,116
+345,1666,2025-06-05,Male,55+,Central,Paid Search,Sports,1,114.88,122.02,1,132
+346,1598,2025-02-27,Female,35-44,South,Organic,Clothing,1,46.01,48.84,5,114
+347,1032,2025-03-06,Female,35-44,North,Social,Clothing,1,31.88,31.35,5,68
+348,1067,2025-05-16,Male,25-34,North,Paid Search,Clothing,3,38.46,105.02,3,71
+349,1186,2025-04-23,Male,35-44,North,Social,Sports,1,87.3,84.82,2,66
+350,1191,2025-02-02,Female,18-24,North,Paid Search,Electronics,1,1338.89,1298.74,11,139
+351,1212,2025-03-03,Female,35-44,North,Social,Beauty,1,34.2,33.07,4,126
+352,1599,2025-06-29,Female,45-54,Central,Paid Search,Home & Living,1,194.59,187.8,2,104
+353,1427,2025-05-18,Female,35-44,South,Organic,Clothing,1,39.26,37.98,1,35
+354,1350,2025-07-17,Male,45-54,Central,Email,Sports,1,92.06,90.28,1,92
+355,1107,2025-06-03,Male,35-44,North,Paid Search,Clothing,2,45.9,88.88,3,136
+356,1239,2025-07-08,Female,18-24,North,Paid Search,Beauty,3,28.3,85.79,3,147
+357,1215,2025-02-13,Male,45-54,South,Organic,Sports,1,72.13,73.43,1,156
+358,1176,2025-06-04,Female,18-24,North,Paid Search,Clothing,1,57.89,55.26,2,53
+359,1564,2025-01-05,Female,35-44,South,Paid Search,Clothing,2,54.54,116.01,1,155
+360,1329,2025-05-15,Female,18-24,South,Organic,Home & Living,1,149.85,142.51,1,59
+361,1560,2025-04-04,Male,18-24,South,Organic,Sports,1,95.58,87.84,3,72
+362,1880,2025-03-11,Female,25-34,North,Paid Search,Clothing,1,37.64,38.35,1,80
+363,1625,2025-06-22,Male,25-34,South,Social,Beauty,1,30.79,29.53,2,63
+364,1449,2025-06-20,Female,25-34,North,Paid Search,Home & Living,1,167.55,170.24,1,82
+365,1606,2025-01-05,Female,35-44,South,Organic,Beauty,1,30.27,26.63,2,40
+366,1446,2025-05-02,Male,18-24,South,Paid Search,Electronics,1,1553.01,1661.13,11,163
+367,1536,2025-03-15,Female,18-24,North,Organic,Beauty,1,32.0,33.08,1,109
+368,1643,2025-03-25,Female,35-44,North,Organic,Sports,1,83.03,76.8,2,78
+369,1178,2025-06-16,Male,25-34,North,Organic,Electronics,1,1395.95,1292.73,9,154
+370,1394,2025-03-03,Male,35-44,South,Organic,Electronics,1,962.73,1043.23,6,134
+371,1144,2025-07-08,Male,35-44,North,Organic,Sports,1,83.76,80.68,1,105
+372,1875,2025-02-05,Male,45-54,Central,Organic,Electronics,1,1089.81,1044.36,10,110
+373,1961,2025-05-13,Male,35-44,North,Organic,Sports,2,86.32,153.08,2,98
+374,1197,2025-05-15,Female,25-34,South,Organic,Home & Living,2,175.36,344.57,4,92
+375,1968,2025-02-20,Male,35-44,South,Paid Search,Electronics,1,1188.6,1175.07,10,165
+376,1836,2025-03-06,Male,25-34,South,Organic,Sports,1,105.88,109.66,8,172
+377,1083,2025-06-16,Female,25-34,South,Organic,Clothing,1,47.07,43.77,1,34
+378,1668,2025-06-02,Male,45-54,North,Social,Home & Living,1,135.79,125.46,3,60
+379,1084,2025-03-07,Female,25-34,North,Organic,Clothing,3,53.37,163.72,2,22
+380,1456,2025-04-17,Male,45-54,South,Paid Search,Home & Living,2,126.45,265.62,3,74
+381,1475,2025-01-13,Male,45-54,North,Organic,Electronics,1,1001.56,922.88,6,160
+382,1252,2025-02-11,Female,45-54,Central,Organic,Clothing,1,45.12,47.56,1,66
+383,1886,2025-04-08,Female,45-54,North,Paid Search,Sports,1,77.09,77.23,2,40
+384,1071,2025-01-18,Female,25-34,North,Paid Search,Clothing,1,31.75,33.48,1,55
+385,1222,2025-06-18,Female,25-34,North,Social,Home & Living,1,163.35,162.77,4,55
+386,1275,2025-05-24,Female,35-44,South,Paid Search,Clothing,1,45.3,39.59,2,46
+387,1794,2025-07-08,Male,25-34,North,Email,Sports,1,87.06,86.4,3,102
+388,1775,2025-05-19,Male,35-44,Central,Organic,Electronics,1,1536.22,1617.65,10,125
+389,1245,2025-07-08,Female,35-44,North,Organic,Sports,1,93.84,89.65,2,113
+390,1340,2025-04-21,Female,35-44,South,Organic,Home & Living,1,182.71,179.16,3,88
+391,1572,2025-05-01,Other,25-34,North,Organic,Clothing,1,35.27,34.95,1,73
+392,1923,2025-07-15,Male,18-24,South,Paid Search,Electronics,1,1249.83,1068.63,7,122
+393,1470,2025-05-09,Male,25-34,South,Paid Search,Electronics,1,1464.95,1587.37,9,173
+394,1453,2025-01-07,Female,18-24,North,Organic,Home & Living,1,157.48,150.38,1,93
+395,1770,2025-05-25,Male,45-54,South,Email,Electronics,3,1356.97,4173.85,21,280
+396,1964,2025-07-01,Female,25-34,South,Social,Beauty,1,27.7,27.58,4,117
+397,1968,2025-06-09,Female,18-24,South,Organic,Clothing,1,34.0,36.13,1,64
+398,1006,2025-04-27,Male,18-24,South,Organic,Electronics,1,1169.69,1193.44,10,176
+399,1187,2025-05-15,Female,35-44,North,Organic,Home & Living,1,140.5,138.85,4,90
+400,1003,2025-07-18,Female,35-44,Central,Organic,Beauty,2,36.61,69.94,1,70
+401,1742,2025-01-19,Male,25-34,North,Organic,Electronics,1,1015.68,1056.19,6,112
+402,1644,2025-05-14,Female,18-24,North,Paid Search,Clothing,2,57.6,104.41,6,106
+403,1906,2025-02-26,Female,25-34,South,Organic,Electronics,1,1529.86,1579.27,13,169
+404,1124,2025-05-09,Female,25-34,North,Organic,Beauty,2,25.46,48.12,2,94
+405,1014,2025-05-02,Male,35-44,South,Email,Beauty,1,27.26,28.97,3,129
+406,1959,2025-01-31,Female,35-44,South,Paid Search,Home & Living,2,185.6,374.19,3,125
+407,1993,2025-02-11,Male,25-34,South,Email,Sports,1,115.2,118.91,3,52
+408,1524,2025-05-05,Male,25-34,South,Organic,Sports,1,86.95,87.3,1,109
+409,1629,2025-01-26,Female,55+,North,Organic,Home & Living,1,133.89,122.16,1,60
+410,1239,2025-02-23,Male,25-34,North,Paid Search,Sports,2,91.41,174.95,1,88
+411,1774,2025-06-17,Male,35-44,Central,Organic,Electronics,1,1335.19,1380.08,9,123
+412,1359,2025-03-07,Female,18-24,North,Organic,Clothing,1,38.88,39.21,1,74
+413,1517,2025-04-08,Female,25-34,North,Paid Search,Clothing,2,51.38,108.84,2,89
+414,1951,2025-07-08,Female,18-24,North,Paid Search,Electronics,1,877.19,894.88,5,65
+415,1319,2025-02-15,Female,25-34,South,Organic,Home & Living,1,109.44,104.15,1,88
+416,1230,2025-03-19,Male,55+,Central,Organic,Sports,1,83.86,80.52,4,140
+417,1945,2025-05-02,Male,25-34,North,Organic,Electronics,1,1094.5,1100.13,8,135
+418,1029,2025-06-01,Male,18-24,South,Organic,Electronics,2,1067.26,1887.54,12,221
+419,1533,2025-06-30,Female,18-24,North,Organic,Home & Living,1,149.19,161.67,4,94
+420,1920,2025-07-03,Female,25-34,North,Organic,Sports,1,80.32,82.09,3,115
+421,1155,2025-06-05,Female,18-24,South,Organic,Clothing,3,36.69,116.83,5,43
+422,1629,2025-02-15,Female,18-24,South,Email,Home & Living,1,132.85,122.35,2,153
+423,1851,2025-01-05,Male,35-44,South,Paid Search,Electronics,1,1541.93,1637.88,10,205
+424,1934,2025-03-18,Female,25-34,North,Social,Clothing,1,42.6,47.35,1,61
+425,1962,2025-01-29,Male,25-34,South,Organic,Sports,1,87.01,81.27,2,21
+426,1900,2025-05-23,Female,45-54,South,Organic,Sports,1,94.13,97.76,4,109
+427,1704,2025-05-13,Male,18-24,Central,Organic,Electronics,2,1548.01,3096.18,21,227
+428,1398,2025-01-09,Female,55+,South,Organic,Sports,1,76.05,70.17,4,113
+429,1345,2025-06-17,Male,25-34,South,Organic,Beauty,1,33.26,34.08,1,82
+430,1194,2025-02-19,Male,45-54,Central,Social,Sports,1,101.66,105.9,4,72
+431,1167,2025-03-28,Male,35-44,Central,Paid Search,Clothing,1,47.9,46.46,1,104
+432,1376,2025-05-14,Female,45-54,South,Paid Search,Home & Living,2,112.97,239.12,5,134
+433,1488,2025-03-27,Female,55+,South,Organic,Home & Living,2,165.92,304.18,3,119
+434,1750,2025-03-30,Male,25-34,Central,Email,Beauty,1,22.15,20.5,3,90
+435,1361,2025-01-14,Male,55+,South,Organic,Electronics,1,1269.22,1277.89,7,88
+436,1481,2025-03-22,Female,25-34,North,Organic,Electronics,1,1372.5,1374.24,11,199
+437,1243,2025-06-02,Male,25-34,North,Organic,Electronics,1,991.9,956.36,5,102
+438,1580,2025-07-03,Female,25-34,Central,Social,Beauty,1,36.15,37.61,1,28
+439,1606,2025-03-24,Female,35-44,South,Email,Clothing,1,32.32,33.18,1,111
+440,1588,2025-03-26,Male,18-24,South,Organic,Beauty,1,36.19,37.74,1,133
+441,1170,2025-05-21,Male,35-44,North,Social,Sports,1,87.86,87.32,3,89
+442,1512,2025-07-08,Other,35-44,Central,Social,Electronics,1,996.66,1026.69,10,225
+443,1405,2025-02-23,Male,35-44,North,Organic,Beauty,1,23.41,22.89,6,123
+444,1573,2025-03-30,Male,45-54,South,Organic,Clothing,1,57.24,63.12,2,69
+445,1206,2025-06-09,Female,25-34,South,Organic,Beauty,1,22.31,21.4,4,81
+446,1153,2025-05-02,Female,25-34,South,Email,Clothing,1,36.88,40.76,3,139
+447,1785,2025-01-23,Other,25-34,South,Organic,Beauty,3,27.26,81.93,3,67
+448,1047,2025-05-06,Female,25-34,South,Social,Beauty,1,32.16,29.95,2,102
+449,1648,2025-02-07,Male,18-24,Central,Organic,Sports,1,92.42,98.74,3,73
+450,1000,2025-04-13,Male,25-34,North,Social,Beauty,1,23.26,23.41,3,76
+451,1746,2025-04-16,Female,25-34,Central,Organic,Home & Living,1,131.08,136.65,2,111
+452,1904,2025-06-25,Female,55+,South,Paid Search,Home & Living,3,126.49,402.68,4,89
+453,1767,2025-04-03,Male,35-44,South,Social,Sports,1,74.53,75.79,2,68
+454,1406,2025-02-25,Female,25-34,North,Social,Home & Living,1,142.0,137.8,4,134
+455,1106,2025-02-16,Male,35-44,South,Social,Electronics,2,1346.9,2825.22,16,268
+456,1172,2025-06-24,Female,18-24,North,Organic,Sports,1,74.74,74.75,2,99
+457,1505,2025-02-04,Male,25-34,Central,Paid Search,Beauty,1,27.6,28.55,5,90
+458,1129,2025-03-27,Male,35-44,South,Organic,Beauty,1,28.04,25.02,4,85
+459,1397,2025-02-07,Male,25-34,South,Organic,Electronics,1,1543.05,1577.53,13,192
+460,1293,2025-06-04,Male,25-34,South,Paid Search,Beauty,1,38.18,36.96,2,90
+461,1551,2025-04-05,Male,55+,North,Organic,Clothing,1,53.1,57.49,3,60
+462,1446,2025-03-12,Female,45-54,North,Paid Search,Home & Living,1,126.75,130.7,4,122
+463,1849,2025-03-14,Female,35-44,South,Email,Clothing,2,33.34,67.47,5,113
+464,1015,2025-06-20,Female,35-44,Central,Organic,Home & Living,1,133.52,136.77,1,19
+465,1638,2025-04-21,Female,35-44,North,Paid Search,Sports,1,77.41,73.54,1,42
+466,1884,2025-05-24,Male,25-34,South,Organic,Electronics,1,1204.27,1302.01,11,155
+467,1348,2025-06-29,Male,25-34,Central,Organic,Sports,1,105.0,115.45,2,78
+468,1202,2025-06-30,Female,18-24,South,Organic,Clothing,1,54.67,55.75,1,127
+469,1133,2025-03-07,Male,25-34,South,Email,Sports,2,108.62,234.52,1,77
+470,1770,2025-07-10,Female,35-44,North,Social,Beauty,1,27.47,26.69,1,45
+471,1525,2025-01-05,Male,25-34,North,Email,Home & Living,1,166.85,160.2,1,77
+472,1507,2025-03-17,Female,55+,South,Email,Beauty,1,26.63,26.69,5,99
+473,1065,2025-06-29,Male,45-54,South,Organic,Sports,1,66.29,67.73,2,90
+474,1479,2025-02-24,Female,35-44,South,Organic,Clothing,3,50.44,148.35,3,107
+475,1862,2025-02-24,Female,35-44,South,Paid Search,Clothing,1,31.77,32.62,3,126
+476,1458,2025-03-02,Other,45-54,South,Organic,Beauty,2,28.37,57.6,4,99
+477,1341,2025-05-03,Male,18-24,South,Organic,Sports,1,80.79,76.75,4,149
+478,1706,2025-03-29,Female,45-54,Central,Organic,Beauty,1,33.48,34.35,4,127
+479,1625,2025-05-26,Female,18-24,Central,Paid Search,Beauty,1,34.79,36.29,1,49
+480,1158,2025-06-28,Female,45-54,Central,Paid Search,Clothing,1,39.71,40.05,2,146
+481,1160,2025-05-15,Female,25-34,North,Organic,Beauty,1,35.61,37.66,3,100
+482,1253,2025-02-10,Female,45-54,Central,Organic,Clothing,1,39.44,37.04,1,45
+483,1983,2025-07-06,Male,55+,North,Paid Search,Home & Living,1,145.17,148.57,3,140
+484,1896,2025-02-22,Female,18-24,South,Paid Search,Electronics,1,1363.45,1283.67,10,222
+485,1939,2025-01-30,Female,25-34,Central,Organic,Clothing,1,50.21,47.41,3,89
+486,1526,2025-01-18,Female,55+,Central,Social,Clothing,1,58.16,56.32,1,55
+487,1548,2025-04-23,Male,25-34,North,Organic,Clothing,3,37.58,107.43,4,95
+488,1154,2025-01-23,Male,45-54,North,Organic,Beauty,1,32.92,32.02,2,101
+489,1485,2025-01-28,Female,35-44,North,Social,Clothing,1,47.96,47.45,3,128
+490,1431,2025-03-02,Female,25-34,Central,Paid Search,Clothing,1,56.21,58.56,3,107
+491,1026,2025-02-26,Male,25-34,North,Organic,Electronics,1,952.58,937.28,9,153
+492,1011,2025-05-01,Female,25-34,South,Paid Search,Clothing,1,51.8,47.69,4,145
+493,1066,2025-06-13,Male,35-44,South,Paid Search,Electronics,1,1249.15,1320.36,11,161
+494,1541,2025-06-02,Male,25-34,South,Social,Electronics,1,1037.76,994.32,10,191
+495,1095,2025-02-22,Male,25-34,South,Social,Beauty,3,29.54,88.36,3,81
+496,1214,2025-02-19,Male,25-34,North,Paid Search,Beauty,1,27.01,27.61,2,93
+497,1193,2025-07-13,Female,35-44,South,Organic,Home & Living,1,157.14,158.71,4,97
+498,1646,2025-01-02,Male,45-54,South,Organic,Clothing,1,55.5,58.54,3,88
+499,1289,2025-06-25,Female,55+,North,Organic,Clothing,1,46.87,47.99,2,69
+500,1543,2025-02-09,Other,25-34,South,Organic,Sports,1,97.11,92.93,3,130
+501,1884,2025-07-09,Female,45-54,North,Paid Search,Home & Living,1,151.69,168.21,3,68
+502,1038,2025-03-10,Female,35-44,South,Paid Search,Home & Living,1,109.6,110.67,1,48
+503,1863,2025-03-30,Male,35-44,South,Organic,Electronics,1,1007.66,1000.23,9,214
+504,1938,2025-05-22,Female,55+,North,Organic,Clothing,1,44.78,46.94,2,109
+505,1938,2025-04-28,Female,25-34,South,Organic,Clothing,1,39.88,40.37,5,38
+506,1205,2025-03-05,Male,18-24,South,Organic,Clothing,1,36.41,37.13,1,53
+507,1898,2025-04-21,Female,45-54,South,Social,Home & Living,1,150.37,169.11,2,26
+508,1941,2025-05-27,Female,25-34,Central,Organic,Home & Living,2,134.05,264.42,3,61
+509,1927,2025-01-09,Female,45-54,South,Paid Search,Home & Living,2,128.23,252.38,5,16
+510,1554,2025-01-03,Female,45-54,North,Email,Beauty,1,29.35,29.52,3,86
+511,1483,2025-04-02,Female,18-24,North,Organic,Beauty,1,23.4,24.65,3,56
+512,1336,2025-01-27,Male,45-54,North,Organic,Sports,1,113.1,104.58,1,72
+513,1495,2025-05-13,Female,25-34,South,Organic,Sports,1,109.86,99.06,1,21
+514,1770,2025-02-12,Female,25-34,South,Paid Search,Electronics,1,1349.49,1309.87,10,162
+515,1248,2025-03-28,Male,35-44,South,Paid Search,Electronics,1,916.47,841.6,4,88
+516,1073,2025-02-09,Male,45-54,South,Organic,Electronics,1,1398.63,1368.92,9,195
+517,1372,2025-04-20,Male,18-24,North,Paid Search,Beauty,1,35.54,36.44,3,132
+518,1830,2025-01-24,Female,25-34,North,Social,Beauty,1,34.82,33.27,1,94
+519,1878,2025-01-05,Other,35-44,North,Organic,Clothing,3,34.58,96.33,5,100
+520,1807,2025-01-11,Male,35-44,North,Organic,Sports,1,97.77,98.11,4,160
+521,1785,2025-07-10,Female,35-44,North,Social,Electronics,1,1440.71,1502.85,8,93
+522,1834,2025-01-29,Male,18-24,Central,Paid Search,Sports,1,94.18,86.2,1,28
+523,1870,2025-05-22,Female,25-34,North,Social,Clothing,1,48.95,50.96,1,67
+524,1701,2025-01-14,Female,25-34,North,Paid Search,Clothing,1,43.88,45.67,1,138
+525,1137,2025-01-22,Female,45-54,North,Social,Home & Living,1,152.58,159.86,4,94
+526,1947,2025-04-12,Male,25-34,North,Organic,Electronics,3,864.75,2752.31,16,215
+527,1456,2025-04-03,Male,25-34,South,Social,Electronics,1,1300.05,1443.19,10,117
+528,1813,2025-07-10,Male,55+,South,Email,Electronics,1,898.64,882.64,4,128
+529,1822,2025-07-08,Male,18-24,South,Paid Search,Sports,1,86.49,86.96,4,129
+530,1941,2025-06-05,Female,55+,Central,Organic,Home & Living,1,131.34,128.6,2,104
+531,1842,2025-05-01,Female,35-44,North,Organic,Clothing,1,46.23,46.23,2,61
+532,1443,2025-04-01,Other,45-54,South,Organic,Home & Living,2,117.01,251.95,3,69
+533,1352,2025-03-13,Other,25-34,North,Organic,Beauty,2,33.45,62.4,1,31
+534,1995,2025-07-09,Female,18-24,North,Organic,Clothing,1,52.97,50.69,1,73
+535,1793,2025-05-01,Female,35-44,North,Paid Search,Clothing,1,35.91,38.38,4,68
+536,1410,2025-04-26,Female,45-54,North,Paid Search,Clothing,1,34.32,36.07,3,55
+537,1677,2025-02-16,Female,35-44,North,Organic,Clothing,1,35.43,34.79,4,87
+538,1789,2025-01-10,Male,18-24,North,Paid Search,Beauty,2,36.79,76.72,3,75
+539,1537,2025-07-09,Male,35-44,South,Organic,Electronics,1,1220.3,1241.12,9,134
+540,1981,2025-03-04,Male,35-44,North,Organic,Home & Living,1,147.05,158.08,1,84
+541,1452,2025-03-30,Female,35-44,North,Organic,Beauty,1,22.92,23.01,2,82
+542,1418,2025-01-23,Female,35-44,South,Paid Search,Clothing,1,49.04,51.55,2,71
+543,1449,2025-06-17,Male,45-54,North,Organic,Home & Living,3,183.12,621.93,8,145
+544,1994,2025-01-06,Female,35-44,North,Organic,Clothing,1,53.86,55.47,3,60
+545,1584,2025-06-16,Female,18-24,South,Organic,Sports,1,96.81,97.05,5,113
+546,1114,2025-01-29,Male,25-34,North,Social,Clothing,1,33.53,34.74,3,95
+547,1050,2025-06-27,Male,18-24,North,Organic,Sports,1,69.07,67.81,1,25
+548,1368,2025-05-26,Female,25-34,Central,Paid Search,Home & Living,1,109.44,122.5,3,120
+549,1913,2025-02-02,Female,25-34,North,Paid Search,Electronics,1,1025.39,1034.62,8,114
+550,1682,2025-04-24,Female,18-24,Central,Social,Home & Living,1,117.21,115.61,1,73
+551,1779,2025-03-04,Female,25-34,South,Email,Sports,1,77.04,73.82,2,115
+552,1514,2025-02-05,Female,18-24,North,Organic,Home & Living,1,139.66,147.32,2,108
+553,1209,2025-06-21,Female,45-54,Central,Organic,Beauty,1,37.97,39.62,5,111
+554,1887,2025-03-22,Female,55+,Central,Social,Beauty,1,31.99,31.19,1,59
+555,1997,2025-03-21,Female,18-24,North,Organic,Clothing,1,54.04,55.6,4,128
+556,1902,2025-02-03,Male,55+,South,Paid Search,Electronics,1,1351.45,1249.52,7,150
+557,1992,2025-03-18,Male,25-34,North,Paid Search,Beauty,1,23.03,23.24,1,51
+558,1901,2025-06-24,Male,25-34,Central,Paid Search,Clothing,1,51.37,52.53,4,76
+559,1849,2025-03-14,Female,18-24,North,Email,Beauty,1,25.95,28.17,3,28
+560,1812,2025-07-10,Female,25-34,Central,Email,Sports,3,97.51,281.26,5,115
+561,1894,2025-07-09,Female,45-54,North,Social,Clothing,1,40.71,38.1,3,88
+562,1853,2025-01-29,Male,35-44,South,Organic,Electronics,1,1558.32,1488.56,13,224
+563,1626,2025-02-05,Male,18-24,North,Social,Sports,1,77.23,72.07,3,101
+564,1678,2025-06-22,Male,18-24,Central,Organic,Electronics,1,1040.97,1110.55,8,180
+565,1434,2025-03-20,Male,25-34,Central,Organic,Sports,1,113.26,122.03,3,69
+566,1776,2025-01-01,Female,25-34,South,Social,Clothing,1,32.17,32.68,4,134
+567,1226,2025-02-24,Male,25-34,Central,Organic,Beauty,1,33.54,35.59,1,54
+568,1662,2025-04-30,Male,25-34,South,Organic,Electronics,1,1362.24,1371.36,8,163
+569,1267,2025-06-09,Female,45-54,South,Organic,Home & Living,1,180.27,179.42,3,46
+570,1115,2025-01-27,Male,45-54,South,Social,Clothing,1,57.81,56.85,1,77
+571,1599,2025-01-23,Female,25-34,North,Paid Search,Home & Living,1,192.8,189.81,3,30
+572,1829,2025-07-04,Female,45-54,Central,Paid Search,Clothing,1,33.26,30.69,1,62
+573,1753,2025-05-31,Male,25-34,South,Organic,Sports,1,107.38,108.8,3,103
+574,1359,2025-04-28,Female,25-34,South,Social,Beauty,2,32.63,65.14,4,84
+575,1328,2025-06-03,Female,25-34,South,Social,Clothing,1,48.98,50.8,2,48
+576,1844,2025-03-27,Female,35-44,North,Organic,Electronics,1,932.41,936.77,10,185
+577,1039,2025-06-01,Male,55+,North,Organic,Electronics,2,1308.13,2594.99,14,197
+578,1181,2025-03-16,Female,35-44,Central,Organic,Home & Living,1,193.42,185.0,5,95
+579,1489,2025-02-18,Female,25-34,South,Email,Home & Living,1,187.06,187.74,4,101
+580,1208,2025-05-26,Male,35-44,Central,Paid Search,Home & Living,1,144.52,149.86,1,149
+581,1902,2025-03-25,Male,18-24,Central,Email,Electronics,2,868.76,1638.2,15,245
+582,1272,2025-07-16,Other,45-54,South,Organic,Clothing,2,41.28,82.92,2,115
+583,1118,2025-03-11,Female,25-34,North,Social,Home & Living,1,179.38,181.47,2,93
+584,1381,2025-07-04,Male,25-34,South,Social,Clothing,1,50.44,48.63,1,75
+585,1945,2025-07-06,Female,35-44,Central,Paid Search,Sports,1,87.8,85.22,2,10
+586,1535,2025-02-18,Male,35-44,North,Email,Electronics,1,879.67,889.82,7,110
+587,1257,2025-06-09,Male,18-24,Central,Organic,Beauty,1,28.68,27.06,2,66
+588,1482,2025-03-28,Male,35-44,South,Organic,Clothing,1,44.16,44.94,2,24
+589,1508,2025-07-03,Male,25-34,North,Paid Search,Clothing,1,56.57,54.04,3,55
+590,1091,2025-04-01,Male,35-44,North,Social,Sports,1,97.62,102.81,2,21
+591,1978,2025-05-29,Male,45-54,South,Paid Search,Beauty,1,26.61,29.72,1,69
+592,1160,2025-04-04,Female,45-54,North,Organic,Sports,1,91.37,87.43,2,105
+593,1148,2025-02-15,Male,35-44,Central,Paid Search,Electronics,1,887.56,911.27,3,123
+594,1116,2025-02-09,Male,25-34,Central,Organic,Electronics,2,1540.25,2968.56,19,262
+595,1457,2025-03-27,Female,18-24,Central,Organic,Beauty,1,27.48,28.91,1,41
+596,1564,2025-06-01,Male,35-44,South,Paid Search,Home & Living,1,148.01,138.64,3,32
+597,1813,2025-05-02,Female,25-34,North,Social,Clothing,1,41.09,42.08,4,47
+598,1044,2025-05-18,Male,25-34,Central,Organic,Electronics,1,1331.41,1273.29,7,92
+599,1776,2025-02-26,Male,25-34,North,Organic,Electronics,2,1316.81,2606.36,18,213
+600,1997,2025-04-07,Male,18-24,South,Organic,Sports,1,101.63,96.39,2,75
+601,1773,2025-01-09,Male,35-44,North,Organic,Electronics,1,1033.06,1075.54,10,130
+602,1818,2025-06-13,Male,18-24,Central,Social,Electronics,1,1067.28,1022.62,7,140
+603,1233,2025-07-17,Male,35-44,North,Email,Electronics,1,930.18,955.85,6,113
+604,1374,2025-03-23,Male,25-34,North,Organic,Clothing,1,49.2,48.35,3,90
+605,1546,2025-01-03,Male,18-24,North,Social,Electronics,1,868.65,863.68,6,154
+606,1849,2025-02-03,Male,25-34,North,Social,Home & Living,1,158.79,159.96,2,45
+607,1948,2025-05-11,Male,18-24,South,Social,Electronics,1,1466.18,1410.33,9,163
+608,1914,2025-05-03,Male,25-34,North,Organic,Sports,1,111.1,112.27,3,90
+609,1196,2025-06-07,Female,35-44,South,Email,Clothing,2,43.62,93.92,5,100
+610,1024,2025-02-20,Female,18-24,South,Organic,Home & Living,1,146.34,140.64,1,97
+611,1394,2025-06-02,Male,45-54,Central,Organic,Sports,2,67.16,142.18,3,116
+612,1713,2025-05-18,Female,18-24,North,Organic,Home & Living,1,165.37,177.76,4,72
+613,1784,2025-03-06,Female,25-34,North,Organic,Home & Living,1,178.91,171.61,3,85
+614,1035,2025-04-20,Male,35-44,South,Organic,Electronics,1,1016.15,942.22,9,158
+615,1473,2025-01-30,Female,25-34,North,Organic,Clothing,1,42.88,43.52,2,72
+616,1222,2025-04-01,Female,18-24,North,Organic,Home & Living,1,180.5,175.56,3,108
+617,1863,2025-06-26,Male,25-34,Central,Social,Sports,1,110.36,120.68,4,108
+618,1788,2025-03-26,Male,25-34,South,Social,Beauty,1,25.38,25.42,2,135
+619,1529,2025-06-17,Female,45-54,South,Organic,Home & Living,1,154.55,148.35,2,34
+620,1187,2025-04-29,Female,25-34,North,Social,Beauty,1,24.46,23.06,3,86
+621,1401,2025-02-08,Male,45-54,South,Social,Clothing,1,34.25,36.12,1,43
+622,1256,2025-04-27,Male,45-54,North,Social,Electronics,1,1496.01,1453.28,9,168
+623,1653,2025-04-12,Male,25-34,North,Organic,Home & Living,1,178.85,179.24,2,31
+624,1135,2025-03-21,Female,45-54,South,Paid Search,Sports,1,104.04,109.01,5,120
+625,1961,2025-01-24,Female,25-34,North,Email,Clothing,1,32.82,32.02,1,51
+626,1818,2025-03-25,Male,55+,North,Paid Search,Beauty,1,36.19,36.1,3,68
+627,1590,2025-01-15,Male,18-24,North,Organic,Electronics,1,1155.39,1154.43,8,97
+628,1443,2025-01-20,Female,35-44,South,Paid Search,Home & Living,1,135.82,140.46,1,56
+629,1417,2025-03-25,Male,25-34,South,Paid Search,Electronics,1,1233.46,1269.9,9,183
+630,1291,2025-03-03,Male,25-34,South,Paid Search,Clothing,1,33.97,33.59,3,89
+631,1573,2025-07-05,Female,35-44,South,Organic,Beauty,1,34.62,34.73,3,109
+632,1128,2025-03-17,Female,35-44,North,Organic,Clothing,1,47.23,46.35,1,120
+633,1340,2025-06-01,Female,18-24,Central,Social,Home & Living,1,121.79,112.79,5,118
+634,1809,2025-04-17,Female,18-24,North,Social,Beauty,1,24.39,24.7,1,53
+635,1256,2025-05-21,Male,35-44,North,Organic,Sports,1,72.95,79.85,3,104
+636,1991,2025-02-22,Male,35-44,Central,Email,Electronics,1,881.04,842.11,8,124
+637,1723,2025-07-08,Female,55+,South,Organic,Clothing,2,47.37,91.08,1,55
+638,1565,2025-04-17,Male,35-44,North,Paid Search,Electronics,1,1445.05,1382.14,10,114
+639,1686,2025-06-16,Male,55+,North,Social,Sports,1,63.94,66.26,2,108
+640,1099,2025-03-15,Male,35-44,North,Social,Sports,1,65.65,67.12,1,58
+641,1038,2025-01-21,Male,25-34,North,Email,Home & Living,1,156.55,155.31,5,115
+642,1925,2025-05-15,Male,18-24,South,Organic,Sports,1,107.25,102.33,1,39
+643,1262,2025-01-02,Male,45-54,Central,Social,Home & Living,1,134.41,135.03,1,83
+644,1149,2025-04-06,Male,35-44,Central,Organic,Beauty,2,27.29,50.32,2,57
+645,1632,2025-02-08,Male,18-24,South,Social,Electronics,1,1269.37,1278.47,9,146
+646,1689,2025-05-06,Female,25-34,North,Social,Beauty,1,25.94,27.07,2,106
+647,1812,2025-07-15,Female,55+,Central,Paid Search,Clothing,2,32.22,60.41,3,114
+648,1329,2025-04-03,Female,25-34,Central,Organic,Beauty,2,34.23,63.22,1,69
+649,1119,2025-06-13,Female,25-34,Central,Social,Beauty,1,32.26,34.81,1,17
+650,1583,2025-04-12,Female,25-34,South,Organic,Beauty,2,31.45,60.98,2,170
+651,1218,2025-04-10,Male,25-34,South,Organic,Electronics,1,1374.01,1452.05,13,242
+652,1905,2025-07-06,Female,25-34,North,Social,Clothing,2,49.73,98.7,2,102
+653,1909,2025-06-27,Female,25-34,South,Organic,Clothing,1,37.06,36.76,4,77
+654,1813,2025-06-07,Female,18-24,North,Social,Clothing,1,41.02,41.92,2,77
+655,1122,2025-03-01,Male,35-44,North,Organic,Electronics,1,930.8,889.66,6,104
+656,1243,2025-04-20,Male,25-34,North,Organic,Sports,1,70.01,70.48,2,118
+657,1885,2025-02-14,Male,45-54,North,Social,Home & Living,1,165.86,162.69,3,98
+658,1586,2025-03-30,Male,45-54,Central,Paid Search,Electronics,1,1458.19,1361.92,10,136
+659,1517,2025-04-07,Female,25-34,South,Organic,Clothing,1,57.49,58.46,4,86
+660,1020,2025-06-16,Female,35-44,South,Social,Clothing,1,48.47,47.83,3,124
+661,1189,2025-06-29,Male,25-34,Central,Paid Search,Beauty,1,24.31,24.12,4,148
+662,1224,2025-03-24,Other,45-54,Central,Paid Search,Home & Living,1,114.51,107.58,1,116
+663,1914,2025-01-04,Female,25-34,North,Organic,Sports,1,106.89,115.4,2,103
+664,1614,2025-06-22,Male,35-44,North,Social,Clothing,1,47.13,49.19,1,62
+665,1855,2025-02-04,Male,35-44,Central,Social,Sports,2,96.39,202.07,4,10
+666,1465,2025-05-05,Male,25-34,Central,Social,Sports,1,105.2,103.59,2,89
+667,1098,2025-01-05,Male,18-24,South,Organic,Electronics,1,1346.36,1229.95,10,160
+668,1829,2025-03-21,Male,35-44,North,Social,Sports,1,108.06,118.61,1,74
+669,1362,2025-07-17,Male,35-44,North,Paid Search,Electronics,1,880.47,877.78,7,132
+670,1996,2025-01-21,Male,25-34,Central,Paid Search,Sports,1,103.37,99.5,4,60
+671,1082,2025-03-26,Male,35-44,North,Organic,Clothing,1,54.47,55.61,1,87
+672,1692,2025-03-03,Female,25-34,North,Social,Beauty,1,26.15,27.68,5,129
+673,1663,2025-07-01,Male,35-44,South,Social,Sports,1,97.58,97.47,2,100
+674,1055,2025-06-23,Female,25-34,North,Organic,Beauty,1,26.65,28.36,1,98
+675,1701,2025-02-17,Male,45-54,South,Organic,Sports,1,114.73,120.94,3,108
+676,1929,2025-01-17,Other,25-34,North,Social,Clothing,2,32.4,61.32,2,68
+677,1021,2025-05-06,Male,25-34,North,Organic,Electronics,1,1257.45,1215.09,8,138
+678,1579,2025-03-09,Male,18-24,North,Email,Clothing,1,36.0,37.72,4,103
+679,1184,2025-05-15,Female,18-24,South,Paid Search,Clothing,1,50.73,43.85,3,93
+680,1521,2025-01-07,Female,25-34,North,Paid Search,Home & Living,1,120.83,119.93,3,120
+681,1577,2025-01-27,Female,25-34,South,Organic,Clothing,1,37.86,35.15,3,109
+682,1263,2025-05-18,Male,45-54,North,Organic,Sports,1,89.7,87.56,2,142
+683,1224,2025-02-12,Male,18-24,South,Email,Beauty,2,37.47,73.81,5,176
+684,1634,2025-06-21,Female,25-34,North,Organic,Beauty,1,24.81,24.37,1,72
+685,1037,2025-01-12,Female,25-34,South,Social,Clothing,1,35.39,34.42,2,10
+686,1122,2025-02-13,Female,18-24,Central,Organic,Beauty,1,34.66,32.76,2,117
+687,1829,2025-07-19,Female,18-24,South,Organic,Sports,1,90.03,100.35,4,84
+688,1155,2025-03-28,Male,25-34,North,Organic,Clothing,1,56.12,61.36,1,46
+689,1905,2025-05-21,Female,25-34,North,Paid Search,Home & Living,1,118.2,111.33,1,58
+690,1300,2025-02-06,Male,25-34,North,Email,Sports,1,97.88,105.62,3,77
+691,1832,2025-05-02,Male,35-44,South,Organic,Electronics,1,1007.67,987.55,8,158
+692,1993,2025-05-26,Male,35-44,Central,Organic,Home & Living,1,119.11,119.88,5,63
+693,1066,2025-03-04,Female,18-24,South,Organic,Clothing,1,49.95,49.79,1,38
+694,1904,2025-06-15,Male,25-34,North,Paid Search,Electronics,1,1267.45,1225.64,10,170
+695,1644,2025-05-01,Male,55+,North,Organic,Clothing,1,51.88,54.43,6,139
+696,1873,2025-03-19,Female,25-34,North,Social,Electronics,1,1062.81,1069.5,7,149
+697,1393,2025-04-22,Male,35-44,South,Paid Search,Electronics,1,1162.54,1134.84,6,96
+698,1651,2025-04-26,Female,25-34,South,Paid Search,Clothing,1,42.45,39.68,2,51
+699,1593,2025-02-03,Male,35-44,South,Organic,Sports,1,116.14,110.95,3,75
+700,1569,2025-03-22,Female,35-44,North,Email,Home & Living,1,131.3,120.53,3,97
+701,1660,2025-03-10,Female,25-34,South,Organic,Sports,1,78.92,78.97,2,125
+702,1404,2025-03-22,Male,55+,South,Organic,Clothing,1,41.07,38.62,5,49
+703,1448,2025-06-02,Male,18-24,North,Paid Search,Electronics,1,1246.51,1229.96,7,123
+704,1130,2025-04-07,Male,18-24,South,Paid Search,Home & Living,1,127.71,136.46,1,30
+705,1068,2025-07-08,Male,35-44,South,Organic,Clothing,1,56.21,59.58,4,50
+706,1344,2025-02-28,Other,45-54,South,Organic,Electronics,1,1031.29,1029.63,4,129
+707,1761,2025-03-25,Male,18-24,South,Social,Beauty,2,37.12,73.93,2,96
+708,1319,2025-06-07,Female,25-34,North,Organic,Clothing,1,34.29,37.52,7,143
+709,1176,2025-04-20,Male,18-24,North,Social,Beauty,1,32.82,33.67,2,108
+710,1583,2025-04-20,Female,25-34,South,Paid Search,Home & Living,2,186.63,367.14,2,66
+711,1528,2025-01-11,Female,35-44,North,Organic,Clothing,1,36.06,33.49,2,67
+712,1840,2025-03-21,Female,25-34,South,Organic,Electronics,1,1537.2,1567.47,10,226
+713,1159,2025-02-24,Male,25-34,South,Organic,Sports,1,87.46,91.08,3,83
+714,1581,2025-07-19,Male,25-34,South,Social,Clothing,1,57.03,55.23,3,112
+715,1624,2025-03-03,Male,18-24,South,Paid Search,Electronics,2,1327.31,2693.27,15,210
+716,1743,2025-06-26,Female,25-34,North,Organic,Sports,1,79.29,77.84,5,55
+717,1532,2025-05-16,Female,35-44,North,Paid Search,Electronics,1,975.58,966.6,8,79
+718,1134,2025-03-10,Female,55+,North,Email,Home & Living,1,132.34,115.87,4,83
+719,1774,2025-04-19,Male,45-54,Central,Organic,Sports,1,68.02,67.27,1,102
+720,1110,2025-06-18,Female,18-24,North,Email,Clothing,1,35.38,37.1,4,124
+721,1998,2025-06-26,Female,45-54,North,Organic,Clothing,1,34.33,33.24,2,107
+722,1757,2025-02-02,Male,45-54,South,Organic,Electronics,1,1144.52,1147.53,9,120
+723,1282,2025-03-09,Male,45-54,South,Organic,Electronics,1,1412.82,1359.42,8,188
+724,1519,2025-03-09,Female,25-34,North,Organic,Clothing,1,35.32,35.95,1,41
+725,1968,2025-01-09,Female,25-34,North,Organic,Home & Living,1,116.73,115.47,4,106
+726,1795,2025-04-30,Female,25-34,South,Organic,Electronics,1,1303.27,1242.06,8,140
+727,1718,2025-06-20,Male,18-24,North,Email,Home & Living,1,122.75,130.92,1,65
+728,1193,2025-03-18,Female,25-34,North,Social,Sports,1,68.27,71.44,1,110
+729,1966,2025-05-29,Male,25-34,North,Social,Sports,3,72.01,209.5,4,79
+730,1046,2025-05-06,Male,25-34,Central,Organic,Beauty,1,37.63,38.56,1,30
+731,1977,2025-03-17,Male,35-44,North,Organic,Electronics,1,1431.46,1469.92,10,161
+732,1341,2025-01-29,Female,25-34,South,Organic,Home & Living,1,136.87,141.26,3,78
+733,1241,2025-05-22,Female,18-24,Central,Social,Home & Living,2,164.02,300.26,1,171
+734,1521,2025-06-20,Female,55+,Central,Email,Clothing,1,46.01,48.32,1,90
+735,1369,2025-05-18,Male,55+,North,Organic,Electronics,1,1327.53,1289.71,9,138
+736,1800,2025-01-04,Female,45-54,Central,Organic,Beauty,1,33.29,32.69,1,38
+737,1902,2025-02-13,Male,55+,South,Paid Search,Clothing,2,48.48,109.74,4,44
+738,1130,2025-01-14,Female,35-44,South,Organic,Clothing,1,38.68,39.27,4,69
+739,1269,2025-04-25,Male,55+,South,Organic,Clothing,1,32.55,31.92,3,93
+740,1939,2025-06-01,Male,18-24,Central,Paid Search,Clothing,2,43.8,77.94,5,153
+741,1813,2025-01-23,Male,25-34,South,Social,Sports,1,111.11,118.83,3,124
+742,1060,2025-06-17,Male,25-34,South,Organic,Sports,1,93.75,87.45,3,97
+743,1163,2025-04-22,Female,25-34,South,Organic,Beauty,1,35.98,34.18,1,60
+744,1524,2025-05-18,Female,18-24,North,Email,Electronics,2,1553.97,3056.45,22,288
+745,1271,2025-07-14,Male,35-44,North,Organic,Clothing,1,35.92,38.46,5,94
+746,1719,2025-01-17,Female,45-54,North,Organic,Home & Living,3,167.26,521.18,5,162
+747,1757,2025-06-30,Male,35-44,South,Organic,Electronics,1,1325.49,1315.03,10,154
+748,1132,2025-01-26,Female,18-24,Central,Organic,Clothing,1,57.96,58.85,4,97
+749,1243,2025-03-20,Female,45-54,Central,Organic,Beauty,3,38.74,112.73,2,14
+750,1984,2025-06-20,Female,35-44,South,Social,Clothing,1,50.04,50.39,1,64
+751,1805,2025-07-01,Male,25-34,South,Organic,Home & Living,1,126.93,127.39,4,125
+752,1997,2025-04-12,Female,35-44,South,Organic,Clothing,1,53.06,55.63,2,48
+753,1433,2025-04-29,Female,25-34,North,Paid Search,Electronics,1,917.06,961.41,7,107
+754,1037,2025-05-22,Male,25-34,South,Paid Search,Electronics,1,1402.1,1436.73,8,164
+755,1870,2025-06-16,Male,45-54,North,Social,Sports,1,112.15,110.12,1,26
+756,1567,2025-01-25,Female,25-34,North,Social,Beauty,1,27.89,28.93,3,122
+757,1318,2025-06-12,Female,25-34,North,Organic,Sports,1,97.05,96.61,4,84
+758,1509,2025-04-07,Female,45-54,North,Social,Home & Living,1,143.71,135.94,2,68
+759,1375,2025-04-01,Female,35-44,Central,Organic,Clothing,3,43.32,127.34,5,76
+760,1559,2025-03-26,Female,18-24,South,Email,Home & Living,1,132.93,133.5,2,91
+761,1616,2025-04-12,Male,18-24,North,Organic,Clothing,1,52.08,54.45,1,144
+762,1473,2025-07-09,Male,18-24,South,Email,Sports,1,113.55,112.51,3,113
+763,1058,2025-04-20,Male,35-44,Central,Social,Electronics,1,1517.34,1425.6,10,134
+764,1588,2025-07-10,Female,25-34,North,Organic,Home & Living,1,120.73,121.07,4,134
+765,1939,2025-02-06,Male,18-24,Central,Paid Search,Electronics,1,1469.82,1478.15,9,140
+766,1498,2025-05-25,Female,55+,North,Email,Clothing,2,51.41,103.78,5,151
+767,1217,2025-06-12,Female,25-34,Central,Social,Beauty,3,25.55,80.18,5,134
+768,1894,2025-05-16,Female,25-34,Central,Organic,Home & Living,1,111.06,116.71,3,10
+769,1566,2025-05-02,Male,25-34,North,Social,Clothing,2,38.74,75.17,4,70
+770,1566,2025-04-23,Female,35-44,North,Organic,Clothing,1,56.13,54.4,1,98
+771,1128,2025-06-22,Male,18-24,Central,Organic,Clothing,1,48.6,46.07,4,105
+772,1903,2025-06-14,Female,25-34,South,Organic,Beauty,2,33.98,70.33,4,69
+773,1382,2025-01-25,Male,45-54,North,Organic,Sports,1,76.89,82.46,4,81
+774,1387,2025-06-19,Male,25-34,South,Social,Sports,1,101.85,100.24,3,33
+775,1084,2025-03-24,Female,35-44,South,Organic,Beauty,1,21.51,21.25,1,67
+776,1509,2025-02-20,Male,25-34,South,Social,Electronics,1,1110.23,1191.65,7,196
+777,1725,2025-06-23,Male,18-24,South,Organic,Beauty,1,32.28,33.1,1,94
+778,1626,2025-03-28,Female,18-24,Central,Organic,Clothing,1,35.44,36.22,1,136
+779,1436,2025-06-11,Female,25-34,South,Organic,Clothing,3,53.72,151.57,3,116
+780,1825,2025-02-22,Female,25-34,South,Organic,Beauty,1,25.23,26.09,2,111
+781,1292,2025-01-01,Female,18-24,North,Organic,Electronics,1,1309.64,1248.8,7,189
+782,1048,2025-04-10,Female,45-54,North,Organic,Sports,1,84.88,80.07,1,81
+783,1066,2025-01-21,Male,55+,North,Paid Search,Clothing,1,47.59,46.77,1,64
+784,1786,2025-05-31,Male,45-54,South,Organic,Beauty,1,22.93,22.26,4,131
+785,1128,2025-02-25,Male,45-54,South,Organic,Beauty,1,21.3,21.07,1,114
+786,1028,2025-03-30,Female,25-34,North,Organic,Beauty,2,37.37,69.36,2,66
+787,1342,2025-01-18,Female,55+,Central,Social,Home & Living,2,129.27,270.93,3,68
+788,1544,2025-02-27,Male,25-34,Central,Email,Beauty,1,35.75,37.77,3,94
+789,1118,2025-06-06,Male,55+,North,Organic,Electronics,2,1559.53,2815.37,18,265
+790,1691,2025-01-31,Female,55+,South,Organic,Home & Living,1,124.03,130.1,1,94
+791,1936,2025-05-10,Male,35-44,North,Organic,Electronics,1,1030.92,989.14,9,107
+792,1662,2025-07-03,Female,55+,North,Email,Beauty,1,32.93,34.34,4,157
+793,1132,2025-05-16,Female,35-44,Central,Organic,Home & Living,1,191.89,191.23,1,51
+794,1326,2025-06-12,Female,25-34,South,Organic,Home & Living,1,187.42,187.69,2,72
+795,1184,2025-01-22,Male,25-34,North,Organic,Electronics,1,1202.07,1190.95,8,113
+796,1505,2025-02-20,Female,35-44,South,Organic,Electronics,1,1412.48,1498.08,9,231
+797,1645,2025-06-28,Female,18-24,Central,Organic,Beauty,3,23.44,65.97,3,97
+798,1688,2025-05-24,Female,35-44,North,Social,Electronics,1,1543.76,1590.67,8,114
+799,1533,2025-05-08,Female,55+,North,Organic,Electronics,1,1534.33,1618.82,9,176
+800,1240,2025-05-13,Female,25-34,Central,Paid Search,Electronics,1,957.88,992.19,10,183
+801,1588,2025-03-24,Female,45-54,North,Organic,Sports,1,79.17,88.37,1,64
+802,1715,2025-01-09,Male,45-54,South,Organic,Sports,1,68.41,66.6,4,125
+803,1515,2025-06-06,Female,55+,South,Email,Clothing,1,38.84,40.7,3,65
+804,1839,2025-05-16,Female,55+,South,Organic,Clothing,1,53.53,53.25,1,55
+805,1959,2025-04-05,Male,25-34,North,Social,Electronics,1,1112.39,1180.99,9,90
+806,1164,2025-06-29,Female,55+,South,Paid Search,Beauty,1,22.59,22.58,2,40
+807,1926,2025-03-09,Female,35-44,Central,Organic,Home & Living,1,135.8,133.17,2,134
+808,1932,2025-02-28,Female,18-24,North,Email,Clothing,1,58.0,61.78,3,139
+809,1639,2025-06-24,Male,25-34,North,Organic,Electronics,1,1293.37,1261.58,10,162
+810,1556,2025-06-09,Male,35-44,North,Social,Electronics,1,1139.64,1059.14,9,200
+811,1217,2025-04-13,Other,25-34,South,Organic,Beauty,1,24.0,23.38,4,95
+812,1746,2025-01-27,Female,35-44,Central,Social,Beauty,1,38.75,39.95,3,83
+813,1647,2025-02-13,Male,35-44,North,Organic,Electronics,1,1431.01,1530.61,8,142
+814,1679,2025-05-12,Female,18-24,South,Paid Search,Electronics,1,1042.66,1048.46,7,126
+815,1992,2025-03-19,Female,35-44,North,Social,Electronics,1,890.45,949.14,12,174
+816,1748,2025-06-17,Female,35-44,Central,Email,Sports,1,66.06,61.57,3,124
+817,1604,2025-07-09,Female,25-34,North,Email,Clothing,1,34.75,33.98,6,125
+818,1004,2025-06-11,Male,18-24,South,Social,Sports,2,94.36,186.0,5,131
+819,1667,2025-03-17,Male,18-24,South,Social,Beauty,2,37.72,75.0,3,121
+820,1756,2025-06-07,Male,25-34,Central,Organic,Clothing,1,44.91,45.1,3,102
+821,1871,2025-03-12,Female,45-54,North,Organic,Clothing,1,54.26,56.13,2,51
+822,1080,2025-02-03,Male,25-34,North,Organic,Electronics,1,1161.04,1135.22,6,79
+823,1246,2025-01-07,Male,35-44,South,Organic,Beauty,3,33.75,101.97,3,94
+824,1854,2025-03-19,Male,25-34,North,Organic,Sports,3,102.52,306.87,5,105
+825,1492,2025-06-30,Female,25-34,North,Paid Search,Home & Living,1,120.66,115.07,2,83
+826,1648,2025-02-17,Female,45-54,North,Organic,Home & Living,1,137.51,136.73,3,90
+827,1385,2025-02-11,Male,35-44,Central,Paid Search,Electronics,1,1298.86,1289.53,10,238
+828,1574,2025-07-13,Male,18-24,Central,Organic,Sports,1,66.82,66.27,1,30
+829,1991,2025-01-06,Female,25-34,South,Organic,Beauty,1,27.51,27.55,1,10
+830,1306,2025-06-07,Male,18-24,North,Paid Search,Electronics,1,1225.06,1229.69,7,140
+831,1627,2025-03-06,Male,25-34,North,Social,Sports,2,116.8,228.54,2,69
+832,1624,2025-01-08,Male,35-44,South,Social,Beauty,1,29.54,31.42,1,79
+833,1542,2025-07-03,Male,18-24,South,Paid Search,Home & Living,1,178.45,168.01,2,98
+834,1006,2025-01-28,Male,25-34,North,Organic,Sports,2,86.33,166.44,5,149
+835,1925,2025-04-21,Female,25-34,Central,Paid Search,Beauty,2,35.34,80.49,1,25
+836,1953,2025-02-24,Male,45-54,North,Organic,Beauty,1,31.72,30.07,2,63
+837,1514,2025-01-14,Female,55+,South,Organic,Clothing,1,55.44,51.69,2,93
+838,1818,2025-01-10,Male,18-24,North,Organic,Electronics,1,1135.88,1177.59,10,183
+839,1754,2025-01-24,Female,35-44,South,Organic,Sports,1,95.63,85.7,4,166
+840,1567,2025-01-15,Female,25-34,South,Organic,Clothing,3,48.51,143.82,4,129
+841,1072,2025-06-02,Male,25-34,Central,Email,Clothing,2,42.77,94.72,3,88
+842,1009,2025-04-08,Female,35-44,North,Email,Clothing,1,35.4,32.66,2,53
+843,1572,2025-03-10,Male,45-54,Central,Organic,Clothing,1,34.03,30.65,1,53
+844,1561,2025-03-25,Female,55+,Central,Organic,Home & Living,1,106.5,98.52,5,92
+845,1121,2025-07-05,Male,35-44,North,Organic,Sports,2,110.17,230.24,2,100
+846,1686,2025-07-02,Male,25-34,South,Organic,Electronics,1,1010.26,1067.08,9,158
+847,1985,2025-05-24,Male,45-54,South,Email,Electronics,1,992.28,966.85,9,110
+848,1512,2025-06-26,Other,25-34,Central,Organic,Electronics,1,1369.95,1416.74,9,137
+849,1989,2025-03-05,Female,35-44,South,Social,Beauty,1,26.76,28.62,4,126
+850,1440,2025-03-18,Female,25-34,North,Organic,Home & Living,1,150.54,164.0,4,111
+851,1037,2025-05-03,Male,35-44,Central,Email,Electronics,1,957.01,945.22,10,177
+852,1701,2025-05-05,Female,25-34,North,Organic,Beauty,2,38.28,67.74,2,91
+853,1590,2025-04-07,Male,25-34,South,Social,Sports,2,108.99,209.02,1,119
+854,1344,2025-03-22,Female,45-54,South,Organic,Beauty,1,36.55,35.77,1,77
+855,1965,2025-07-17,Male,18-24,South,Paid Search,Sports,1,84.97,83.87,3,78
+856,1337,2025-06-14,Male,25-34,North,Organic,Electronics,1,1388.9,1375.85,9,123
+857,1960,2025-03-28,Male,25-34,North,Organic,Sports,1,70.77,74.73,2,87
+858,1701,2025-05-26,Male,18-24,Central,Email,Clothing,1,31.73,33.75,1,10
+859,1183,2025-02-23,Female,18-24,Central,Email,Beauty,2,21.36,42.35,3,84
+860,1066,2025-01-21,Male,18-24,South,Social,Sports,1,94.68,99.88,5,104
+861,1016,2025-03-12,Female,45-54,South,Paid Search,Beauty,1,29.2,29.72,3,49
+862,1382,2025-03-22,Male,25-34,South,Social,Beauty,2,30.32,60.84,3,62
+863,1367,2025-01-04,Female,55+,North,Organic,Clothing,3,31.7,99.42,3,114
+864,1903,2025-06-12,Male,35-44,North,Organic,Home & Living,1,143.04,143.56,3,97
+865,1315,2025-03-13,Male,25-34,North,Organic,Sports,1,101.78,112.25,4,103
+866,1496,2025-04-27,Female,35-44,North,Paid Search,Sports,1,86.91,80.66,3,99
+867,1807,2025-01-15,Male,25-34,Central,Organic,Electronics,1,1367.2,1331.98,9,153
+868,1720,2025-02-04,Male,35-44,South,Organic,Electronics,1,1007.77,1001.4,6,157
+869,1344,2025-06-27,Female,25-34,South,Paid Search,Clothing,1,53.45,54.63,2,84
+870,1957,2025-05-02,Female,25-34,North,Social,Beauty,3,31.59,100.78,3,46
+871,1552,2025-07-10,Male,45-54,North,Organic,Sports,1,74.38,74.29,2,129
+872,1907,2025-07-19,Male,55+,North,Organic,Electronics,1,1010.44,938.58,8,151
+873,1988,2025-03-16,Female,45-54,North,Organic,Home & Living,1,161.52,168.33,4,82
+874,1472,2025-03-01,Male,25-34,South,Organic,Sports,1,107.82,111.89,4,62
+875,1114,2025-06-21,Male,45-54,North,Organic,Sports,2,85.44,154.3,5,122
+876,1099,2025-07-19,Male,25-34,Central,Paid Search,Home & Living,1,128.25,128.22,3,86
+877,1884,2025-05-06,Female,25-34,North,Paid Search,Home & Living,1,183.03,168.48,1,117
+878,1437,2025-06-09,Female,25-34,South,Paid Search,Home & Living,1,165.23,159.74,2,70
+879,1344,2025-06-06,Male,35-44,Central,Organic,Electronics,1,1162.62,1110.14,8,115
+880,1348,2025-03-13,Male,25-34,North,Social,Home & Living,1,148.91,154.94,1,97
+881,1138,2025-04-25,Male,25-34,Central,Organic,Beauty,1,24.68,24.82,4,128
+882,1827,2025-06-16,Female,45-54,South,Organic,Beauty,1,32.28,30.21,2,85
+883,1323,2025-05-18,Male,25-34,South,Social,Beauty,1,27.46,28.67,3,110
+884,1845,2025-01-05,Male,18-24,North,Organic,Sports,1,116.76,108.39,5,109
+885,1301,2025-03-09,Female,18-24,South,Organic,Clothing,2,44.46,90.4,2,87
+886,1293,2025-01-29,Male,55+,South,Social,Clothing,2,44.62,85.61,3,125
+887,1956,2025-02-16,Female,25-34,South,Organic,Electronics,1,1247.41,1224.61,8,159
+888,1528,2025-07-01,Male,25-34,South,Paid Search,Electronics,1,1500.06,1537.89,10,155
+889,1833,2025-01-08,Male,45-54,South,Organic,Sports,1,106.24,109.01,1,111
+890,1967,2025-02-13,Male,45-54,Central,Paid Search,Sports,1,87.36,93.2,5,39
+891,1291,2025-03-03,Female,25-34,South,Organic,Electronics,1,1357.46,1351.88,9,212
+892,1073,2025-05-04,Female,35-44,Central,Organic,Clothing,2,47.33,96.11,4,49
+893,1774,2025-04-17,Female,35-44,South,Paid Search,Beauty,2,29.86,58.42,1,51
+894,1483,2025-02-13,Male,35-44,Central,Organic,Electronics,1,978.47,987.37,9,149
+895,1015,2025-02-02,Female,18-24,South,Organic,Home & Living,1,146.75,149.98,4,96
+896,1525,2025-02-17,Male,45-54,South,Organic,Sports,2,76.27,151.8,3,120
+897,1335,2025-04-11,Male,35-44,North,Organic,Beauty,1,37.47,34.09,2,48
+898,1792,2025-02-24,Female,25-34,South,Organic,Clothing,1,40.56,41.23,3,98
+899,1872,2025-07-09,Male,25-34,Central,Organic,Clothing,1,57.21,58.25,6,103
+900,1515,2025-04-03,Male,18-24,South,Email,Sports,1,91.78,88.66,1,79
+901,1924,2025-01-12,Male,18-24,Central,Organic,Home & Living,1,161.84,151.45,4,98
+902,1126,2025-05-26,Male,35-44,North,Organic,Electronics,1,1230.92,1321.75,8,143
+903,1823,2025-03-07,Male,18-24,South,Organic,Sports,1,69.99,71.71,2,64
+904,1517,2025-05-11,Female,25-34,North,Organic,Electronics,1,1110.59,1097.87,8,125
+905,1128,2025-02-25,Male,25-34,South,Email,Sports,1,68.35,64.47,2,89
+906,1510,2025-04-25,Female,18-24,Central,Organic,Clothing,1,48.32,46.33,2,108
+907,1422,2025-06-04,Female,55+,Central,Email,Sports,1,87.13,92.81,1,52
+908,1384,2025-07-05,Male,25-34,North,Organic,Clothing,1,52.51,52.87,4,74
+909,1882,2025-02-22,Male,25-34,Central,Social,Electronics,2,998.74,1942.49,10,178
+910,1231,2025-03-08,Male,25-34,North,Paid Search,Electronics,1,958.49,982.91,8,139
+911,1958,2025-04-03,Female,25-34,North,Social,Clothing,1,42.47,40.74,2,105
+912,1824,2025-07-05,Male,18-24,North,Paid Search,Sports,3,113.04,364.55,2,53
+913,1194,2025-06-30,Female,35-44,North,Paid Search,Sports,1,101.36,108.22,3,37
+914,1064,2025-01-18,Male,55+,South,Organic,Clothing,1,42.81,41.81,1,54
+915,1832,2025-01-27,Female,25-34,South,Organic,Clothing,1,45.47,44.04,2,57
+916,1614,2025-04-10,Male,35-44,North,Email,Sports,1,67.55,58.71,1,68
+917,1276,2025-01-22,Male,35-44,South,Organic,Sports,1,116.17,107.56,3,71
+918,1669,2025-03-11,Female,45-54,North,Organic,Home & Living,2,164.98,307.86,2,102
+919,1223,2025-01-30,Female,25-34,South,Social,Clothing,1,39.21,39.47,2,71
+920,1800,2025-05-08,Male,25-34,South,Organic,Clothing,1,47.32,46.55,3,95
+921,1943,2025-07-09,Female,25-34,South,Email,Home & Living,2,114.85,214.26,2,85
+922,1277,2025-07-19,Female,35-44,Central,Social,Electronics,1,1535.4,1513.82,10,166
+923,1989,2025-03-17,Female,45-54,South,Paid Search,Home & Living,1,120.73,123.78,1,69
+924,1693,2025-04-30,Female,25-34,North,Social,Clothing,1,49.0,50.29,3,105
+925,1365,2025-06-21,Male,25-34,South,Organic,Sports,1,76.25,69.01,5,86
+926,1515,2025-01-24,Male,45-54,North,Organic,Electronics,1,1356.64,1347.94,13,232
+927,1214,2025-05-18,Male,45-54,South,Organic,Home & Living,1,174.91,162.82,3,83
+928,1438,2025-03-23,Female,55+,South,Organic,Home & Living,1,165.61,173.07,4,61
+929,1427,2025-02-11,Female,35-44,South,Social,Home & Living,1,160.3,166.59,1,76
+930,1728,2025-03-22,Male,25-34,North,Email,Electronics,1,1482.58,1416.01,12,154
+931,1395,2025-01-16,Male,35-44,South,Organic,Home & Living,1,112.08,107.78,4,120
+932,1208,2025-05-20,Female,35-44,North,Organic,Home & Living,1,134.78,131.67,2,146
+933,1500,2025-02-20,Other,18-24,South,Email,Home & Living,1,127.35,113.0,4,76
+934,1462,2025-03-04,Female,35-44,North,Organic,Home & Living,1,193.92,197.18,3,100
+935,1585,2025-01-25,Male,35-44,North,Organic,Beauty,2,28.01,55.25,2,27
+936,1226,2025-06-22,Male,18-24,Central,Organic,Sports,1,102.56,107.54,3,104
+937,1374,2025-04-09,Male,45-54,Central,Email,Electronics,1,1333.0,1259.79,7,103
+938,1499,2025-04-25,Female,35-44,North,Paid Search,Beauty,1,24.82,24.05,4,81
+939,1947,2025-04-24,Male,55+,North,Social,Clothing,1,37.95,35.09,1,37
+940,1092,2025-03-24,Female,18-24,Central,Social,Electronics,1,1042.52,990.17,6,142
+941,1459,2025-02-08,Male,25-34,South,Organic,Electronics,1,1136.01,1068.87,6,150
+942,1576,2025-05-30,Female,35-44,South,Organic,Clothing,2,37.83,79.42,4,101
+943,1320,2025-01-26,Female,25-34,North,Social,Beauty,1,21.35,20.61,1,44
+944,1009,2025-01-21,Female,35-44,North,Organic,Beauty,1,36.83,37.06,1,118
+945,1913,2025-05-23,Male,35-44,North,Social,Sports,1,115.14,112.95,2,57
+946,1302,2025-02-11,Male,18-24,North,Email,Home & Living,1,135.74,127.13,3,25
+947,1321,2025-03-03,Male,25-34,South,Paid Search,Clothing,1,40.64,40.3,1,84
+948,1816,2025-04-06,Female,25-34,South,Social,Clothing,1,31.69,32.64,1,37
+949,1455,2025-03-31,Female,25-34,North,Social,Clothing,2,49.87,93.71,6,150
+950,1277,2025-05-22,Female,55+,North,Social,Clothing,1,53.79,55.96,1,59
+951,1597,2025-05-05,Female,45-54,North,Organic,Electronics,1,945.56,905.38,6,138
+952,1537,2025-05-09,Female,35-44,South,Organic,Clothing,1,35.81,34.95,2,122
+953,1729,2025-05-23,Male,35-44,South,Organic,Home & Living,1,176.11,180.78,2,44
+954,1392,2025-02-28,Female,25-34,North,Paid Search,Beauty,1,32.09,31.03,3,73
+955,1916,2025-03-06,Male,45-54,North,Organic,Sports,1,65.42,65.55,4,98
+956,1094,2025-03-29,Male,35-44,South,Social,Sports,1,96.62,95.1,2,126
+957,1755,2025-03-03,Female,35-44,South,Organic,Home & Living,1,132.8,133.66,1,50
+958,1958,2025-07-16,Male,45-54,Central,Paid Search,Clothing,1,41.46,36.52,4,82
+959,1106,2025-06-12,Male,25-34,North,Organic,Beauty,1,34.86,31.67,2,94
+960,1389,2025-02-02,Female,45-54,North,Social,Beauty,3,35.6,110.08,5,93
+961,1759,2025-01-02,Male,25-34,Central,Paid Search,Electronics,1,1128.26,1186.77,5,115
+962,1525,2025-01-09,Female,25-34,North,Organic,Clothing,1,57.07,54.47,3,43
+963,1672,2025-02-18,Male,25-34,North,Organic,Sports,3,84.95,251.74,6,186
+964,1070,2025-01-23,Male,55+,Central,Social,Clothing,1,52.34,53.11,2,40
+965,1663,2025-04-17,Male,45-54,North,Organic,Home & Living,1,148.55,153.7,2,70
+966,1968,2025-06-21,Male,35-44,South,Organic,Home & Living,1,185.78,166.94,3,89
+967,1586,2025-05-28,Female,35-44,North,Email,Clothing,1,56.01,53.53,1,127
+968,1375,2025-02-13,Male,35-44,North,Social,Clothing,1,33.86,33.3,2,40
+969,1726,2025-03-21,Female,55+,Central,Email,Clothing,1,56.79,58.78,2,140
+970,1367,2025-04-12,Male,25-34,North,Organic,Electronics,1,1434.39,1613.57,10,183
+971,1050,2025-06-12,Female,25-34,South,Organic,Electronics,1,1409.74,1393.67,11,183
+972,1897,2025-06-17,Female,18-24,Central,Social,Beauty,1,24.62,22.88,3,60
+973,1142,2025-07-01,Female,45-54,North,Paid Search,Clothing,1,53.24,54.31,3,107
+974,1418,2025-04-12,Male,35-44,South,Social,Home & Living,1,181.51,193.5,4,78
+975,1547,2025-05-19,Male,25-34,North,Organic,Electronics,1,1048.19,1053.85,7,168
+976,1499,2025-01-23,Male,18-24,South,Organic,Sports,1,114.42,109.24,1,41
+977,1885,2025-04-24,Female,45-54,North,Organic,Clothing,1,32.85,34.42,1,67
+978,1987,2025-02-19,Male,18-24,Central,Organic,Clothing,1,35.55,36.73,2,63
+979,1166,2025-03-28,Female,35-44,North,Organic,Beauty,1,30.68,29.1,1,40
+980,1747,2025-05-07,Female,55+,Central,Organic,Beauty,1,31.36,31.96,1,92
+981,1259,2025-02-21,Male,25-34,South,Email,Electronics,1,1304.51,1369.56,9,166
+982,1191,2025-01-11,Female,25-34,South,Organic,Beauty,1,21.31,22.56,5,146
+983,1201,2025-01-03,Male,35-44,North,Paid Search,Clothing,2,57.43,114.48,1,17
+984,1773,2025-01-05,Male,45-54,North,Social,Clothing,1,32.7,32.12,2,112
+985,1184,2025-01-02,Female,35-44,South,Paid Search,Clothing,1,35.36,37.53,5,185
+986,1157,2025-01-23,Female,55+,South,Organic,Electronics,1,850.09,798.65,6,106
+987,1757,2025-02-17,Female,18-24,North,Social,Beauty,1,31.2,31.89,3,147
+988,1621,2025-02-14,Male,25-34,Central,Paid Search,Clothing,1,56.67,52.79,2,72
+989,1098,2025-07-17,Male,35-44,North,Social,Clothing,1,49.48,52.12,1,29
+990,1240,2025-03-03,Female,45-54,South,Social,Beauty,1,35.81,35.35,1,61
+991,1490,2025-01-26,Female,18-24,North,Email,Beauty,2,21.24,45.17,3,121
+992,1201,2025-04-20,Female,45-54,North,Paid Search,Clothing,1,46.13,47.27,1,45
+993,1633,2025-06-21,Male,35-44,South,Organic,Beauty,1,29.27,27.48,1,52
+994,1508,2025-05-16,Female,25-34,North,Paid Search,Clothing,1,44.97,48.18,2,98
+995,1628,2025-03-01,Male,18-24,Central,Organic,Sports,2,66.9,144.18,5,110
+996,1095,2025-04-23,Male,45-54,Central,Social,Beauty,1,33.32,34.79,6,138
+997,1745,2025-05-23,Female,18-24,North,Organic,Sports,1,90.17,86.74,3,97
+998,1489,2025-05-26,Male,25-34,North,Organic,Electronics,2,1390.91,2739.25,16,234
+999,1578,2025-05-14,Female,25-34,Central,Social,Electronics,1,1189.41,1198.06,7,117
+1000,1887,2025-06-24,Male,45-54,North,Paid Search,Electronics,1,947.55,914.21,8,147

@@ -1,0 +1,790 @@
+Customer,Date,Branch,Category,Product,Quantity,UnitPrice,TotalPrice,Payment
+Olivia Harris,2024-05-21,Houston,Tennis,Tennis Racket,1,143,143,Cash
+Amelia Martin,2024-05-04,Chicago,Basketball,Basketball,2,171,342,Paypal
+James King,2024-03-30,New York,Basketball,Basketball,4,26,104,PayPal
+James Walker,2024-06-22,Chicago,Basketball,Basketball Shoes,5,33,165,PayPal
+William Walker,2024-01-09,Chicago,Tennis,Tennis Racket,1,34,34,CC
+Matthew Thomas,2024-03-13,Houston,Gym,Resistance Band,3,72,216,Cash
+Emma Lewis,2024-01-12,Los Angeles,Gym,Yoga Mat,3,120,360,Paypal
+Olivia Jackson,2024-03-06,Houston,Football,Football Shoes,2,102,204,PayPal
+Ethan Johnson,2024-05-30,Los Angeles,Tennis,Tennis Ball,3,120,360,CC
+Isabella Martin,2024-06-25,Los Angeles,Gym,Resistance Band,1,122,122,PayPal
+Ethan Smith,2024-06-23,Houston,Basketball,Jersey,3,169,507,Paypal
+Emma Smith,2024-05-21,New York,Basketball,Jersey,2,180,360,Cash
+Benjamin Wilson,2024-05-10,Los Angeles,Football,Football,3,118,354,CC
+Evelyn Davis,2024-02-26,Houston,Football,Goalkeeper Gloves,1,50,50,CC
+Emma Jackson,2024-04-25,Houston,Tennis,Tennis Ball,2,167,334,Credit Card
+Matthew King,2024-04-22,Chicago,Football,Football,1,125,125,CC
+Ethan Lewis,2024-02-19,Los Angeles,Football,Goalkeeper Gloves,5,145,725,CC
+Abigail King,2024-01-15,New York,Football,Football Shoes,3,41,123,Cash
+Sophia Lewis,2024-02-19,Houston,Gym,Yoga Mat,1,156,156,CC
+Olivia Thomas,2024-04-04,Houston,Tennis,Tennis Bag,1,71,71,CC
+Ethan Allen,2024-01-27,New York,Basketball,Jersey,3,192,576,Cash
+Amelia Lewis,2024-04-27,Los Angeles,Basketball,Jersey,3,117,351,PayPal
+Alexander White,2024-06-14,Houston,Tennis,Tennis Racket,4,43,172,Paypal
+Harper Allen,2024-04-09,New York,Tennis,Tennis Bag,1,57,57,Cash
+John Moore,2024-05-23,Chicago,Basketball,Basketball Shoes,4,177,708,CC
+Alexander Hall,2024-01-02,Houston,Basketball,Jersey,4,93,372,PayPal
+James Young,2024-04-15,Los Angeles,Tennis,Tennis Bag,5,98,490,Cash
+Sophia Harris,2024-02-15,Los Angeles,Basketball,Jersey,2,44,88,Paypal
+Daniel Smith,2024-01-16,Los Angeles,Tennis,Tennis Bag,4,98,392,CC
+Matthew Moore,2024-05-02,Houston,Basketball,Basketball Shoes,2,53,106,Credit Card
+Ethan White,2024-01-20,New York,Football,Football Shoes,5,20,100,Credit Card
+Alexander Hall,2024-02-27,Chicago,Tennis,Tennis Bag,4,145,580,Paypal
+Mia Young,2024-03-03,Houston,Basketball,Jersey,1,161,161,Credit Card
+Olivia Anderson,2024-01-29,New York,Football,Football,3,52,156,Paypal
+Benjamin Hall,2024-02-01,Houston,Gym,Dumbbell,5,42,210,Cash
+Charlotte Smith,2024-05-05,Chicago,Football,Football,4,37,148,PayPal
+John Taylor,2024-01-06,Houston,Gym,Resistance Band,3,129,387,Credit Card
+Daniel White,2024-05-17,Houston,Football,Football,3,146,438,Credit Card
+Isabella Harris,2024-05-16,Houston,Football,Goalkeeper Gloves,2,58,116,Paypal
+Sophia Wilson,2024-03-21,New York,Basketball,Jersey,2,92,184,PayPal
+Charlotte Brown,2024-04-22,Los Angeles,Football,Football,1,36,36,PayPal
+Olivia Young,2024-02-27,New York,Basketball,Basketball,3,107,321,Paypal
+Matthew Johnson,2024-01-28,Los Angeles,Football,Football Shoes,3,110,330,Cash
+Amelia Walker,2024-03-07,Chicago,Basketball,Basketball,3,158,474,Credit Card
+Charlotte White,2024-06-04,Los Angeles,Football,Football,4,43,172,Credit Card
+Benjamin Taylor,2024-02-24,Houston,Gym,Resistance Band,2,22,44,Credit Card
+Amelia Brown,2024-04-22,Los Angeles,Basketball,Basketball Shoes,5,161,805,PayPal
+Harper Anderson,2024-01-16,Chicago,Gym,Resistance Band,5,100,500,PayPal
+Sophia Davis,2024-06-18,Houston,Basketball,Basketball,1,171,171,CC
+Mia King,2024-05-27,New York,Tennis,Tennis Bag,4,195,780,CC
+Harper Thompson,2024-05-04,New York,Football,Goalkeeper Gloves,4,166,664,CC
+Benjamin Jackson,2024-02-22,Chicago,Basketball,Basketball,1,188,188,Paypal
+William King,2024-02-10,Houston,Football,Football,2,174,348,CC
+Charlotte Anderson,2024-04-04,New York,Tennis,Tennis Bag,2,83,166,Cash
+James Johnson,2024-02-07,Houston,Football,Goalkeeper Gloves,3,72,216,Paypal
+Harper Taylor,2024-02-09,Houston,Basketball,Basketball Shoes,4,141,564,Credit Card
+Daniel Johnson,2024-05-05,Los Angeles,Football,Football Shoes,3,154,462,CC
+James Allen,2024-02-20,New York,Gym,Resistance Band,1,75,75,Credit Card
+Evelyn Walker,2024-06-27,Los Angeles,Gym,Yoga Mat,4,71,284,Paypal
+Michael Brown,2024-01-17,Houston,Basketball,Basketball Shoes,1,179,179,Cash
+Alexander Johnson,2024-06-11,New York,Tennis,Tennis Racket,4,136,544,Cash
+Harper Thomas,2024-06-01,Houston,Tennis,Tennis Ball,3,92,276,Cash
+James Taylor,2024-03-01,Chicago,Football,Football,2,162,324,PayPal
+Alexander Brown,2024-01-01,Chicago,Basketball,Jersey,4,87,348,Credit Card
+Abigail Wilson,2024-05-05,Houston,Football,Goalkeeper Gloves,5,29,145,CC
+Abigail Walker,2024-06-21,Houston,Football,Football Shoes,1,50,50,Cash
+Isabella Thompson,2024-06-01,New York,Basketball,Basketball Shoes,1,36,36,CC
+Amelia Smith,2024-02-19,Chicago,Tennis,Tennis Ball,5,188,940,Cash
+Amelia Young,2024-04-22,Houston,Football,Goalkeeper Gloves,4,118,472,Paypal
+Evelyn Anderson,2024-03-20,Chicago,Football,Football Shoes,2,184,368,CC
+Benjamin Moore,2024-03-27,New York,Basketball,Jersey,1,114,114,Credit Card
+Michael Lewis,2024-06-25,Chicago,Gym,Dumbbell,3,120,360,Credit Card
+Harper Harris,2024-06-04,Los Angeles,Basketball,Jersey,2,106,212,CC
+James Davis,2024-05-28,Houston,Basketball,Basketball,4,90,360,Cash
+William King,2024-05-29,Houston,Tennis,Tennis Racket,3,132,396,PayPal
+Amelia Jackson,2024-03-30,Los Angeles,Gym,Yoga Mat,3,135,405,PayPal
+Henry Hall,2024-01-05,Los Angeles,Tennis,Tennis Ball,2,59,118,Credit Card
+Evelyn Martin,2024-01-14,Chicago,Tennis,Tennis Ball,1,58,58,Paypal
+Evelyn Wilson,2024-01-02,Houston,Basketball,Basketball,5,146,730,Paypal
+Isabella Lewis,2024-06-20,Chicago,Football,Goalkeeper Gloves,2,192,384,Cash
+Sophia Johnson,2024-01-17,Houston,Football,Football,1,32,32,Cash
+Mia King,2024-03-02,New York,Gym,Resistance Band,1,182,182,Paypal
+Olivia Wilson,2024-03-08,Houston,Football,Football Shoes,5,43,215,Credit Card
+Daniel Hall,2024-04-01,New York,Gym,Dumbbell,1,41,41,Credit Card
+Henry Hall,2024-05-21,Los Angeles,Tennis,Tennis Ball,3,193,579,Credit Card
+John Lewis,2024-04-08,New York,Gym,Yoga Mat,3,158,474,Cash
+Abigail Walker,2024-05-12,Houston,Gym,Dumbbell,3,25,75,PayPal
+Michael Johnson,2024-01-23,Los Angeles,Tennis,Tennis Racket,3,22,66,Credit Card
+Ethan Thompson,2024-01-04,Houston,Gym,Resistance Band,1,25,25,PayPal
+Alexander Brown,2024-01-01,New York,Football,Football,4,177,708,Paypal
+Daniel Walker,2024-02-23,Los Angeles,Gym,Yoga Mat,5,21,105,CC
+Henry Allen,2024-06-05,New York,Tennis,Tennis Ball,3,52,156,CC
+Abigail Hall,2024-02-03,New York,Tennis,Tennis Bag,1,65,65,PayPal
+Sophia Wilson,2024-05-07,Houston,Tennis,Tennis Bag,1,118,118,Credit Card
+Olivia Thomas,2024-01-16,Los Angeles,Tennis,Tennis Racket,5,109,545,Paypal
+Henry Allen,2024-03-17,Los Angeles,Basketball,Basketball,3,56,168,PayPal
+Daniel Taylor,2024-03-31,Houston,Basketball,Basketball,4,115,460,CC
+Harper Moore,2024-01-08,Houston,Gym,Resistance Band,3,100,300,CC
+John Young,2024-02-04,New York,Tennis,Tennis Racket,1,191,191,CC
+Evelyn Lewis,2024-04-24,Los Angeles,Gym,Yoga Mat,3,52,156,PayPal
+William Smith,2024-05-15,Los Angeles,Basketball,Basketball,3,126,378,Paypal
+Evelyn Taylor,2024-03-03,Houston,Basketball,Basketball Shoes,3,92,276,Paypal
+Harper White,2024-05-10,New York,Tennis,Tennis Bag,5,57,285,PayPal
+Amelia Thomas,2024-05-02,New York,Tennis,Tennis Ball,5,108,540,PayPal
+Evelyn Thomas,2024-04-24,Los Angeles,Tennis,Tennis Racket,5,143,715,Paypal
+Emma Anderson,2024-05-17,Chicago,Tennis,Tennis Bag,3,188,564,CC
+Harper Walker,2024-05-29,Houston,Basketball,Jersey,2,57,114,PayPal
+Michael Allen,2024-06-13,Houston,Gym,Resistance Band,1,198,198,Cash
+William Lewis,2024-02-10,Chicago,Gym,Dumbbell,3,89,267,PayPal
+Ethan Young,2024-01-01,New York,Football,Football,5,144,720,PayPal
+Alexander Martin,2024-03-25,Chicago,Football,Football,5,173,865,Credit Card
+Daniel Wilson,2024-05-19,Los Angeles,Football,Football,2,68,136,Credit Card
+Evelyn White,2024-04-09,New York,Gym,Dumbbell,5,142,710,Credit Card
+Amelia Martin,2024-05-30,Los Angeles,Tennis,Tennis Bag,1,53,53,Credit Card
+Harper Walker,2024-01-05,New York,Tennis,Tennis Racket,2,36,72,Paypal
+Olivia Wilson,2024-05-04,New York,Tennis,Tennis Racket,4,163,652,Cash
+Ethan Harris,2024-05-19,Chicago,Gym,Dumbbell,4,48,192,PayPal
+Emma Allen,2024-04-11,New York,Football,Football Shoes,2,21,42,PayPal
+Amelia Martin,2024-02-23,Los Angeles,Basketball,Basketball Shoes,3,175,525,CC
+Benjamin Martin,2024-06-16,Houston,Tennis,Tennis Bag,2,165,330,Paypal
+Henry Moore,2024-05-28,Los Angeles,Basketball,Basketball,2,26,52,CC
+Benjamin Taylor,2024-04-26,Houston,Gym,Dumbbell,3,60,180,Credit Card
+Isabella Lewis,2024-05-22,Chicago,Football,Goalkeeper Gloves,2,73,146,Cash
+Olivia Thompson,2024-06-02,New York,Basketball,Basketball Shoes,5,185,925,PayPal
+Sophia Taylor,2024-03-05,Los Angeles,Basketball,Basketball Shoes,2,84,168,Cash
+Isabella Hall,2024-04-13,Houston,Gym,Resistance Band,2,92,184,Cash
+Charlotte Lewis,2024-02-05,Houston,Football,Goalkeeper Gloves,4,73,292,Cash
+William Davis,2024-04-01,Houston,Basketball,Jersey,5,193,965,Cash
+John Jackson,2024-02-14,New York,Tennis,Tennis Bag,2,86,172,Paypal
+Matthew Johnson,2024-06-22,Los Angeles,Tennis,Tennis Ball,5,84,420,Paypal
+Mia Wilson,2024-04-08,Chicago,Football,Goalkeeper Gloves,2,100,200,CC
+Benjamin Anderson,2024-06-13,New York,Basketball,Jersey,2,37,74,Credit Card
+Amelia Smith,2024-06-20,New York,Gym,Resistance Band,5,64,320,Credit Card
+Amelia Johnson,2024-04-11,New York,Gym,Resistance Band,1,158,158,Cash
+Matthew Taylor,2024-06-15,Chicago,Tennis,Tennis Ball,2,153,306,CC
+Henry Jackson,2024-01-18,Los Angeles,Basketball,Jersey,4,82,328,CC
+Ethan Davis,2024-03-24,Houston,Gym,Yoga Mat,3,71,213,Paypal
+Evelyn Thomas,2024-03-11,New York,Basketball,Basketball Shoes,1,119,119,PayPal
+Matthew Martin,2024-06-13,Chicago,Basketball,Basketball Shoes,5,91,455,PayPal
+Harper White,2024-01-15,Los Angeles,Basketball,Basketball Shoes,4,150,600,Cash
+Abigail Thompson,2024-04-10,Chicago,Gym,Dumbbell,1,160,160,Credit Card
+Ethan Davis,2024-01-18,New York,Football,Goalkeeper Gloves,4,65,260,Credit Card
+Isabella Brown,2024-04-13,Chicago,Basketball,Basketball Shoes,1,68,68,CC
+Daniel Johnson,2024-06-13,Houston,Basketball,Jersey,1,96,96,Cash
+Benjamin King,2024-05-15,New York,Basketball,Basketball,4,115,460,PayPal
+Alexander Hall,2024-02-17,Houston,Basketball,Basketball,5,72,360,Credit Card
+Mia Thompson,2024-01-07,Houston,Gym,Yoga Mat,5,119,595,Paypal
+John White,2024-03-26,Los Angeles,Basketball,Basketball Shoes,3,174,522,Cash
+Amelia Walker,2024-05-10,Chicago,Football,Football Shoes,1,57,57,CC
+Alexander Wilson,2024-01-22,Los Angeles,Tennis,Tennis Bag,2,171,342,PayPal
+Michael Thomas,2024-03-18,Los Angeles,Gym,Yoga Mat,3,75,225,Credit Card
+Matthew White,2024-03-24,Houston,Gym,Resistance Band,2,77,154,PayPal
+Ethan Smith,2024-02-06,Chicago,Football,Football Shoes,3,142,426,PayPal
+William King,2024-03-15,Los Angeles,Football,Football Shoes,4,185,740,PayPal
+John Anderson,2024-02-04,Los Angeles,Basketball,Basketball,3,94,282,Credit Card
+James Jackson,2024-06-10,Houston,Basketball,Jersey,2,26,52,CC
+Olivia Davis,2024-02-25,Houston,Tennis,Tennis Racket,5,82,410,Paypal
+Ethan Brown,2024-02-14,New York,Basketball,Jersey,1,163,163,Paypal
+Olivia Smith,2024-06-16,Los Angeles,Basketball,Jersey,4,63,252,PayPal
+Harper Walker,2024-04-12,Chicago,Football,Goalkeeper Gloves,5,110,550,CC
+Evelyn Young,2024-01-07,Houston,Basketball,Jersey,5,132,660,Paypal
+Alexander Thompson,2024-05-20,Houston,Football,Football,4,160,640,Credit Card
+James White,2024-02-10,Houston,Football,Football,1,141,141,CC
+Evelyn Lewis,2024-05-05,Houston,Gym,Resistance Band,3,181,543,Paypal
+Alexander Thomas,2024-06-06,Los Angeles,Basketball,Basketball,4,191,764,Paypal
+Charlotte Walker,2024-04-12,New York,Football,Football,5,169,845,PayPal
+Harper Davis,2024-01-24,New York,Football,Football Shoes,1,156,156,Paypal
+Ethan Moore,2024-01-27,New York,Football,Football,1,181,181,Credit Card
+Benjamin Smith,2024-05-14,Houston,Gym,Resistance Band,3,118,354,Credit Card
+Daniel Moore,2024-06-28,Los Angeles,Basketball,Jersey,3,105,315,PayPal
+Harper Brown,2024-06-19,New York,Gym,Resistance Band,3,133,399,Paypal
+Isabella Hall,2024-02-07,Chicago,Gym,Dumbbell,2,96,192,Cash
+Sophia Young,2024-01-26,New York,Gym,Resistance Band,3,40,120,Cash
+Matthew Smith,2024-04-07,Houston,Football,Football Shoes,1,39,39,Cash
+Isabella Brown,2024-05-05,Los Angeles,Gym,Yoga Mat,5,154,770,Cash
+James Walker,2024-06-12,Chicago,Tennis,Tennis Racket,5,142,710,CC
+Sophia Taylor,2024-02-01,Chicago,Football,Goalkeeper Gloves,2,178,356,Cash
+Mia Taylor,2024-01-26,Houston,Gym,Resistance Band,4,47,188,PayPal
+John Johnson,2024-05-27,Los Angeles,Basketball,Basketball,5,132,660,CC
+Benjamin Harris,2024-03-13,Houston,Gym,Dumbbell,3,80,240,PayPal
+Ethan Harris,2024-01-13,Los Angeles,Gym,Resistance Band,3,95,285,Credit Card
+John Young,2024-06-09,Los Angeles,Tennis,Tennis Ball,5,85,425,Cash
+Isabella Thompson,2024-06-22,Chicago,Tennis,Tennis Racket,2,79,158,Credit Card
+Charlotte Harris,2024-06-11,Chicago,Football,Football Shoes,3,194,582,Credit Card
+Amelia Wilson,2024-04-10,Chicago,Gym,Resistance Band,2,59,118,Paypal
+Daniel Thompson,2024-06-28,New York,Gym,Resistance Band,3,89,267,CC
+Henry Davis,2024-03-09,Chicago,Football,Football,2,120,240,PayPal
+Sophia Johnson,2024-06-09,Los Angeles,Tennis,Tennis Racket,1,179,179,CC
+John White,2024-04-11,Houston,Basketball,Jersey,3,106,318,Paypal
+William Allen,2024-03-04,Los Angeles,Gym,Yoga Mat,1,91,91,Credit Card
+Michael Jackson,2024-05-04,New York,Football,Football Shoes,4,65,260,Credit Card
+John Brown,2024-01-30,Chicago,Gym,Yoga Mat,5,178,890,Cash
+Alexander Thompson,2024-02-12,Houston,Football,Football,4,166,664,PayPal
+Ethan Martin,2024-05-09,New York,Tennis,Tennis Racket,1,155,155,PayPal
+Daniel Anderson,2024-03-25,Chicago,Tennis,Tennis Racket,1,117,117,CC
+John Moore,2024-05-17,Los Angeles,Football,Goalkeeper Gloves,2,60,120,Cash
+Benjamin Lewis,2024-01-01,New York,Basketball,Basketball,1,88,88,PayPal
+Harper Wilson,2024-02-06,Houston,Basketball,Jersey,2,50,100,CC
+William Allen,2024-04-13,Chicago,Basketball,Basketball,5,183,915,Paypal
+Isabella Harris,2024-03-04,Los Angeles,Basketball,Basketball,5,168,840,Cash
+Mia Thomas,2024-03-18,Chicago,Basketball,Basketball,2,197,394,Paypal
+James King,2024-04-16,New York,Tennis,Tennis Ball,2,112,224,PayPal
+Harper King,2024-05-12,Houston,Football,Goalkeeper Gloves,5,95,475,Paypal
+Isabella Martin,2024-05-03,Houston,Basketball,Basketball,4,109,436,Cash
+William Taylor,2024-01-21,Los Angeles,Tennis,Tennis Bag,5,197,985,Credit Card
+Olivia Johnson,2024-06-18,Chicago,Football,Goalkeeper Gloves,1,70,70,PayPal
+William Taylor,2024-06-23,Houston,Tennis,Tennis Ball,3,144,432,PayPal
+Harper Smith,2024-01-28,New York,Tennis,Tennis Racket,4,161,644,CC
+Matthew Hall,2024-04-05,Houston,Basketball,Basketball,3,71,213,PayPal
+Sophia Lewis,2024-02-08,Houston,Basketball,Basketball,3,174,522,Cash
+Evelyn Hall,2024-06-24,Houston,Basketball,Basketball Shoes,3,139,417,PayPal
+Benjamin Harris,2024-03-09,New York,Tennis,Tennis Ball,2,98,196,PayPal
+Matthew Moore,2024-02-07,Houston,Football,Football Shoes,2,115,230,Cash
+Emma Allen,2024-02-25,Chicago,Gym,Dumbbell,1,124,124,Credit Card
+James Thompson,2024-05-14,Los Angeles,Football,Football,2,199,398,Paypal
+Benjamin Lewis,2024-04-26,Los Angeles,Tennis,Tennis Ball,5,142,710,CC
+Alexander Smith,2024-03-16,Los Angeles,Tennis,Tennis Ball,2,154,308,Credit Card
+Alexander Walker,2024-05-29,Los Angeles,Tennis,Tennis Bag,1,92,92,Cash
+Charlotte Lewis,2024-02-29,Houston,Tennis,Tennis Racket,4,200,800,PayPal
+Sophia Thomas,2024-04-03,Los Angeles,Tennis,Tennis Racket,5,43,215,PayPal
+Emma Smith,2024-03-15,New York,Football,Football,4,170,680,PayPal
+Michael White,2024-02-15,Los Angeles,Football,Football Shoes,1,105,105,CC
+John Thomas,2024-01-29,Houston,Tennis,Tennis Racket,4,66,264,Cash
+Sophia King,2024-03-22,Chicago,Tennis,Tennis Bag,5,92,460,Credit Card
+Emma Moore,2024-02-08,New York,Gym,Resistance Band,4,154,616,CC
+Charlotte Young,2024-01-31,Houston,Football,Goalkeeper Gloves,2,70,140,CC
+Alexander Young,2024-04-11,New York,Basketball,Jersey,5,176,880,Paypal
+Emma Martin,2024-01-29,Houston,Gym,Dumbbell,1,38,38,PayPal
+William Johnson,2024-06-09,Houston,Tennis,Tennis Ball,3,93,279,Paypal
+Isabella Thompson,2024-04-17,New York,Football,Goalkeeper Gloves,4,97,388,Paypal
+Daniel Young,2024-05-09,New York,Basketball,Jersey,1,94,94,Cash
+James Jackson,2024-02-15,Los Angeles,Football,Football Shoes,3,176,528,Credit Card
+Alexander Thompson,2024-05-29,Los Angeles,Gym,Yoga Mat,1,110,110,Credit Card
+Mia Taylor,2024-06-10,Chicago,Basketball,Basketball,1,169,169,Paypal
+Olivia King,2024-06-09,New York,Tennis,Tennis Bag,4,21,84,PayPal
+Daniel Brown,2024-02-26,New York,Basketball,Jersey,2,101,202,CC
+Matthew White,2024-05-20,Chicago,Tennis,Tennis Racket,5,161,805,Credit Card
+Amelia Smith,2024-06-25,Los Angeles,Basketball,Jersey,4,138,552,Credit Card
+Emma Davis,2024-02-05,Chicago,Basketball,Basketball,1,151,151,Cash
+Charlotte Hall,2024-04-20,Los Angeles,Football,Goalkeeper Gloves,2,82,164,Cash
+William Taylor,2024-03-05,Houston,Tennis,Tennis Ball,3,126,378,PayPal
+Harper Walker,2024-05-19,Houston,Gym,Resistance Band,3,199,597,Cash
+Amelia Harris,2024-06-18,Los Angeles,Tennis,Tennis Racket,2,91,182,Credit Card
+Amelia Wilson,2024-01-22,Chicago,Basketball,Basketball,4,81,324,Cash
+Harper Young,2024-02-08,Los Angeles,Football,Football Shoes,3,99,297,Paypal
+Daniel Thompson,2024-02-24,Los Angeles,Gym,Yoga Mat,1,71,71,Cash
+Ethan Moore,2024-02-01,New York,Tennis,Tennis Bag,4,83,332,Credit Card
+James Walker,2024-04-15,New York,Football,Goalkeeper Gloves,5,140,700,Cash
+Benjamin Hall,2024-01-22,New York,Football,Goalkeeper Gloves,3,103,309,CC
+Ethan Lewis,2024-04-07,Los Angeles,Tennis,Tennis Bag,4,192,768,Cash
+Michael Walker,2024-01-26,Houston,Basketball,Basketball Shoes,2,49,98,Paypal
+Charlotte Taylor,2024-01-22,Chicago,Basketball,Basketball,5,196,980,CC
+Evelyn Walker,2024-02-03,Houston,Gym,Dumbbell,5,130,650,Credit Card
+Daniel White,2024-03-28,Chicago,Gym,Dumbbell,5,46,230,Cash
+Benjamin Young,2024-05-06,New York,Tennis,Tennis Racket,3,138,414,Paypal
+Isabella Young,2024-04-05,Los Angeles,Football,Goalkeeper Gloves,1,122,122,CC
+Henry Thompson,2024-02-16,Houston,Basketball,Basketball Shoes,2,122,244,Paypal
+Henry Davis,2024-05-22,Houston,Gym,Yoga Mat,3,137,411,Credit Card
+Henry White,2024-05-30,Chicago,Football,Football Shoes,4,130,520,Cash
+William Thomas,2024-04-29,New York,Gym,Dumbbell,2,186,372,Paypal
+Emma Moore,2024-05-26,New York,Tennis,Tennis Bag,3,64,192,CC
+Sophia Lewis,2024-06-28,Chicago,Basketball,Jersey,1,125,125,CC
+Charlotte King,2024-05-19,Chicago,Football,Football,1,158,158,CC
+Michael Thompson,2024-01-28,Los Angeles,Gym,Yoga Mat,1,140,140,Credit Card
+Benjamin Martin,2024-05-30,Chicago,Football,Football,2,59,118,CC
+Charlotte Moore,2024-06-24,New York,Basketball,Basketball,1,36,36,Paypal
+James Martin,2024-06-11,Houston,Football,Football Shoes,3,186,558,Paypal
+Henry Young,2024-02-19,Houston,Gym,Dumbbell,5,200,1000,Cash
+William Anderson,2024-02-02,Los Angeles,Tennis,Tennis Racket,4,90,360,PayPal
+Harper Davis,2024-01-26,Houston,Basketball,Basketball,4,87,348,Cash
+James Taylor,2024-01-25,Houston,Tennis,Tennis Bag,3,71,213,PayPal
+Harper Martin,2024-06-20,Chicago,Tennis,Tennis Bag,4,194,776,CC
+James Hall,2024-04-26,Los Angeles,Basketball,Jersey,1,40,40,Credit Card
+James White,2024-04-23,New York,Basketball,Basketball,4,107,428,CC
+Abigail Wilson,2024-04-28,Houston,Basketball,Basketball Shoes,1,81,81,Credit Card
+Amelia Walker,2024-03-17,Chicago,Tennis,Tennis Bag,2,180,360,PayPal
+Amelia Wilson,2024-03-28,Houston,Gym,Dumbbell,1,138,138,Credit Card
+Abigail White,2024-06-06,Los Angeles,Football,Goalkeeper Gloves,2,162,324,PayPal
+Benjamin Smith,2024-03-13,Houston,Tennis,Tennis Racket,4,127,508,CC
+Isabella White,2024-04-26,Los Angeles,Football,Football Shoes,1,102,102,CC
+Amelia Johnson,2024-02-20,Chicago,Gym,Resistance Band,3,94,282,Paypal
+William Wilson,2024-05-31,Chicago,Football,Football Shoes,5,184,920,Credit Card
+John Lewis,2024-03-22,Houston,Gym,Yoga Mat,1,88,88,PayPal
+Amelia Allen,2024-05-11,Los Angeles,Basketball,Basketball,2,157,314,PayPal
+Amelia Wilson,2024-04-21,Chicago,Football,Football,4,124,496,PayPal
+Sophia Smith,2024-01-06,New York,Gym,Dumbbell,4,120,480,PayPal
+Abigail King,2024-03-01,New York,Gym,Resistance Band,4,178,712,CC
+John Taylor,2024-03-18,Chicago,Tennis,Tennis Racket,3,175,525,Credit Card
+Charlotte Harris,2024-04-06,Los Angeles,Tennis,Tennis Ball,4,153,612,Credit Card
+Henry White,2024-02-08,Houston,Football,Football,5,131,655,CC
+Charlotte King,2024-06-13,Los Angeles,Tennis,Tennis Racket,2,87,174,CC
+Ethan Walker,2024-03-24,Chicago,Gym,Resistance Band,3,97,291,Cash
+Emma Harris,2024-05-11,Los Angeles,Tennis,Tennis Bag,1,143,143,CC
+Charlotte Thompson,2024-02-04,New York,Football,Goalkeeper Gloves,4,110,440,PayPal
+Mia Davis,2024-02-04,Los Angeles,Tennis,Tennis Bag,1,117,117,Paypal
+Harper White,2024-02-02,Houston,Football,Football,5,70,350,CC
+Harper Moore,2024-02-02,Houston,Football,Goalkeeper Gloves,3,152,456,Credit Card
+John Lewis,2024-01-28,Chicago,Basketball,Jersey,2,49,98,PayPal
+Henry Taylor,2024-01-23,Los Angeles,Gym,Dumbbell,3,112,336,Credit Card
+Amelia Thomas,2024-02-03,Los Angeles,Gym,Dumbbell,4,96,384,PayPal
+Emma Lewis,2024-04-15,New York,Gym,Yoga Mat,3,88,264,Cash
+Abigail Hall,2024-04-25,Houston,Basketball,Basketball,2,137,274,PayPal
+Olivia Brown,2024-02-27,Los Angeles,Gym,Resistance Band,2,105,210,CC
+Emma Taylor,2024-06-10,Chicago,Tennis,Tennis Ball,5,184,920,CC
+Michael Brown,2024-05-10,Chicago,Basketball,Jersey,1,148,148,CC
+Daniel Young,2024-02-05,Chicago,Gym,Yoga Mat,5,122,610,Cash
+Harper Young,2024-05-23,Los Angeles,Basketball,Jersey,2,40,80,Credit Card
+Harper Johnson,2024-04-28,Los Angeles,Gym,Yoga Mat,5,136,680,Cash
+Isabella Lewis,2024-05-25,Chicago,Tennis,Tennis Racket,3,56,168,Credit Card
+Charlotte Walker,2024-04-24,New York,Tennis,Tennis Racket,1,171,171,Credit Card
+John Wilson,2024-02-03,Los Angeles,Tennis,Tennis Racket,4,167,668,Credit Card
+Ethan Walker,2024-04-12,Chicago,Basketball,Basketball,1,80,80,PayPal
+Olivia Davis,2024-06-28,Los Angeles,Gym,Dumbbell,5,107,535,PayPal
+Sophia Martin,2024-06-29,Chicago,Gym,Yoga Mat,1,98,98,Credit Card
+James Brown,2024-05-11,Los Angeles,Gym,Dumbbell,3,148,444,Paypal
+James Hall,2024-04-21,Los Angeles,Basketball,Basketball,1,185,185,Paypal
+Benjamin Martin,2024-04-04,Houston,Gym,Yoga Mat,3,69,207,Paypal
+John Hall,2024-06-09,Chicago,Tennis,Tennis Racket,1,179,179,Cash
+Sophia Lewis,2024-01-04,Chicago,Football,Football,5,48,240,PayPal
+Charlotte Wilson,2024-05-27,Los Angeles,Gym,Yoga Mat,2,87,174,Credit Card
+Harper Young,2024-03-16,Houston,Tennis,Tennis Bag,2,89,178,Paypal
+Michael Taylor,2024-02-02,Los Angeles,Football,Goalkeeper Gloves,3,171,513,PayPal
+Harper Young,2024-05-16,Los Angeles,Gym,Resistance Band,4,69,276,Paypal
+Isabella Harris,2024-05-13,Houston,Tennis,Tennis Bag,2,131,262,PayPal
+Alexander Brown,2024-06-19,Los Angeles,Basketball,Basketball Shoes,5,21,105,PayPal
+William Moore,2024-04-09,Houston,Tennis,Tennis Racket,1,170,170,Cash
+John Allen,2024-05-04,Chicago,Gym,Yoga Mat,4,196,784,Cash
+John Davis,2024-06-01,Chicago,Basketball,Basketball Shoes,3,98,294,Credit Card
+Henry Moore,2024-03-05,New York,Football,Football,1,127,127,Cash
+Matthew Thompson,2024-03-19,New York,Gym,Yoga Mat,2,55,110,CC
+William Hall,2024-05-27,Chicago,Tennis,Tennis Ball,2,170,340,Cash
+Matthew Walker,2024-06-24,New York,Gym,Resistance Band,3,196,588,Credit Card
+Sophia Anderson,2024-01-15,Los Angeles,Basketball,Basketball,1,42,42,Cash
+Olivia Smith,2024-01-07,Chicago,Football,Goalkeeper Gloves,4,154,616,Cash
+Abigail Jackson,2024-04-27,Houston,Basketball,Basketball Shoes,4,139,556,PayPal
+James Lewis,2024-06-10,Chicago,Basketball,Jersey,5,124,620,PayPal
+Emma Davis,2024-01-09,Chicago,Gym,Resistance Band,5,61,305,Cash
+Alexander Johnson,2024-06-10,Chicago,Tennis,Tennis Bag,1,190,190,Paypal
+Amelia Lewis,2024-02-21,New York,Gym,Dumbbell,1,84,84,PayPal
+James Moore,2024-03-12,Los Angeles,Tennis,Tennis Bag,4,22,88,Credit Card
+Michael Johnson,2024-04-14,Los Angeles,Tennis,Tennis Ball,1,107,107,Credit Card
+William Smith,2024-02-02,New York,Basketball,Basketball,2,113,226,Cash
+Matthew King,2024-02-22,New York,Football,Goalkeeper Gloves,2,185,370,PayPal
+Daniel Davis,2024-04-03,Los Angeles,Gym,Yoga Mat,5,95,475,Credit Card
+Charlotte Smith,2024-01-17,New York,Gym,Yoga Mat,5,190,950,Paypal
+Ethan Hall,2024-03-30,Chicago,Football,Football Shoes,3,77,231,Credit Card
+Amelia Allen,2024-04-27,New York,Football,Football,3,105,315,CC
+Charlotte Taylor,2024-03-12,Houston,Football,Football,4,176,704,Credit Card
+Michael Johnson,2024-04-12,Chicago,Basketball,Jersey,1,85,85,Paypal
+Amelia Moore,2024-03-18,New York,Tennis,Tennis Racket,5,28,140,Credit Card
+Ethan Lewis,2024-03-01,New York,Tennis,Tennis Ball,3,85,255,PayPal
+Benjamin Anderson,2024-05-13,Chicago,Gym,Resistance Band,3,95,285,Credit Card
+Emma Hall,2024-04-11,Houston,Football,Goalkeeper Gloves,2,150,300,Credit Card
+Benjamin White,2024-05-17,Chicago,Tennis,Tennis Bag,2,116,232,Paypal
+Mia Taylor,2024-02-17,Chicago,Tennis,Tennis Ball,4,151,604,Cash
+Sophia Walker,2024-04-03,New York,Football,Goalkeeper Gloves,5,84,420,PayPal
+Mia Lewis,2024-05-20,Chicago,Football,Football,4,175,700,CC
+Benjamin King,2024-02-05,Chicago,Football,Goalkeeper Gloves,2,135,270,Cash
+Abigail Moore,2024-02-18,Los Angeles,Football,Football Shoes,3,169,507,Cash
+Abigail Young,2024-06-25,Chicago,Football,Football,3,77,231,Credit Card
+Olivia Allen,2024-06-28,Houston,Football,Football Shoes,5,81,405,Paypal
+Benjamin Walker,2024-02-19,Chicago,Tennis,Tennis Racket,5,199,995,PayPal
+Matthew White,2024-05-01,Los Angeles,Tennis,Tennis Bag,2,118,236,CC
+Abigail Harris,2024-04-01,New York,Football,Football Shoes,3,173,519,CC
+Mia Walker,2024-05-17,Houston,Football,Goalkeeper Gloves,1,31,31,Credit Card
+Harper Jackson,2024-05-02,Houston,Gym,Resistance Band,2,92,184,Paypal
+John Taylor,2024-06-02,Houston,Tennis,Tennis Bag,1,57,57,PayPal
+Mia Hall,2024-02-15,Los Angeles,Football,Football,3,70,210,Credit Card
+Evelyn Walker,2024-06-14,New York,Football,Football,5,56,280,CC
+Alexander Allen,2024-03-09,Houston,Gym,Dumbbell,2,136,272,Credit Card
+Emma Brown,2024-02-19,Los Angeles,Football,Goalkeeper Gloves,1,99,99,Paypal
+Evelyn Allen,2024-02-20,Houston,Gym,Dumbbell,1,47,47,CC
+Harper Thomas,2024-01-23,Chicago,Football,Football Shoes,2,179,358,CC
+Emma Lewis,2024-01-23,Los Angeles,Tennis,Tennis Bag,5,155,775,PayPal
+Daniel Wilson,2024-03-07,Chicago,Gym,Resistance Band,3,48,144,Paypal
+Michael Hall,2024-03-02,Chicago,Football,Goalkeeper Gloves,5,80,400,Paypal
+Daniel Thompson,2024-05-17,Los Angeles,Basketball,Basketball Shoes,4,140,560,Paypal
+James Young,2024-02-02,Los Angeles,Football,Goalkeeper Gloves,4,85,340,Credit Card
+Sophia Allen,2024-03-12,Houston,Football,Football Shoes,2,168,336,Paypal
+William Harris,2024-05-07,Los Angeles,Gym,Dumbbell,2,30,60,Credit Card
+Daniel Hall,2024-02-14,Chicago,Basketball,Basketball Shoes,5,58,290,Credit Card
+Evelyn Jackson,2024-05-16,Houston,Basketball,Jersey,5,86,430,Paypal
+Ethan Lewis,2024-03-20,Houston,Basketball,Basketball,1,118,118,PayPal
+William Hall,2024-02-22,Chicago,Tennis,Tennis Ball,5,90,450,Cash
+Abigail Lewis,2024-03-31,Chicago,Basketball,Basketball Shoes,3,187,561,Paypal
+Matthew Allen,2024-02-20,New York,Football,Goalkeeper Gloves,4,89,356,CC
+Olivia Brown,2024-05-14,Chicago,Gym,Dumbbell,4,42,168,CC
+Evelyn White,2024-01-16,Chicago,Gym,Yoga Mat,2,147,294,Paypal
+Evelyn Thompson,2024-03-29,New York,Gym,Resistance Band,3,90,270,Credit Card
+Olivia Anderson,2024-03-03,Chicago,Football,Goalkeeper Gloves,4,152,608,PayPal
+Abigail Johnson,2024-03-20,Los Angeles,Basketball,Basketball,3,73,219,Paypal
+Alexander Brown,2024-03-14,New York,Football,Football Shoes,4,77,308,CC
+William Jackson,2024-06-26,Los Angeles,Football,Football Shoes,3,149,447,Paypal
+Harper Johnson,2024-05-31,Houston,Tennis,Tennis Bag,3,174,522,Credit Card
+Amelia Walker,2024-04-30,Los Angeles,Football,Football Shoes,3,105,315,CC
+Sophia Smith,2024-06-17,Houston,Gym,Dumbbell,5,87,435,PayPal
+Henry Thompson,2024-02-27,Houston,Tennis,Tennis Bag,1,50,50,Cash
+Amelia Young,2024-06-08,New York,Gym,Dumbbell,3,112,336,CC
+Mia Johnson,2024-05-24,Los Angeles,Basketball,Basketball Shoes,1,131,131,Paypal
+Evelyn Young,2024-05-16,Chicago,Football,Goalkeeper Gloves,3,133,399,Cash
+Isabella Thompson,2024-02-03,New York,Gym,Dumbbell,3,52,156,PayPal
+Evelyn Anderson,2024-02-29,Los Angeles,Tennis,Tennis Racket,1,102,102,Cash
+Matthew Smith,2024-01-06,Chicago,Tennis,Tennis Bag,5,131,655,Paypal
+Matthew Harris,2024-01-05,Los Angeles,Gym,Yoga Mat,4,147,588,Credit Card
+James Young,2024-01-15,Chicago,Football,Football,1,167,167,PayPal
+Olivia Taylor,2024-05-09,Los Angeles,Basketball,Jersey,4,96,384,Paypal
+Sophia Wilson,2024-04-08,Houston,Basketball,Basketball,2,126,252,CC
+Sophia Taylor,2024-03-20,Houston,Football,Football Shoes,5,32,160,Paypal
+Alexander Wilson,2024-03-22,New York,Basketball,Basketball Shoes,3,94,282,PayPal
+Matthew Jackson,2024-05-31,Chicago,Gym,Dumbbell,2,192,384,PayPal
+John Smith,2024-05-17,Houston,Gym,Dumbbell,2,51,102,Cash
+Evelyn Davis,2024-06-19,Chicago,Football,Football Shoes,1,35,35,CC
+Evelyn King,2024-06-28,Houston,Gym,Resistance Band,5,145,725,Credit Card
+Alexander Anderson,2024-06-10,Houston,Tennis,Tennis Bag,4,106,424,CC
+Benjamin Harris,2024-06-13,Los Angeles,Gym,Dumbbell,1,156,156,CC
+James Harris,2024-01-04,New York,Football,Football Shoes,5,98,490,Cash
+Charlotte Young,2024-05-18,New York,Tennis,Tennis Ball,1,67,67,Credit Card
+Evelyn King,2024-06-16,Los Angeles,Football,Football,2,138,276,Cash
+Emma King,2024-04-21,Chicago,Gym,Yoga Mat,1,107,107,Cash
+Charlotte Martin,2024-04-20,Los Angeles,Basketball,Jersey,5,191,955,PayPal
+Isabella Martin,2024-03-01,Los Angeles,Football,Football,2,69,138,CC
+Henry Jackson,2024-05-17,Los Angeles,Gym,Yoga Mat,2,36,72,Credit Card
+Daniel Anderson,2024-04-03,New York,Tennis,Tennis Ball,3,122,366,Credit Card
+Charlotte Hall,2024-02-19,Chicago,Tennis,Tennis Racket,1,34,34,Credit Card
+Amelia Harris,2024-06-07,Houston,Football,Football,4,107,428,CC
+Benjamin Allen,2024-04-20,Houston,Basketball,Jersey,1,182,182,Cash
+Evelyn Davis,2024-02-07,New York,Football,Football Shoes,3,104,312,Credit Card
+Ethan King,2024-04-17,Los Angeles,Football,Football,3,114,342,Paypal
+Alexander Moore,2024-05-06,Chicago,Gym,Yoga Mat,3,86,258,CC
+Michael Martin,2024-03-05,New York,Basketball,Basketball Shoes,4,72,288,Credit Card
+Olivia Smith,2024-06-23,Houston,Basketball,Basketball,2,96,192,Cash
+Evelyn Allen,2024-02-06,Los Angeles,Football,Football Shoes,3,73,219,PayPal
+John Johnson,2024-01-26,New York,Football,Goalkeeper Gloves,3,68,204,CC
+William Brown,2024-01-25,Chicago,Gym,Resistance Band,1,67,67,PayPal
+Evelyn Johnson,2024-02-08,Chicago,Basketball,Basketball Shoes,2,92,184,Cash
+Daniel Davis,2024-01-05,Los Angeles,Basketball,Basketball,3,48,144,Credit Card
+Benjamin Harris,2024-02-06,New York,Gym,Resistance Band,4,106,424,Cash
+Charlotte Lewis,2024-01-04,Los Angeles,Tennis,Tennis Racket,5,193,965,CC
+Emma Brown,2024-01-04,New York,Basketball,Basketball,4,28,112,CC
+Alexander Thomas,2024-01-16,New York,Football,Goalkeeper Gloves,4,39,156,Paypal
+Ethan Walker,2024-01-23,Houston,Tennis,Tennis Ball,5,131,655,PayPal
+Amelia Moore,2024-03-29,Los Angeles,Football,Football Shoes,3,94,282,Cash
+Mia Martin,2024-04-12,Chicago,Tennis,Tennis Racket,2,159,318,Cash
+Harper Smith,2024-02-13,Houston,Tennis,Tennis Racket,5,30,150,Credit Card
+Sophia Hall,2024-06-15,Los Angeles,Tennis,Tennis Bag,1,56,56,CC
+William Davis,2024-03-21,Chicago,Gym,Resistance Band,5,45,225,PayPal
+Emma Wilson,2024-02-29,Houston,Football,Goalkeeper Gloves,4,109,436,Credit Card
+Daniel King,2024-03-07,Los Angeles,Football,Football Shoes,3,162,486,CC
+Matthew Thomas,2024-02-28,Chicago,Tennis,Tennis Ball,2,32,64,Paypal
+Abigail Martin,2024-03-05,Houston,Basketball,Basketball,1,71,71,Paypal
+Evelyn Thompson,2024-03-14,Chicago,Gym,Resistance Band,1,148,148,Paypal
+Alexander Wilson,2024-06-26,New York,Football,Goalkeeper Gloves,2,155,310,CC
+Charlotte Anderson,2024-04-19,Chicago,Gym,Resistance Band,1,125,125,CC
+Amelia Thomas,2024-02-15,Chicago,Tennis,Tennis Ball,2,29,58,PayPal
+Michael Jackson,2024-05-12,Houston,Tennis,Tennis Ball,4,20,80,Credit Card
+Sophia Johnson,2024-02-03,New York,Gym,Resistance Band,3,129,387,CC
+Charlotte Taylor,2024-04-21,Chicago,Gym,Dumbbell,3,37,111,PayPal
+James Thompson,2024-04-26,Houston,Tennis,Tennis Bag,5,147,735,PayPal
+Harper White,2024-04-03,Chicago,Tennis,Tennis Bag,1,112,112,Cash
+Benjamin Taylor,2024-01-30,New York,Gym,Resistance Band,1,81,81,Cash
+William Jackson,2024-06-03,Chicago,Basketball,Basketball Shoes,4,28,112,PayPal
+Amelia Davis,2024-06-06,Chicago,Gym,Resistance Band,4,143,572,Paypal
+Evelyn Walker,2024-06-24,Chicago,Basketball,Basketball,3,135,405,Credit Card
+Henry Johnson,2024-03-10,Los Angeles,Gym,Yoga Mat,5,24,120,Credit Card
+Emma Harris,2024-01-04,Los Angeles,Basketball,Jersey,1,124,124,Credit Card
+John Smith,2024-03-02,Chicago,Basketball,Basketball,3,178,534,Cash
+Charlotte Hall,2024-06-06,Los Angeles,Football,Football Shoes,3,170,510,PayPal
+Daniel Johnson,2024-04-16,Houston,Tennis,Tennis Ball,5,20,100,Paypal
+Benjamin Taylor,2024-06-19,New York,Gym,Resistance Band,1,113,113,Credit Card
+Sophia Moore,2024-06-17,Los Angeles,Gym,Dumbbell,4,163,652,Paypal
+Sophia Anderson,2024-04-19,Houston,Football,Football Shoes,4,95,380,Cash
+Henry Anderson,2024-02-16,Houston,Football,Football Shoes,5,95,475,PayPal
+James Hall,2024-04-23,Chicago,Football,Goalkeeper Gloves,3,154,462,Credit Card
+Ethan Taylor,2024-01-18,Los Angeles,Tennis,Tennis Racket,4,44,176,Credit Card
+Henry Thomas,2024-06-17,Los Angeles,Tennis,Tennis Bag,1,198,198,Paypal
+Evelyn Allen,2024-01-23,New York,Basketball,Basketball Shoes,5,64,320,Credit Card
+Evelyn Smith,2024-03-09,Los Angeles,Tennis,Tennis Ball,3,81,243,Cash
+Emma Smith,2024-06-10,Chicago,Tennis,Tennis Ball,1,116,116,Cash
+John Hall,2024-01-15,Chicago,Football,Football,5,124,620,Paypal
+William Thomas,2024-06-11,Chicago,Tennis,Tennis Racket,1,73,73,Paypal
+Emma Jackson,2024-04-12,Los Angeles,Tennis,Tennis Ball,5,85,425,Paypal
+Harper Taylor,2024-05-14,Chicago,Football,Football Shoes,2,130,260,CC
+Daniel King,2024-06-21,Houston,Gym,Dumbbell,3,71,213,PayPal
+Amelia Thompson,2024-05-26,Chicago,Gym,Resistance Band,5,139,695,CC
+John Young,2024-03-27,Houston,Tennis,Tennis Bag,1,28,28,Credit Card
+Alexander White,2024-05-14,Los Angeles,Basketball,Jersey,4,176,704,Credit Card
+John Davis,2024-06-24,Chicago,Tennis,Tennis Ball,4,108,432,Cash
+Daniel Anderson,2024-05-14,Los Angeles,Football,Goalkeeper Gloves,5,71,355,Credit Card
+Michael Johnson,2024-06-09,Chicago,Football,Football,5,182,910,PayPal
+Mia Moore,2024-03-27,Houston,Basketball,Basketball,3,50,150,Paypal
+William Jackson,2024-05-27,Houston,Gym,Yoga Mat,2,155,310,Cash
+Isabella Davis,2024-05-30,Chicago,Gym,Dumbbell,3,104,312,CC
+Olivia Harris,2024-05-15,Houston,Basketball,Basketball,1,94,94,CC
+Henry King,2024-06-27,Chicago,Basketball,Basketball,5,196,980,Cash
+Amelia Jackson,2024-05-21,Houston,Basketball,Jersey,1,181,181,Paypal
+William Young,2024-04-09,Los Angeles,Gym,Resistance Band,5,68,340,Credit Card
+Evelyn Anderson,2024-06-21,Los Angeles,Basketball,Jersey,3,186,558,Credit Card
+Harper Thomas,2024-05-09,New York,Gym,Dumbbell,3,186,558,CC
+James Davis,2024-01-19,New York,Gym,Yoga Mat,4,80,320,Credit Card
+Abigail Smith,2024-04-11,Chicago,Football,Football,5,144,720,Cash
+Daniel Jackson,2024-02-24,Los Angeles,Basketball,Basketball Shoes,5,195,975,PayPal
+John Allen,2024-02-07,New York,Tennis,Tennis Bag,3,74,222,Credit Card
+Evelyn Johnson,2024-06-19,Los Angeles,Gym,Yoga Mat,2,154,308,CC
+Emma Thompson,2024-06-23,Houston,Basketball,Basketball Shoes,4,121,484,PayPal
+Mia King,2024-02-09,Houston,Football,Football,5,43,215,Cash
+Evelyn White,2024-01-22,New York,Tennis,Tennis Bag,5,191,955,Cash
+Henry Smith,2024-06-22,New York,Football,Goalkeeper Gloves,2,195,390,Paypal
+Abigail Thomas,2024-05-21,New York,Football,Goalkeeper Gloves,3,112,336,Credit Card
+James Smith,2024-01-27,Los Angeles,Football,Goalkeeper Gloves,2,94,188,CC
+Evelyn King,2024-03-02,Chicago,Basketball,Basketball,4,42,168,PayPal
+Benjamin Jackson,2024-02-15,Los Angeles,Tennis,Tennis Racket,4,164,656,Paypal
+James Wilson,2024-04-02,New York,Tennis,Tennis Ball,3,55,165,CC
+Henry Davis,2024-03-10,Los Angeles,Basketball,Basketball Shoes,1,169,169,PayPal
+Evelyn Brown,2024-05-30,Houston,Basketball,Basketball,3,85,255,Cash
+Henry Brown,2024-03-29,Houston,Gym,Dumbbell,3,61,183,Cash
+Alexander Anderson,2024-05-24,New York,Football,Football Shoes,3,58,174,Cash
+Evelyn Allen,2024-03-09,Chicago,Basketball,Jersey,3,88,264,CC
+Amelia Martin,2024-05-13,New York,Tennis,Tennis Racket,1,122,122,PayPal
+Matthew King,2024-04-12,Los Angeles,Gym,Yoga Mat,2,127,254,PayPal
+Amelia Lewis,2024-03-07,New York,Gym,Yoga Mat,4,32,128,Credit Card
+Sophia Johnson,2024-06-13,Chicago,Basketball,Basketball,1,163,163,Credit Card
+John Davis,2024-01-21,Chicago,Basketball,Basketball Shoes,2,187,374,Paypal
+Benjamin Thomas,2024-01-06,Los Angeles,Football,Football Shoes,4,42,168,Cash
+Benjamin White,2024-01-21,Los Angeles,Football,Goalkeeper Gloves,2,111,222,Cash
+James Martin,2024-01-01,Houston,Football,Goalkeeper Gloves,2,166,332,Paypal
+John Jackson,2024-05-15,Houston,Gym,Yoga Mat,5,97,485,Paypal
+Charlotte White,2024-04-11,Los Angeles,Gym,Dumbbell,5,23,115,CC
+Alexander Moore,2024-02-29,Chicago,Basketball,Jersey,3,73,219,Cash
+Olivia Davis,2024-05-24,Los Angeles,Gym,Resistance Band,1,39,39,CC
+Matthew Harris,2024-04-22,Chicago,Gym,Yoga Mat,2,158,316,Credit Card
+Ethan Lewis,2024-06-05,Chicago,Gym,Resistance Band,4,41,164,Credit Card
+William Davis,2024-01-24,Chicago,Gym,Yoga Mat,5,100,500,CC
+Amelia Martin,2024-05-23,Chicago,Tennis,Tennis Bag,2,36,72,CC
+James Taylor,2024-03-16,Chicago,Gym,Yoga Mat,3,31,93,CC
+Evelyn Taylor,2024-05-18,New York,Gym,Yoga Mat,5,156,780,Paypal
+Ethan Harris,2024-03-17,Los Angeles,Football,Football,1,186,186,Paypal
+Matthew Thompson,2024-04-19,Chicago,Basketball,Jersey,2,64,128,Credit Card
+Emma Allen,2024-01-22,Los Angeles,Tennis,Tennis Ball,1,48,48,CC
+Ethan Moore,2024-02-16,Los Angeles,Tennis,Tennis Ball,3,146,438,Cash
+Abigail Johnson,2024-05-03,Houston,Basketball,Jersey,2,119,238,CC
+John Taylor,2024-05-01,New York,Basketball,Basketball Shoes,1,133,133,Paypal
+Henry White,2024-02-11,Houston,Basketball,Jersey,3,20,60,Cash
+Abigail Brown,2024-03-15,Chicago,Football,Football,5,56,280,Paypal
+Evelyn Young,2024-04-10,New York,Gym,Dumbbell,4,108,432,Credit Card
+Sophia Harris,2024-05-24,Chicago,Tennis,Tennis Racket,2,41,82,PayPal
+Amelia White,2024-03-07,Chicago,Tennis,Tennis Racket,3,41,123,Credit Card
+Harper King,2024-02-23,Houston,Tennis,Tennis Bag,4,71,284,Credit Card
+Charlotte Davis,2024-06-17,Chicago,Gym,Yoga Mat,3,179,537,Credit Card
+Evelyn Martin,2024-03-06,New York,Football,Football,4,94,376,PayPal
+Matthew Johnson,2024-02-17,New York,Football,Football Shoes,5,117,585,PayPal
+Sophia Brown,2024-05-04,Chicago,Football,Football,3,80,240,Credit Card
+Daniel King,2024-03-25,Chicago,Tennis,Tennis Bag,4,160,640,PayPal
+Harper Thompson,2024-06-21,Houston,Tennis,Tennis Racket,2,123,246,Cash
+Abigail Harris,2024-05-03,Los Angeles,Tennis,Tennis Bag,5,92,460,PayPal
+Charlotte Young,2024-04-04,Los Angeles,Tennis,Tennis Bag,5,52,260,CC
+Matthew Smith,2024-02-08,New York,Tennis,Tennis Racket,2,26,52,Paypal
+Olivia Lewis,2024-05-06,Houston,Tennis,Tennis Racket,2,81,162,PayPal
+Charlotte Lewis,2024-04-08,Chicago,Basketball,Basketball,5,76,380,Paypal
+Benjamin Hall,2024-06-22,New York,Basketball,Basketball,5,77,385,PayPal
+Daniel Anderson,2024-01-12,Chicago,Football,Football,3,29,87,CC
+Harper White,2024-06-19,Houston,Tennis,Tennis Bag,4,119,476,CC
+Olivia Thomas,2024-03-02,Los Angeles,Gym,Yoga Mat,3,132,396,Credit Card
+James Martin,2024-02-20,New York,Gym,Yoga Mat,2,184,368,PayPal
+Abigail King,2024-05-09,New York,Basketball,Jersey,2,69,138,Paypal
+Matthew White,2024-06-14,New York,Basketball,Basketball,4,83,332,Credit Card
+Emma Taylor,2024-05-01,New York,Tennis,Tennis Bag,1,100,100,PayPal
+Abigail Moore,2024-01-16,Houston,Gym,Yoga Mat,2,108,216,Credit Card
+Ethan Wilson,2024-05-01,Chicago,Gym,Dumbbell,3,124,372,CC
+Harper Jackson,2024-01-27,Houston,Tennis,Tennis Ball,1,49,49,Paypal
+Alexander Lewis,2024-01-13,Houston,Football,Goalkeeper Gloves,3,53,159,CC
+William Thomas,2024-05-18,Houston,Tennis,Tennis Ball,1,65,65,PayPal
+Evelyn Thompson,2024-01-12,Chicago,Basketball,Jersey,2,40,80,Paypal
+Alexander Brown,2024-01-05,Houston,Football,Football,3,148,444,Paypal
+Olivia White,2024-02-24,Los Angeles,Tennis,Tennis Bag,4,92,368,Paypal
+Olivia Taylor,2024-05-19,Los Angeles,Basketball,Jersey,2,46,92,Cash
+Harper Anderson,2024-04-10,Chicago,Football,Football Shoes,4,120,480,Cash
+Olivia Thompson,2024-01-21,New York,Football,Football,2,188,376,Credit Card
+Henry Walker,2024-06-03,Chicago,Gym,Resistance Band,5,101,505,Paypal
+Henry Johnson,2024-05-26,New York,Tennis,Tennis Ball,4,145,580,PayPal
+Isabella Lewis,2024-04-08,Houston,Football,Football Shoes,3,105,315,CC
+Harper King,2024-02-14,Chicago,Football,Goalkeeper Gloves,4,75,300,Credit Card
+Abigail Hall,2024-02-01,Los Angeles,Basketball,Jersey,4,159,636,Paypal
+Sophia Hall,2024-01-06,Los Angeles,Football,Goalkeeper Gloves,2,129,258,Paypal
+Amelia Taylor,2024-04-21,Chicago,Gym,Dumbbell,4,142,568,CC
+Emma Martin,2024-01-30,Houston,Basketball,Jersey,1,176,176,Cash
+John Martin,2024-01-08,Houston,Basketball,Basketball Shoes,3,113,339,Cash
+Alexander Davis,2024-06-03,Houston,Tennis,Tennis Racket,5,61,305,CC
+Amelia Smith,2024-06-08,Chicago,Tennis,Tennis Ball,1,164,164,Credit Card
+Mia Wilson,2024-06-06,Los Angeles,Football,Football Shoes,5,161,805,Paypal
+Sophia Harris,2024-03-26,Houston,Tennis,Tennis Bag,4,26,104,PayPal
+Daniel Taylor,2024-06-16,Los Angeles,Tennis,Tennis Bag,2,50,100,Cash
+Benjamin White,2024-04-03,Chicago,Basketball,Basketball Shoes,3,67,201,CC
+John Thomas,2024-05-21,Houston,Football,Goalkeeper Gloves,4,175,700,Cash
+James Moore,2024-06-25,Los Angeles,Gym,Dumbbell,2,87,174,PayPal
+Matthew Thompson,2024-02-01,Chicago,Basketball,Jersey,3,27,81,Credit Card
+Alexander Allen,2024-03-29,Los Angeles,Gym,Dumbbell,3,67,201,PayPal
+Matthew Thompson,2024-04-25,New York,Basketball,Basketball Shoes,5,111,555,Cash
+Isabella Jackson,2024-05-07,Houston,Football,Football,4,147,588,PayPal
+James Harris,2024-03-25,Los Angeles,Football,Football,5,132,660,Paypal
+Amelia Davis,2024-02-29,Los Angeles,Basketball,Basketball,4,180,720,PayPal
+Charlotte Taylor,2024-04-14,Houston,Gym,Dumbbell,1,117,117,CC
+Matthew Allen,2024-06-11,New York,Tennis,Tennis Racket,4,122,488,Credit Card
+Abigail Smith,2024-03-25,New York,Gym,Dumbbell,4,121,484,CC
+Matthew Thomas,2024-03-07,Chicago,Basketball,Jersey,1,181,181,Cash
+Charlotte Martin,2024-03-15,Chicago,Football,Football Shoes,4,159,636,Credit Card
+James Davis,2024-02-16,Houston,Tennis,Tennis Ball,1,142,142,Cash
+Amelia Harris,2024-03-15,Chicago,Basketball,Basketball,1,178,178,PayPal
+James Johnson,2024-06-24,Houston,Football,Goalkeeper Gloves,1,143,143,Cash
+Michael Moore,2024-05-16,New York,Football,Football Shoes,3,67,201,Credit Card
+Charlotte Thomas,2024-02-11,Los Angeles,Gym,Resistance Band,3,56,168,CC
+William Moore,2024-01-24,New York,Football,Football,3,171,513,PayPal
+Amelia Smith,2024-03-22,Houston,Gym,Resistance Band,4,178,712,Credit Card
+Amelia Harris,2024-05-10,Houston,Gym,Yoga Mat,5,43,215,Credit Card
+Benjamin Davis,2024-06-29,Houston,Basketball,Basketball,1,36,36,Cash
+Daniel Martin,2024-06-12,Houston,Football,Football,4,143,572,CC
+Harper Thompson,2024-04-30,Houston,Tennis,Tennis Ball,1,114,114,Paypal
+Benjamin Thomas,2024-04-10,Houston,Basketball,Basketball,5,46,230,Credit Card
+Henry Walker,2024-01-08,New York,Tennis,Tennis Racket,3,125,375,Paypal
+Alexander Hall,2024-02-19,New York,Football,Football Shoes,2,34,68,Credit Card
+Henry Smith,2024-02-22,Los Angeles,Basketball,Basketball Shoes,3,132,396,Paypal
+Amelia Thomas,2024-05-17,Houston,Football,Goalkeeper Gloves,4,20,80,Credit Card
+Charlotte Allen,2024-02-15,Chicago,Gym,Resistance Band,3,167,501,Cash
+Abigail Smith,2024-01-29,Los Angeles,Gym,Yoga Mat,4,40,160,CC
+Mia Lewis,2024-01-28,New York,Basketball,Basketball Shoes,5,112,560,Cash
+Michael Hall,2024-03-22,New York,Gym,Resistance Band,3,71,213,Credit Card
+Amelia Smith,2024-05-24,Chicago,Football,Goalkeeper Gloves,2,114,228,Paypal
+Mia Jackson,2024-05-24,New York,Gym,Dumbbell,5,50,250,PayPal
+James Anderson,2024-06-04,Chicago,Basketball,Jersey,2,131,262,PayPal
+Charlotte Brown,2024-06-15,Houston,Tennis,Tennis Bag,2,22,44,CC
+William Wilson,2024-04-16,Houston,Tennis,Tennis Racket,4,100,400,Paypal
+Sophia Moore,2024-01-28,Chicago,Tennis,Tennis Bag,1,190,190,Cash
+Olivia King,2024-06-28,Houston,Tennis,Tennis Bag,5,59,295,Credit Card
+John Thompson,2024-02-14,Chicago,Basketball,Jersey,4,30,120,Cash
+Abigail Walker,2024-01-14,Chicago,Basketball,Basketball Shoes,1,34,34,Paypal
+Benjamin Anderson,2024-03-28,Los Angeles,Tennis,Tennis Racket,1,35,35,PayPal
+Michael Anderson,2024-03-26,New York,Tennis,Tennis Bag,5,59,295,Cash
+John Brown,2024-01-25,Chicago,Football,Football,2,167,334,Paypal
+Emma Martin,2024-01-30,New York,Basketball,Jersey,5,60,300,Credit Card
+James Smith,2024-06-29,Los Angeles,Basketball,Basketball Shoes,5,54,270,Cash
+Alexander King,2024-01-13,Chicago,Basketball,Jersey,1,71,71,CC
+Michael Young,2024-04-18,Los Angeles,Football,Football,3,64,192,Cash
+Mia Davis,2024-06-17,Houston,Basketball,Basketball Shoes,2,156,312,Cash
+Daniel Taylor,2024-02-20,Los Angeles,Football,Football,4,85,340,Cash
+Olivia Thompson,2024-04-30,Chicago,Tennis,Tennis Ball,4,157,628,PayPal
+Charlotte Lewis,2024-01-29,New York,Tennis,Tennis Racket,4,167,668,Paypal
+Amelia Taylor,2024-06-02,New York,Basketball,Basketball Shoes,1,74,74,PayPal
+James Walker,2024-04-25,Chicago,Basketball,Basketball,3,79,237,PayPal
+Sophia Martin,2024-02-28,Houston,Tennis,Tennis Ball,4,29,116,CC
+Daniel Walker,2024-06-13,Houston,Football,Football,2,117,234,Credit Card
+Harper Thompson,2024-06-19,Houston,Gym,Dumbbell,5,200,1000,Credit Card
+Daniel Jackson,2024-04-07,Los Angeles,Football,Football Shoes,2,144,288,CC
+Harper Young,2024-06-27,Houston,Gym,Yoga Mat,3,147,441,Paypal
+Emma Walker,2024-06-12,New York,Tennis,Tennis Bag,5,188,940,Cash
+Evelyn Johnson,2024-05-06,Chicago,Tennis,Tennis Bag,1,25,25,CC
+Emma Jackson,2024-02-10,Chicago,Basketball,Basketball Shoes,5,148,740,Cash
+Ethan Taylor,2024-01-28,Houston,Gym,Yoga Mat,3,134,402,CC
+Michael Martin,2024-03-15,Chicago,Gym,Yoga Mat,5,69,345,Paypal
+James Thompson,2024-04-07,Chicago,Tennis,Tennis Racket,2,133,266,PayPal
+Abigail Thomas,2024-05-07,New York,Basketball,Basketball Shoes,2,130,260,CC
+Daniel Davis,2024-01-11,Chicago,Basketball,Jersey,4,178,712,PayPal
+Harper Wilson,2024-03-22,Los Angeles,Football,Football,1,128,128,Paypal
+Isabella Hall,2024-04-07,Chicago,Tennis,Tennis Ball,3,20,60,CC
+Ethan Harris,2024-04-26,New York,Football,Goalkeeper Gloves,4,179,716,Paypal
+Daniel Taylor,2024-06-11,Los Angeles,Football,Football,5,177,885,PayPal
+John Brown,2024-02-21,New York,Football,Goalkeeper Gloves,4,79,316,Credit Card
+Matthew Hall,2024-05-02,Houston,Gym,Dumbbell,5,72,360,Credit Card
+Mia Thompson,2024-04-13,New York,Tennis,Tennis Ball,2,46,92,CC
+Benjamin Walker,2024-02-22,New York,Gym,Resistance Band,3,151,453,CC
+Ethan Thompson,2024-06-29,Los Angeles,Football,Goalkeeper Gloves,2,35,70,Credit Card
+Olivia Jackson,2024-01-18,Houston,Gym,Dumbbell,1,131,131,PayPal
+Alexander Martin,2024-04-15,Houston,Basketball,Basketball,4,117,468,Credit Card
+Ethan Lewis,2024-04-30,Los Angeles,Basketball,Jersey,4,130,520,Paypal
+Daniel Smith,2024-05-03,Chicago,Tennis,Tennis Racket,3,169,507,Paypal
+Isabella White,2024-02-17,Chicago,Football,Goalkeeper Gloves,1,34,34,Paypal
+Sophia Brown,2024-02-15,Houston,Basketball,Basketball,1,25,25,PayPal
+Olivia Brown,2024-05-14,Los Angeles,Football,Goalkeeper Gloves,3,174,522,Credit Card
+Benjamin Wilson,2024-06-05,Los Angeles,Football,Goalkeeper Gloves,5,97,485,Credit Card
+Ethan Thomas,2024-03-02,New York,Football,Goalkeeper Gloves,3,41,123,Credit Card
+William Thompson,2024-04-21,Houston,Football,Goalkeeper Gloves,3,156,468,Paypal
+Mia Thompson,2024-04-10,New York,Tennis,Tennis Racket,1,163,163,Credit Card
+John Jackson,2024-02-03,Houston,Gym,Resistance Band,4,69,276,PayPal
+Harper Johnson,2024-03-10,Chicago,Gym,Yoga Mat,3,185,555,CC
+Evelyn Wilson,2024-01-13,Houston,Football,Goalkeeper Gloves,4,35,140,Credit Card
+Benjamin Harris,2024-02-16,New York,Tennis,Tennis Racket,5,42,210,Credit Card
+Abigail King,2024-05-30,New York,Tennis,Tennis Ball,4,70,280,PayPal
+Alexander Davis,2024-04-30,New York,Football,Football Shoes,4,97,388,PayPal
+Daniel Wilson,2024-03-03,New York,Gym,Resistance Band,4,104,416,Paypal
+Henry White,2024-03-03,Houston,Football,Goalkeeper Gloves,1,177,177,CC
+Michael Taylor,2024-05-05,New York,Tennis,Tennis Bag,2,84,168,Paypal
+Sophia Jackson,2024-03-09,New York,Gym,Dumbbell,3,73,219,PayPal
+Daniel Davis,2024-03-14,Houston,Basketball,Basketball,1,119,119,PayPal
+Amelia Harris,2024-06-22,New York,Basketball,Basketball,5,95,475,Paypal
+Isabella Thompson,2024-06-18,Chicago,Basketball,Jersey,1,150,150,CC
+John Anderson,2024-05-18,Chicago,Football,Football Shoes,5,64,320,PayPal
+Amelia Johnson,2024-01-07,Chicago,Football,Football Shoes,2,103,206,PayPal
+William Davis,2024-03-11,Houston,Gym,Dumbbell,3,69,207,PayPal
+James Davis,2024-02-01,Los Angeles,Football,Football Shoes,5,187,935,PayPal
+Ethan Young,2024-05-10,Houston,Gym,Resistance Band,2,42,84,Cash
+James Thomas,2024-05-02,New York,Tennis,Tennis Racket,4,119,476,Paypal
+James Johnson,2024-06-15,New York,Football,Football,4,31,124,CC
+Daniel Hall,2024-06-14,Houston,Football,Football Shoes,3,177,531,CC
+James Young,2024-02-03,New York,Football,Football Shoes,4,152,608,Credit Card
+Emma Thomas,2024-04-26,Houston,Tennis,Tennis Ball,5,161,805,Paypal
+John Walker,2024-01-23,Los Angeles,Tennis,Tennis Racket,5,92,460,CC
+Matthew Allen,2024-01-13,Houston,Gym,Dumbbell,2,82,164,CC
+William Wilson,2024-05-14,New York,Tennis,Tennis Ball,3,69,207,Credit Card
+Harper Davis,2024-02-14,Houston,Basketball,Basketball,3,181,543,Cash
+Henry Hall,2024-04-29,Los Angeles,Tennis,Tennis Bag,3,195,585,Credit Card
+Benjamin Harris,2024-03-28,Houston,Basketball,Jersey,5,86,430,PayPal
+Henry Thompson,2024-01-30,Houston,Basketball,Basketball,1,170,170,CC
+Charlotte Young,2024-02-29,Los Angeles,Tennis,Tennis Racket,2,111,222,CC
+Michael Davis,2024-04-23,Houston,Gym,Dumbbell,1,62,62,Cash
+Olivia Young,2024-05-02,Chicago,Basketball,Basketball,3,176,528,Credit Card
+William Davis,2024-01-29,Houston,Tennis,Tennis Bag,1,59,59,Paypal
+Benjamin Harris,2024-03-22,Los Angeles,Tennis,Tennis Ball,4,157,628,PayPal
+Isabella Young,2024-06-22,Chicago,Gym,Resistance Band,5,74,370,Credit Card
+Charlotte Walker,2024-01-17,Los Angeles,Football,Football,1,122,122,Credit Card
+Emma Anderson,2024-04-10,Los Angeles,Tennis,Tennis Racket,5,44,220,PayPal
+Amelia Taylor,2024-01-11,Chicago,Basketball,Basketball Shoes,4,123,492,Cash
+Ethan Allen,2024-05-26,New York,Basketball,Jersey,5,91,455,PayPal
+Sophia Moore,2024-01-15,Houston,Football,Goalkeeper Gloves,5,159,795,PayPal
+Evelyn Martin,2024-03-19,New York,Gym,Yoga Mat,5,129,645,CC
+Sophia Lewis,2024-03-30,New York,Basketball,Basketball Shoes,3,200,600,Cash
+William Hall,2024-02-01,Houston,Tennis,Tennis Ball,5,171,855,PayPal
+Michael Brown,2024-02-08,Los Angeles,Gym,Yoga Mat,1,130,130,PayPal
+Matthew Moore,2024-05-19,Los Angeles,Tennis,Tennis Racket,2,174,348,CC
+John Davis,2024-02-01,Houston,Gym,Resistance Band,5,34,170,Paypal
+Emma Lewis,2024-02-16,Houston,Gym,Resistance Band,4,141,564,Paypal
+William Brown,2024-01-10,Los Angeles,Gym,Dumbbell,4,127,508,CC
+Isabella Hall,2024-04-22,New York,Gym,Yoga Mat,4,79,316,Cash
+Emma King,2024-05-16,New York,Gym,Resistance Band,2,147,294,Cash
+Charlotte White,2024-02-17,Los Angeles,Tennis,Tennis Ball,5,129,645,Credit Card
+Harper Thompson,2024-03-30,Chicago,Tennis,Tennis Ball,3,46,138,Paypal
+Emma Hall,2024-01-21,New York,Gym,Resistance Band,2,162,324,Paypal
+Michael Davis,2024-02-13,New York,Gym,Resistance Band,4,156,624,Credit Card
+Evelyn Smith,2024-05-22,Chicago,Tennis,Tennis Bag,4,192,768,Cash
+Mia Taylor,2024-03-24,Chicago,Gym,Dumbbell,5,140,700,Credit Card
+Henry Walker,2024-05-13,New York,Basketball,Basketball,5,190,950,PayPal
+Olivia Thomas,2024-01-28,Chicago,Basketball,Jersey,4,35,140,Credit Card
+John Walker,2024-01-26,Houston,Football,Football,2,198,396,Cash
+Harper Hall,2024-06-05,Chicago,Tennis,Tennis Ball,3,200,600,PayPal
+Michael Hall,2024-03-12,Houston,Gym,Dumbbell,4,95,380,Paypal
+Evelyn Hall,2024-02-04,Chicago,Tennis,Tennis Racket,2,117,234,Paypal
+Matthew Harris,2024-04-16,Chicago,Basketball,Basketball Shoes,1,129,129,CC
+Benjamin Thompson,2024-01-21,Chicago,Football,Football Shoes,1,83,83,Paypal
+Abigail Lewis,2024-01-15,Los Angeles,Tennis,Tennis Ball,4,141,564,Credit Card
+Abigail Johnson,2024-02-19,Los Angeles,Basketball,Jersey,1,56,56,Cash
+Mia Walker,2024-05-20,Houston,Gym,Dumbbell,5,108,540,Credit Card
+Olivia Martin,2024-02-01,Chicago,Football,Goalkeeper Gloves,3,122,366,Paypal
+William Thomas,2024-05-12,Los Angeles,Tennis,Tennis Ball,1,156,156,CC
+Benjamin King,2024-02-03,Los Angeles,Tennis,Tennis Ball,2,54,108,Credit Card
+Harper Walker,2024-03-18,Houston,Football,Goalkeeper Gloves,4,155,620,Cash
+Alexander Young,2024-01-15,Houston,Basketball,Basketball Shoes,2,160,320,CC
+Michael Wilson,2024-02-04,Los Angeles,Basketball,Jersey,1,101,101,CC
+Amelia Brown,2024-05-23,New York,Football,Goalkeeper Gloves,2,40,80,PayPal
+Abigail Smith,2024-02-09,Houston,Gym,Dumbbell,1,36,36,CC
+Charlotte Davis,2024-03-05,New York,Basketball,Jersey,1,27,27,Cash
+Alexander Walker,2024-04-01,Houston,Gym,Yoga Mat,2,128,256,Paypal
+Charlotte Thompson,2024-01-15,Chicago,Football,Football Shoes,5,188,940,Cash
+Emma Brown,2024-01-11,Houston,Tennis,Tennis Ball,5,187,935,Cash
+James Allen,2024-06-01,Houston,Basketball,Basketball Shoes,1,194,194,Paypal
+Olivia Taylor,2024-02-20,Los Angeles,Gym,Yoga Mat,1,149,149,Credit Card
+Sophia Thompson,2024-03-09,Los Angeles,Football,Football,5,131,655,Credit Card
+Sophia Johnson,2024-06-10,Los Angeles,Gym,Resistance Band,4,42,168,CC
+Benjamin Jackson,2024-01-19,New York,Tennis,Tennis Ball,4,104,416,Paypal
+Matthew Davis,2024-03-12,Houston,Tennis,Tennis Bag,5,22,110,CC
+Emma Taylor,2024-03-09,New York,Tennis,Tennis Ball,3,173,519,Paypal
+Abigail Johnson,2024-05-18,Houston,Basketball,Jersey,5,179,895,PayPal
+Harper Young,2024-04-30,Houston,Football,Football Shoes,2,135,270,Credit Card
+James Harris,2024-06-20,Chicago,Gym,Resistance Band,3,179,537,PayPal
+Mia Martin,2024-01-11,New York,Basketball,Basketball Shoes,5,157,785,CC
+Olivia Thompson,2024-06-04,Chicago,Basketball,Basketball,4,48,192,Paypal
+Charlotte Martin,2024-01-23,New York,Tennis,Tennis Ball,3,96,288,CC
+Amelia King,2024-05-09,Chicago,Gym,Dumbbell,4,27,108,Cash
+Alexander Brown,2024-03-21,New York,Gym,Yoga Mat,2,135,270,Credit Card
+Michael Anderson,2024-04-01,Los Angeles,Gym,Yoga Mat,3,156,468,Paypal
+Isabella Martin,2024-03-20,New York,Gym,Dumbbell,2,63,126,Cash
+Harper Walker,2024-04-27,Los Angeles,Gym,Yoga Mat,4,188,752,Paypal
+Daniel Harris,2024-02-13,New York,Gym,Dumbbell,2,23,46,Credit Card
+William Brown,2024-01-25,New York,Gym,Yoga Mat,2,73,146,Credit Card
+Daniel Allen,2024-06-16,Houston,Football,Football,5,75,375,Paypal
+Isabella White,2024-02-17,New York,Tennis,Tennis Racket,1,107,107,Paypal
+John Davis,2024-03-06,New York,Gym,Resistance Band,1,126,126,Credit Card
+James Smith,2024-01-30,Chicago,Tennis,Tennis Bag,3,72,216,PayPal
+Daniel Young,2024-04-03,New York,Tennis,Tennis Ball,4,151,604,Paypal
+Daniel Moore,2024-02-09,Houston,Gym,Resistance Band,4,65,260,Cash
+Isabella White,2024-01-25,Los Angeles,Basketball,Basketball,4,97,388,Paypal
+Emma Smith,2024-02-03,Los Angeles,Basketball,Basketball Shoes,2,168,336,Cash
+Benjamin Young,2024-05-29,Los Angeles,Basketball,Jersey,5,39,195,Cash

@@ -1,0 +1,801 @@
+order_id,customer_id,order_date,gender,age_group,region,channel,payment_method,product,category,unit_price,quantity,discount_pct,revenue,rating
+1,10574,2025-01-16,Male,35-44,South,In-store,Mobile Wallet,Khoai tây chiên,Snacks,29000,2,0,58204.12,4.0
+2,11758,2025-07-24,Female,18-24,Central,Third-party,Mobile Wallet,Trà sữa,Beverage,48000,2,0,98203.72,
+3,10862,2025-08-25,Female,35-44,South,In-store,Card,Trà sữa,Beverage,50000,1,20,39392.03,
+4,11612,2025-08-05,Male,25-34,South,In-store,Cash,Trà sữa,Beverage,54000,1,0,54447.76,
+5,11528,2025-01-22,Male,18-24,Central,In-store,Cash,Xúc xích chiên,Street Food,21000,2,0,42071.34,
+6,10323,2025-08-07,Male,25-34,Central,App,Cash,Khoai tây chiên,Snacks,27000,1,0,28096.19,5.0
+7,11235,2025-08-20,Male,25-34,North,Phone,Cash,Sinh tố,Beverage,37000,1,10,32946.81,
+8,11932,2025-07-01,Male,18-24,Central,App,Cash,Xúc xích chiên,Street Food,18000,1,0,17640.16,
+9,10160,2025-07-15,Male,45+,Central,In-store,Mobile Wallet,Xúc xích chiên,Street Food,20000,1,0,19885.71,4.0
+10,11814,2025-03-23,Female,25-34,South,In-store,Mobile Wallet,Xúc xích chiên,Street Food,21000,1,5,19859.62,3.0
+11,11528,2025-05-21,Female,45+,Central,Third-party,Mobile Wallet,Trà sữa,Beverage,54000,1,0,55094.94,
+12,11509,2025-03-01,Male,35-44,Central,In-store,Cash,Cá viên,Street Food,16000,1,0,16203.07,
+13,11034,2025-03-16,Female,25-34,North,Third-party,Card,Sinh tố,Beverage,46000,1,0,46527.08,
+14,11230,2025-04-30,Female,25-34,North,In-store,Cash,Cá viên,Street Food,19000,1,5,17679.02,
+15,11889,2025-08-22,Male,<18,Central,Website,Cash,Trà sữa,Beverage,47000,1,0,45605.12,
+16,11064,2025-03-17,Female,35-44,North,In-store,Card,Kem que,Dessert,15000,1,20,11802.45,3.0
+17,11253,2025-05-15,Male,<18,North,In-store,Cash,Kem que,Dessert,15000,2,0,30183.91,
+18,10407,2025-02-11,Female,35-44,South,In-store,Mobile Wallet,Chè,Dessert,22000,1,0,22099.86,5.0
+19,11381,2025-06-14,Male,25-34,North,Website,Card,Khoai tây chiên,Snacks,31000,5,15,130516.9,
+20,11391,2025-05-17,Male,45+,South,Website,Card,Bánh tráng trộn,Street Food,27000,1,0,27110.09,
+21,11236,2025-08-13,Female,18-24,North,Third-party,Card,Trà sữa,Beverage,47000,1,0,45943.99,5.0
+22,11168,2025-04-19,Male,25-34,South,App,Cash,Bánh tráng trộn,Street Food,29000,1,5,27000.39,5.0
+23,10832,2025-06-08,Female,35-44,North,App,Cash,Khoai tây chiên,Snacks,31000,1,0,30984.72,
+24,11909,2025-02-13,Female,35-44,North,In-store,Cash,Bánh ngọt,Dessert,24000,1,5,22333.46,
+25,11539,2025-04-12,Male,25-34,North,In-store,Cash,Khoai tây chiên,Snacks,35000,3,0,104200.11,
+26,10228,2025-05-27,Male,18-24,South,In-store,Cash,Bánh tráng trộn,Street Food,24000,2,25,36810.3,
+27,10921,2025-05-28,Female,18-24,South,In-store,Cash,Bánh tráng trộn,Street Food,30000,1,10,26938.77,
+28,10657,2025-08-22,Female,25-34,North,Phone,Cash,Kem que,Dessert,17000,1,30,11992.41,5.0
+29,10464,2025-02-15,Male,45+,South,Website,Mobile Wallet,Bánh tráng trộn,Street Food,24000,1,5,22219.61,
+30,11655,2025-02-11,Male,25-34,North,Phone,Third-party Pay,Bánh tráng trộn,Street Food,24000,1,0,23893.46,
+31,11739,2025-03-08,Male,18-24,Central,Third-party,Card,Khoai tây chiên,Snacks,34000,1,0,33972.99,
+32,10429,2025-06-25,Female,<18,South,In-store,Mobile Wallet,Khoai tây chiên,Snacks,27000,1,0,26008.74,
+33,11472,2025-01-30,Male,18-24,North,Website,Cash,Bánh ngọt,Dessert,27000,1,0,27152.04,
+34,10476,2025-06-22,Male,<18,Central,Phone,Card,Ngô nướng,Snacks,19000,1,0,19219.85,
+35,10801,2025-02-17,Female,25-34,South,App,Cash,Trà sữa,Beverage,44000,1,0,45313.46,2.0
+36,11609,2025-05-04,Male,18-24,North,Third-party,Third-party Pay,Khoai tây chiên,Snacks,31000,1,10,27195.49,4.0
+37,10027,2025-02-06,Male,35-44,North,Phone,Cash,Bánh tráng trộn,Street Food,28000,2,0,54822.72,
+38,10269,2025-07-24,Female,25-34,Central,Third-party,Card,Bánh tráng trộn,Street Food,23000,4,0,91143.73,
+39,11907,2025-08-10,Male,18-24,South,Website,Card,Trà sữa,Beverage,43000,1,5,40406.61,
+40,11114,2025-05-23,Male,18-24,South,Phone,Card,Khoai tây chiên,Snacks,33000,1,0,33823.2,
+41,11065,2025-08-15,Female,25-34,North,Third-party,Card,Sinh tố,Beverage,40000,1,0,41758.36,4.0
+42,11258,2025-05-02,Female,25-34,South,In-store,Card,Trà sữa,Beverage,53000,3,0,156334.77,
+43,10380,2025-03-13,Male,25-34,North,Phone,Card,Trà sữa,Beverage,47000,1,25,34599.27,
+44,10420,2025-03-19,Female,<18,Central,Third-party,Mobile Wallet,Bắp rang bơ,Snacks,22000,1,10,19994.02,
+45,10298,2025-06-16,Male,18-24,South,App,Cash,Khoai tây chiên,Snacks,35000,1,10,31574.63,3.0
+46,10746,2025-06-20,Female,25-34,North,Phone,Card,Ngô nướng,Snacks,22000,1,15,17994.09,
+47,10847,2025-01-19,Male,<18,North,Website,Card,Cá viên,Street Food,21000,1,0,20919.56,5.0
+48,10127,2025-04-16,Male,18-24,North,Website,Card,Bánh ngọt,Dessert,24000,2,0,46667.58,
+49,10437,2025-01-17,Female,25-34,Central,Website,Card,Trà sữa,Beverage,44000,1,10,39258.68,
+50,11637,2025-03-05,Male,18-24,North,App,Card,Xúc xích chiên,Street Food,18000,3,0,55169.77,5.0
+51,11834,2025-08-03,Male,<18,Central,App,Card,Bánh mì kẹp,Street Food,39000,1,5,37782.36,
+52,11244,2025-07-19,Male,18-24,North,Website,Card,Cá viên,Street Food,21000,1,0,21125.01,5.0
+53,10415,2025-04-26,Male,<18,Central,App,Cash,Ngô nướng,Snacks,19000,1,10,16751.18,2.0
+54,11588,2025-08-07,Male,18-24,North,In-store,Card,Bánh tráng trộn,Street Food,26000,1,0,26730.6,
+55,10863,2025-01-17,Male,<18,South,Third-party,Card,Trà sữa,Beverage,41000,1,10,37580.74,
+56,11609,2025-02-05,Male,18-24,Central,In-store,Cash,Xúc xích chiên,Street Food,23000,3,0,68271.64,5.0
+57,11861,2025-04-25,Male,25-34,Central,App,Card,Bánh tráng trộn,Street Food,28000,1,0,27047.57,
+58,11621,2025-01-07,Male,18-24,South,Third-party,Mobile Wallet,Ngô nướng,Snacks,21000,1,0,21259.0,
+59,10052,2025-01-16,Male,<18,North,App,Card,Khoai tây chiên,Snacks,30000,1,20,24755.63,
+60,10604,2025-03-18,Male,45+,North,Phone,Mobile Wallet,Bánh tráng trộn,Street Food,25000,2,0,50129.03,
+61,11937,2025-03-02,Female,18-24,North,In-store,Cash,Sinh tố,Beverage,36000,2,0,71490.41,4.0
+62,11335,2025-04-19,Male,18-24,South,Phone,Card,Sinh tố,Beverage,38000,2,0,77300.02,
+63,11765,2025-06-09,Female,25-34,North,App,Third-party Pay,Cá viên,Street Food,20000,1,0,20815.16,
+64,10574,2025-07-14,Male,18-24,North,Phone,Card,Sinh tố,Beverage,36000,1,0,35402.67,4.0
+65,11716,2025-08-02,Female,45+,North,App,Mobile Wallet,Khoai tây chiên,Snacks,30000,4,0,117400.39,5.0
+66,11208,2025-03-29,Female,18-24,South,App,Cash,Kem que,Dessert,16000,1,0,15914.96,5.0
+67,11991,2025-08-26,Male,35-44,Central,Website,Cash,Trà sữa,Beverage,50000,1,0,48674.73,
+68,10230,2025-02-06,Female,25-34,North,In-store,Card,Trà sữa,Beverage,41000,1,0,41165.6,
+69,10296,2025-07-20,Female,35-44,South,In-store,Card,Bánh ngọt,Dessert,29000,1,25,21379.08,5.0
+70,11197,2025-04-11,Female,25-34,North,Website,Mobile Wallet,Sinh tố,Beverage,41000,1,5,39238.96,
+71,11432,2025-07-27,Male,18-24,North,Phone,Cash,Khoai tây chiên,Snacks,33000,1,0,34010.19,
+72,10079,2025-03-27,Female,25-34,North,App,Card,Trà sữa,Beverage,42000,1,0,42777.78,
+73,10306,2025-08-25,Male,25-34,North,App,Cash,Xúc xích chiên,Street Food,21000,1,0,21246.08,
+74,10328,2025-03-05,Female,25-34,Central,In-store,Card,Sinh tố,Beverage,39000,2,0,77736.13,
+75,11910,2025-01-21,Male,18-24,North,App,Cash,Khoai tây chiên,Snacks,29000,2,0,57619.47,5.0
+76,10271,2025-07-06,Female,18-24,Central,Third-party,Card,Sinh tố,Beverage,39000,1,0,37963.05,5.0
+77,10537,2025-06-13,Female,35-44,South,In-store,Card,Trà sữa,Beverage,42000,1,0,40295.89,5.0
+78,11127,2025-04-21,Male,25-34,North,In-store,Card,Ngô nướng,Snacks,21000,2,0,43083.62,2.0
+79,10021,2025-08-11,Male,25-34,Central,App,Card,Ngô nướng,Snacks,21000,1,0,20799.58,
+80,10189,2025-03-24,Female,45+,South,In-store,Mobile Wallet,Bánh mì kẹp,Street Food,39000,1,10,35617.97,
+81,11042,2025-06-28,Male,18-24,Central,In-store,Card,Xúc xích chiên,Street Food,21000,1,0,21515.3,1.0
+82,10649,2025-01-21,Male,18-24,South,Third-party,Card,Khoai tây chiên,Snacks,34000,2,10,63005.15,5.0
+83,10416,2025-06-07,Male,25-34,South,App,Cash,Bánh tráng trộn,Street Food,24000,1,0,24081.41,4.0
+84,10226,2025-02-14,Female,45+,North,App,Mobile Wallet,Bánh ngọt,Dessert,28000,1,0,27838.07,
+85,10573,2025-06-07,Male,18-24,South,In-store,Cash,Bánh tráng trộn,Street Food,25000,1,0,24690.39,4.0
+86,11572,2025-06-25,Female,18-24,North,In-store,Mobile Wallet,Bánh mì kẹp,Street Food,34000,2,0,68395.82,
+87,11979,2025-05-18,Male,18-24,Central,Website,Mobile Wallet,Chè,Dessert,21000,2,0,43224.44,
+88,10610,2025-08-20,Male,25-34,Central,In-store,Mobile Wallet,Bánh tráng trộn,Street Food,24000,1,0,23564.34,
+89,11808,2025-01-25,Female,35-44,Central,Third-party,Card,Kem que,Dessert,16000,3,20,37767.17,4.0
+90,10241,2025-08-02,Male,18-24,Central,Phone,Card,Bánh tráng trộn,Street Food,28000,1,0,29062.27,5.0
+91,11039,2025-05-26,Male,35-44,South,Phone,Card,Bánh tráng trộn,Street Food,28000,1,0,28081.06,4.0
+92,11366,2025-07-31,Male,18-24,South,App,Card,Khoai tây chiên,Snacks,32000,1,0,31605.1,4.0
+93,10790,2025-01-06,Female,18-24,South,Phone,Card,Bánh ngọt,Dessert,27000,3,0,80854.95,
+94,10964,2025-03-01,Male,18-24,North,Website,Card,Trà sữa,Beverage,52000,3,20,126708.58,5.0
+95,10860,2025-01-22,Male,18-24,North,In-store,Card,Xúc xích chiên,Street Food,22000,1,5,20285.06,4.0
+96,11052,2025-04-07,Female,25-34,Central,Third-party,Mobile Wallet,Trà sữa,Beverage,48000,2,0,94861.68,
+97,10599,2025-08-07,Female,25-34,North,App,Cash,Xúc xích chiên,Street Food,21000,3,0,64060.31,4.0
+98,11395,2025-03-13,Male,25-34,North,In-store,Card,Cá viên,Street Food,21000,1,20,16410.56,1.0
+99,11830,2025-03-18,Female,45+,Central,App,Cash,Bánh mì kẹp,Street Food,34000,1,5,32891.72,
+100,11227,2025-04-01,Female,35-44,Central,In-store,Mobile Wallet,Trà sữa,Beverage,43000,4,0,169709.17,5.0
+101,10451,2025-03-30,Male,<18,South,Third-party,Card,Khoai tây chiên,Snacks,33000,2,0,66310.23,
+102,11083,2025-07-16,Male,18-24,Central,App,Card,Ngô nướng,Snacks,21000,1,15,17997.45,
+103,11374,2025-01-22,Female,35-44,South,Phone,Mobile Wallet,Trà sữa,Beverage,41000,5,0,206720.72,
+104,10196,2025-03-19,Female,18-24,South,Website,Card,Trà sữa,Beverage,41000,1,5,37286.73,
+105,10110,2025-07-19,Male,35-44,South,Third-party,Mobile Wallet,Khoai tây chiên,Snacks,31000,1,5,28886.1,3.0
+106,11088,2025-06-07,Female,45+,North,Website,Cash,Trà sữa,Beverage,52000,1,15,45259.48,
+107,10444,2025-07-20,Female,25-34,Central,Third-party,Mobile Wallet,Trà sữa,Beverage,52000,1,0,51307.97,
+108,10676,2025-05-15,Male,35-44,Central,In-store,Cash,Bắp rang bơ,Snacks,23000,2,25,33642.98,3.0
+109,10377,2025-07-09,Male,18-24,South,In-store,Card,Xúc xích chiên,Street Food,19000,1,0,18431.17,
+110,10396,2025-03-02,Female,18-24,South,In-store,Mobile Wallet,Chè,Dessert,21000,1,15,17282.26,2.0
+111,11109,2025-05-21,Male,18-24,North,App,Mobile Wallet,Khoai tây chiên,Snacks,31000,1,0,31787.65,5.0
+112,11897,2025-05-17,Male,18-24,Central,In-store,Card,Trà sữa,Beverage,51000,1,0,52672.34,
+113,10498,2025-06-23,Male,25-34,North,In-store,Card,Bánh tráng trộn,Street Food,26000,2,0,50077.89,
+114,10704,2025-06-14,Female,45+,North,Website,Mobile Wallet,Khoai tây chiên,Snacks,32000,3,0,97427.75,
+115,10960,2025-02-16,Female,35-44,North,Third-party,Card,Chè,Dessert,20000,1,15,16664.31,
+116,11485,2025-05-18,Male,25-34,Central,Third-party,Mobile Wallet,Sinh tố,Beverage,45000,2,0,90524.38,
+117,10705,2025-07-28,Female,18-24,North,App,Mobile Wallet,Trà sữa,Beverage,44000,1,10,39998.11,5.0
+118,10055,2025-06-19,Female,25-34,North,Website,Cash,Kem que,Dessert,14000,3,0,41724.56,
+119,10703,2025-01-20,Male,25-34,Central,In-store,Cash,Xúc xích chiên,Street Food,19000,1,25,13742.89,5.0
+120,11063,2025-03-07,Female,<18,North,In-store,Card,Trà sữa,Beverage,46000,2,0,96364.39,5.0
+121,11753,2025-08-03,Female,<18,North,Website,Card,Trà sữa,Beverage,52000,3,10,144844.07,
+122,11150,2025-05-27,Female,35-44,Central,App,Mobile Wallet,Khoai tây chiên,Snacks,30000,1,0,29725.27,
+123,10524,2025-04-25,Male,18-24,Central,In-store,Mobile Wallet,Trà sữa,Beverage,50000,1,0,48589.25,
+124,11447,2025-03-21,Female,35-44,Central,Website,Mobile Wallet,Trà sữa,Beverage,45000,2,0,93132.91,
+125,10202,2025-01-06,Female,25-34,North,App,Cash,Chè,Dessert,21000,1,0,20440.73,
+126,11820,2025-08-11,Female,18-24,North,In-store,Mobile Wallet,Chè,Dessert,20000,1,0,20553.35,
+127,11724,2025-01-29,Male,18-24,Central,Third-party,Cash,Sinh tố,Beverage,36000,1,0,36615.68,
+128,11998,2025-02-03,Female,18-24,South,Website,Card,Trà sữa,Beverage,46000,1,0,44801.89,
+129,11379,2025-03-20,Female,35-44,South,Third-party,Mobile Wallet,Cá viên,Street Food,20000,1,0,19768.44,
+130,10917,2025-05-19,Male,25-34,South,App,Card,Chè,Dessert,18000,5,0,90885.46,
+131,11010,2025-01-05,Female,35-44,North,App,Card,Trà sữa,Beverage,48000,1,0,47499.48,
+132,10331,2025-04-06,Female,25-34,Central,Website,Cash,Bánh ngọt,Dessert,23000,1,10,20029.77,
+133,11374,2025-05-27,Male,<18,North,Website,Card,Cá viên,Street Food,17000,2,0,32366.39,4.0
+134,11059,2025-01-21,Female,25-34,North,Third-party,Cash,Bánh ngọt,Dessert,23000,1,0,22232.72,5.0
+135,11155,2025-04-03,Female,45+,South,Phone,Cash,Sinh tố,Beverage,41000,4,25,124484.02,
+136,10894,2025-04-01,Female,18-24,North,In-store,Cash,Sinh tố,Beverage,38000,2,0,75037.47,4.0
+137,11037,2025-04-23,Male,18-24,South,Website,Cash,Ngô nướng,Snacks,19000,1,0,18818.93,5.0
+138,11624,2025-02-07,Female,25-34,North,Website,Mobile Wallet,Kem que,Dessert,16000,2,0,32867.81,
+139,11671,2025-01-13,Male,35-44,North,In-store,Mobile Wallet,Bắp rang bơ,Snacks,24000,1,0,24367.58,5.0
+140,10920,2025-03-11,Female,18-24,South,App,Mobile Wallet,Bánh ngọt,Dessert,23000,1,5,21944.89,3.0
+141,11542,2025-02-17,Female,25-34,North,In-store,Cash,Trà sữa,Beverage,52000,1,5,47977.05,
+142,11662,2025-05-15,Female,25-34,Central,Website,Mobile Wallet,Cá viên,Street Food,21000,3,25,46611.68,
+143,10693,2025-05-14,Female,25-34,North,In-store,Cash,Trà sữa,Beverage,53000,1,0,51845.21,
+144,10779,2025-04-28,Female,25-34,South,In-store,Card,Sinh tố,Beverage,44000,1,10,38233.83,3.0
+145,10352,2025-03-19,Male,25-34,North,Third-party,Card,Bánh tráng trộn,Street Food,25000,1,0,25038.54,
+146,11615,2025-05-25,Female,25-34,North,In-store,Mobile Wallet,Bắp rang bơ,Snacks,21000,1,0,21123.15,
+147,10989,2025-04-04,Male,25-34,South,Third-party,Mobile Wallet,Khoai tây chiên,Snacks,35000,1,0,34868.05,
+148,11166,2025-06-18,Female,18-24,Central,App,Card,Trà sữa,Beverage,49000,1,0,49131.57,5.0
+149,11544,2025-08-06,Female,25-34,South,App,Card,Trà sữa,Beverage,52000,1,0,52728.72,
+150,10933,2025-04-09,Female,18-24,North,In-store,Card,Bánh ngọt,Dessert,27000,1,0,27490.41,3.0
+151,10040,2025-02-10,Female,35-44,Central,Third-party,Cash,Bánh ngọt,Dessert,25000,2,0,50142.29,2.0
+152,10587,2025-02-07,Male,35-44,South,In-store,Cash,Ngô nướng,Snacks,21000,1,0,21294.37,
+153,10329,2025-06-05,Female,25-34,Central,App,Card,Trà sữa,Beverage,53000,1,0,51795.29,4.0
+154,10939,2025-07-01,Male,18-24,South,App,Card,Khoai tây chiên,Snacks,29000,2,0,58095.66,
+155,11675,2025-07-02,Male,18-24,South,In-store,Cash,Ngô nướng,Snacks,21000,1,30,14631.94,
+156,10284,2025-08-24,Male,25-34,Central,App,Cash,Khoai tây chiên,Snacks,34000,1,0,33773.51,
+157,10717,2025-03-05,Male,25-34,South,In-store,Card,Cá viên,Street Food,18000,1,0,18018.83,
+158,10953,2025-05-01,Female,25-34,South,App,Cash,Trà sữa,Beverage,42000,1,10,38093.3,
+159,10466,2025-08-21,Male,18-24,South,Third-party,Card,Khoai tây chiên,Snacks,33000,1,0,33317.05,
+160,11095,2025-04-23,Male,18-24,North,Website,Card,Bánh tráng trộn,Street Food,24000,1,0,24449.7,
+161,11053,2025-05-08,Male,18-24,North,Phone,Mobile Wallet,Cá viên,Street Food,21000,2,10,37465.52,
+162,11771,2025-07-12,Female,25-34,North,In-store,Third-party Pay,Bánh tráng trộn,Street Food,25000,1,0,25655.14,
+163,10681,2025-02-03,Male,25-34,North,App,Cash,Khoai tây chiên,Snacks,32000,1,0,31223.57,
+164,11425,2025-06-03,Female,18-24,South,App,Card,Kem que,Dessert,15000,1,0,14986.47,
+165,11203,2025-05-22,Male,25-34,North,Website,Card,Khoai tây chiên,Snacks,30000,2,0,58322.32,
+166,11963,2025-07-09,Male,25-34,South,In-store,Card,Bánh tráng trộn,Street Food,28000,1,0,28619.68,5.0
+167,10230,2025-08-18,Female,18-24,North,Third-party,Third-party Pay,Bánh ngọt,Dessert,27000,5,0,139282.52,
+168,11124,2025-04-06,Female,45+,North,Website,Cash,Bánh ngọt,Dessert,25000,3,0,74794.09,
+169,10710,2025-08-18,Female,35-44,North,App,Card,Trà sữa,Beverage,47000,1,0,46329.97,5.0
+170,10648,2025-06-12,Female,25-34,South,App,Card,Ngô nướng,Snacks,21000,1,0,20459.87,3.0
+171,10371,2025-05-26,Male,25-34,North,In-store,Card,Trà sữa,Beverage,49000,1,0,49030.8,
+172,11816,2025-01-12,Female,35-44,North,Website,Card,Kem que,Dessert,18000,1,0,17894.73,
+173,10245,2025-06-20,Male,18-24,Central,Third-party,Mobile Wallet,Ngô nướng,Snacks,23000,2,0,46917.71,
+174,11709,2025-06-09,Female,18-24,South,In-store,Card,Sinh tố,Beverage,47000,1,0,48483.02,
+175,11738,2025-07-06,Male,18-24,South,App,Mobile Wallet,Xúc xích chiên,Street Food,23000,2,15,39492.64,
+176,10502,2025-05-02,Male,35-44,North,Website,Mobile Wallet,Trà sữa,Beverage,48000,1,0,48250.28,
+177,11531,2025-02-03,Female,25-34,North,Website,Card,Trà sữa,Beverage,53000,1,0,53702.45,3.0
+178,10635,2025-06-16,Male,18-24,North,In-store,Cash,Khoai tây chiên,Snacks,30000,1,5,28893.28,
+179,10362,2025-07-22,Female,25-34,North,In-store,Mobile Wallet,Trà sữa,Beverage,43000,2,5,83227.21,5.0
+180,10755,2025-07-09,Male,25-34,South,In-store,Mobile Wallet,Khoai tây chiên,Snacks,29000,1,0,29811.22,4.0
+181,11942,2025-05-19,Female,25-34,South,In-store,Mobile Wallet,Kem que,Dessert,17000,2,0,33774.05,
+182,11377,2025-05-19,Male,45+,South,In-store,Card,Cá viên,Street Food,19000,3,5,53477.4,
+183,10525,2025-01-19,Female,35-44,North,App,Cash,Sinh tố,Beverage,46000,1,0,45299.75,3.0
+184,11277,2025-07-30,Male,18-24,South,Third-party,Card,Xúc xích chiên,Street Food,20000,1,0,20481.03,
+185,11447,2025-02-23,Male,25-34,South,In-store,Mobile Wallet,Bánh tráng trộn,Street Food,27000,1,0,27373.51,
+186,10612,2025-04-13,Female,45+,Central,App,Card,Bánh ngọt,Dessert,28000,1,0,29200.64,
+187,11798,2025-05-17,Female,25-34,South,In-store,Cash,Kem que,Dessert,16000,1,0,15925.95,3.0
+188,10551,2025-02-11,Male,35-44,North,In-store,Cash,Cá viên,Street Food,21000,1,0,20820.58,
+189,11317,2025-05-02,Male,25-34,South,App,Card,Khoai tây chiên,Snacks,35000,1,0,35447.0,2.0
+190,11688,2025-06-06,Male,35-44,South,In-store,Card,Khoai tây chiên,Snacks,30000,1,5,28966.87,
+191,10917,2025-05-22,Male,18-24,Central,In-store,Card,Cá viên,Street Food,18000,1,0,18256.99,5.0
+192,11863,2025-02-25,Male,25-34,Central,Third-party,Mobile Wallet,Bánh ngọt,Dessert,25000,1,0,25389.37,5.0
+193,10476,2025-01-23,Female,18-24,Central,In-store,Mobile Wallet,Kem que,Dessert,14000,1,0,13798.4,
+194,10584,2025-01-04,Female,35-44,North,Phone,Card,Bánh tráng trộn,Street Food,30000,2,0,60695.02,
+195,11487,2025-03-10,Male,18-24,South,Website,Card,Bánh mì kẹp,Street Food,36000,1,10,32492.88,
+196,11037,2025-07-21,Male,18-24,North,Website,Card,Bánh tráng trộn,Street Food,26000,1,0,26814.43,3.0
+197,10130,2025-07-26,Female,<18,North,In-store,Card,Trà sữa,Beverage,44000,1,0,42825.14,
+198,10409,2025-07-17,Female,25-34,South,In-store,Card,Sinh tố,Beverage,38000,1,10,33679.86,
+199,11686,2025-01-01,Male,18-24,Central,In-store,Cash,Xúc xích chiên,Street Food,20000,4,0,81864.86,
+200,10708,2025-05-16,Female,45+,South,Website,Cash,Chè,Dessert,21000,1,0,21198.67,
+201,10653,2025-05-02,Female,25-34,South,Website,Cash,Bánh ngọt,Dessert,24000,2,20,39709.55,
+202,10355,2025-04-11,Female,25-34,South,App,Card,Sinh tố,Beverage,42000,1,5,39707.63,
+203,11262,2025-01-04,Male,25-34,North,Website,Cash,Trà sữa,Beverage,48000,2,10,87848.05,3.0
+204,11334,2025-06-13,Male,25-34,South,In-store,Mobile Wallet,Bánh tráng trộn,Street Food,24000,1,10,21067.16,5.0
+205,10635,2025-01-26,Male,18-24,North,Website,Card,Trà sữa,Beverage,43000,2,0,85701.01,
+206,10588,2025-01-14,Female,35-44,North,In-store,Card,Khoai tây chiên,Snacks,36000,2,0,74275.09,5.0
+207,10707,2025-01-03,Male,18-24,North,In-store,Cash,Cá viên,Street Food,16000,1,0,16508.2,
+208,11680,2025-08-18,Male,18-24,Central,In-store,Mobile Wallet,Trà sữa,Beverage,50000,1,20,39896.31,4.0
+209,11469,2025-07-17,Male,45+,North,In-store,Mobile Wallet,Cá viên,Street Food,20000,1,5,18603.18,
+210,10564,2025-02-01,Male,<18,North,Phone,Cash,Bánh tráng trộn,Street Food,30000,1,0,30125.51,
+211,11469,2025-01-22,Female,25-34,North,App,Mobile Wallet,Ngô nướng,Snacks,22000,2,0,44428.17,3.0
+212,10708,2025-04-18,Male,45+,Central,In-store,Cash,Kem que,Dessert,16000,2,0,32976.03,
+213,11644,2025-04-29,Male,45+,South,In-store,Card,Cá viên,Street Food,17000,1,0,17419.38,3.0
+214,10678,2025-08-08,Male,25-34,Central,In-store,Card,Bánh tráng trộn,Street Food,26000,2,0,49449.25,
+215,10420,2025-07-10,Female,18-24,North,App,Cash,Sinh tố,Beverage,48000,1,10,43085.78,
+216,11257,2025-02-14,Female,25-34,North,Website,Card,Trà sữa,Beverage,45000,1,0,45954.98,
+217,11508,2025-01-24,Male,35-44,South,In-store,Card,Xúc xích chiên,Street Food,23000,3,0,68417.58,4.0
+218,10235,2025-04-04,Male,25-34,South,Phone,Mobile Wallet,Trà sữa,Beverage,49000,1,0,49110.25,5.0
+219,11709,2025-08-26,Male,45+,North,In-store,Card,Khoai tây chiên,Snacks,35000,1,25,26537.91,5.0
+220,10183,2025-05-09,Male,<18,North,App,Card,Khoai tây chiên,Snacks,28000,1,0,28824.46,2.0
+221,11719,2025-02-15,Female,25-34,South,Phone,Card,Chè,Dessert,22000,1,5,20873.46,
+222,11706,2025-01-03,Male,45+,South,In-store,Cash,Ngô nướng,Snacks,23000,1,0,23715.59,
+223,11545,2025-02-03,Female,25-34,North,App,Card,Sinh tố,Beverage,42000,1,0,41679.19,
+224,11496,2025-06-22,Male,25-34,South,In-store,Card,Bánh mì kẹp,Street Food,38000,1,0,39071.98,
+225,11448,2025-08-24,Female,18-24,North,Website,Mobile Wallet,Bánh ngọt,Dessert,25000,4,0,99790.54,
+226,11204,2025-02-20,Male,18-24,Central,In-store,Cash,Xúc xích chiên,Street Food,21000,1,10,18781.81,3.0
+227,10077,2025-02-12,Female,35-44,Central,Website,Third-party Pay,Xúc xích chiên,Street Food,22000,1,0,22171.33,3.0
+228,11657,2025-05-07,Male,25-34,South,Third-party,Card,Xúc xích chiên,Street Food,20000,1,0,20143.71,3.0
+229,10797,2025-08-20,Male,<18,South,In-store,Card,Khoai tây chiên,Snacks,36000,1,5,34188.24,3.0
+230,11431,2025-01-03,Male,25-34,South,In-store,Card,Bánh tráng trộn,Street Food,25000,1,0,24898.4,3.0
+231,11915,2025-03-16,Female,18-24,South,In-store,Card,Xúc xích chiên,Street Food,21000,1,0,20802.33,
+232,11213,2025-01-07,Female,18-24,South,Website,Card,Bánh ngọt,Dessert,27000,3,0,82032.03,5.0
+233,10405,2025-03-17,Male,25-34,South,In-store,Cash,Trà sữa,Beverage,41000,1,0,40782.86,
+234,10635,2025-05-10,Female,45+,North,App,Card,Sinh tố,Beverage,37000,1,0,37094.95,3.0
+235,10249,2025-08-25,Male,35-44,South,In-store,Cash,Chè,Dessert,19000,2,0,38011.49,
+236,11978,2025-04-24,Female,25-34,South,App,Third-party Pay,Chè,Dessert,23000,1,5,22604.57,
+237,11339,2025-04-12,Female,25-34,South,In-store,Card,Trà sữa,Beverage,52000,1,0,52778.67,3.0
+238,10675,2025-04-21,Female,25-34,South,Website,Card,Bánh ngọt,Dessert,24000,1,0,23991.28,5.0
+239,10111,2025-03-28,Male,18-24,Central,Website,Card,Khoai tây chiên,Snacks,30000,1,0,29445.45,
+240,10997,2025-05-22,Male,18-24,North,Phone,Mobile Wallet,Trà sữa,Beverage,52000,1,15,44446.32,
+241,11236,2025-03-26,Male,45+,South,Third-party,Card,Xúc xích chiên,Street Food,22000,2,0,43501.64,
+242,10861,2025-03-30,Female,<18,South,Website,Cash,Trà sữa,Beverage,51000,1,0,50733.76,
+243,11786,2025-05-01,Female,25-34,North,Third-party,Card,Trà sữa,Beverage,41000,1,5,39176.86,5.0
+244,10920,2025-07-10,Female,25-34,South,In-store,Card,Bánh tráng trộn,Street Food,25000,1,0,25156.37,5.0
+245,10136,2025-08-03,Female,18-24,North,App,Mobile Wallet,Bánh ngọt,Dessert,24000,3,20,56981.27,
+246,10973,2025-08-09,Female,<18,South,Phone,Mobile Wallet,Sinh tố,Beverage,45000,1,0,46084.36,
+247,10616,2025-03-25,Male,18-24,North,Website,Card,Trà sữa,Beverage,48000,2,25,69853.84,1.0
+248,11698,2025-07-23,Female,25-34,South,Third-party,Card,Sinh tố,Beverage,40000,1,0,40743.25,
+249,11262,2025-06-04,Male,<18,Central,App,Mobile Wallet,Bánh tráng trộn,Street Food,26000,1,0,26470.47,4.0
+250,11882,2025-02-17,Female,35-44,North,App,Mobile Wallet,Chè,Dessert,23000,1,10,21385.89,2.0
+251,10508,2025-01-17,Male,45+,Central,Website,Card,Cá viên,Street Food,18000,1,0,18218.04,
+252,11378,2025-06-18,Male,18-24,Central,Third-party,Cash,Khoai tây chiên,Snacks,31000,2,5,58626.78,4.0
+253,10368,2025-08-21,Male,18-24,South,In-store,Cash,Ngô nướng,Snacks,19000,1,10,17251.04,
+254,10078,2025-06-22,Male,45+,South,Website,Mobile Wallet,Xúc xích chiên,Street Food,18000,2,5,34256.68,2.0
+255,10281,2025-06-14,Female,<18,Central,In-store,Mobile Wallet,Ngô nướng,Snacks,23000,3,0,69239.08,
+256,11240,2025-02-09,Female,25-34,South,In-store,Card,Ngô nướng,Snacks,18000,2,0,36142.65,
+257,11123,2025-08-19,Female,35-44,Central,Website,Cash,Sinh tố,Beverage,39000,1,0,38147.18,
+258,11435,2025-05-13,Male,25-34,North,In-store,Card,Trà sữa,Beverage,49000,1,0,49859.89,3.0
+259,11722,2025-08-22,Female,45+,South,App,Third-party Pay,Kem que,Dessert,14000,1,0,13637.64,
+260,11185,2025-07-09,Female,25-34,South,In-store,Cash,Sinh tố,Beverage,39000,1,20,30237.69,
+261,10266,2025-01-21,Male,25-34,North,In-store,Card,Bắp rang bơ,Snacks,19000,1,0,18207.84,5.0
+262,10212,2025-02-26,Male,45+,Central,Third-party,Card,Bánh tráng trộn,Street Food,28000,1,10,24538.29,
+263,11086,2025-03-31,Female,45+,South,Website,Cash,Trà sữa,Beverage,46000,1,20,36102.59,
+264,10427,2025-04-03,Female,35-44,South,In-store,Mobile Wallet,Trà sữa,Beverage,46000,1,0,45473.69,5.0
+265,11879,2025-07-25,Male,25-34,North,In-store,Cash,Xúc xích chiên,Street Food,21000,1,0,20762.19,
+266,10174,2025-03-23,Female,25-34,South,Website,Cash,Sinh tố,Beverage,39000,1,5,37710.28,
+267,10815,2025-02-19,Male,35-44,North,App,Mobile Wallet,Bánh tráng trộn,Street Food,25000,1,0,25457.7,1.0
+268,11036,2025-04-28,Female,25-34,North,Website,Mobile Wallet,Sinh tố,Beverage,45000,2,0,88001.94,
+269,11705,2025-05-06,Male,25-34,South,In-store,Mobile Wallet,Cá viên,Street Food,20000,1,0,20269.04,
+270,11449,2025-05-09,Female,35-44,South,In-store,Card,Trà sữa,Beverage,51000,1,0,50298.56,
+271,10212,2025-01-31,Male,35-44,South,Phone,Cash,Khoai tây chiên,Snacks,27000,1,0,27617.41,4.0
+272,11345,2025-04-11,Male,25-34,Central,App,Card,Bánh tráng trộn,Street Food,29000,1,0,28618.04,5.0
+273,11198,2025-07-16,Female,<18,North,In-store,Cash,Bánh ngọt,Dessert,30000,2,0,59539.93,
+274,11247,2025-05-29,Female,18-24,South,Website,Card,Bánh mì kẹp,Street Food,41000,1,0,40259.56,4.0
+275,10188,2025-06-29,Male,18-24,South,In-store,Mobile Wallet,Khoai tây chiên,Snacks,27000,1,0,27075.49,3.0
+276,10737,2025-02-09,Female,25-34,South,App,Cash,Sinh tố,Beverage,43000,1,15,35748.09,
+277,10750,2025-04-15,Male,<18,North,In-store,Card,Bánh tráng trộn,Street Food,24000,1,0,24003.28,
+278,10620,2025-04-01,Female,25-34,North,Website,Third-party Pay,Trà sữa,Beverage,44000,1,0,45151.92,5.0
+279,11444,2025-03-26,Female,45+,South,Website,Card,Chè,Dessert,24000,2,0,49232.98,4.0
+280,11114,2025-07-08,Female,35-44,South,Third-party,Card,Sinh tố,Beverage,39000,1,10,35402.0,
+281,11418,2025-01-07,Male,25-34,Central,Website,Card,Bánh ngọt,Dessert,23000,1,15,19590.06,
+282,10830,2025-04-21,Female,25-34,Central,Website,Mobile Wallet,Trà sữa,Beverage,46000,1,0,45058.33,
+283,11968,2025-07-11,Male,45+,South,Phone,Card,Khoai tây chiên,Snacks,34000,1,0,33942.43,4.0
+284,11782,2025-05-09,Female,35-44,North,Website,Cash,Sinh tố,Beverage,44000,1,0,45104.37,3.0
+285,11341,2025-08-21,Male,18-24,South,Website,Card,Trà sữa,Beverage,52000,1,0,51995.15,
+286,10999,2025-02-08,Female,25-34,North,In-store,Cash,Chè,Dessert,20000,1,0,19803.01,1.0
+287,10446,2025-08-22,Male,45+,North,Phone,Card,Bánh tráng trộn,Street Food,27000,1,15,22727.0,3.0
+288,10851,2025-03-26,Female,18-24,South,App,Card,Trà sữa,Beverage,51000,1,0,51224.43,4.0
+289,11191,2025-04-25,Male,25-34,South,App,Mobile Wallet,Ngô nướng,Snacks,22000,1,0,22163.89,
+290,10592,2025-05-03,Male,<18,Central,In-store,Mobile Wallet,Khoai tây chiên,Snacks,34000,2,0,69232.0,
+291,11816,2025-04-17,Female,25-34,Central,App,Cash,Kem que,Dessert,17000,1,0,16457.04,
+292,11650,2025-03-14,Male,<18,North,App,Cash,Trà sữa,Beverage,43000,2,0,86357.18,
+293,11876,2025-01-15,Female,25-34,South,App,Cash,Trà sữa,Beverage,46000,1,25,34493.22,
+294,10260,2025-01-27,Male,25-34,Central,Third-party,Card,Khoai tây chiên,Snacks,36000,2,0,73416.94,1.0
+295,10199,2025-02-28,Male,25-34,Central,App,Card,Cá viên,Street Food,17000,2,0,33361.34,
+296,10814,2025-06-29,Female,35-44,South,Third-party,Card,Ngô nướng,Snacks,19000,1,0,19164.57,
+297,10907,2025-02-26,Female,25-34,South,Phone,Card,Sinh tố,Beverage,42000,1,15,35376.15,5.0
+298,11036,2025-02-03,Male,25-34,South,App,Cash,Chè,Dessert,18000,2,0,35802.73,5.0
+299,10176,2025-04-13,Female,18-24,North,Third-party,Cash,Sinh tố,Beverage,37000,1,0,36678.5,4.0
+300,10756,2025-03-23,Female,35-44,Central,In-store,Card,Sinh tố,Beverage,44000,1,0,43583.94,3.0
+301,11461,2025-05-09,Female,<18,Central,App,Cash,Bắp rang bơ,Snacks,22000,1,0,22158.95,
+302,11210,2025-02-07,Male,<18,North,App,Mobile Wallet,Khoai tây chiên,Snacks,36000,1,15,30085.82,
+303,11840,2025-04-19,Male,25-34,North,App,Card,Bắp rang bơ,Snacks,22000,2,0,42463.81,
+304,10062,2025-01-14,Male,25-34,South,Website,Mobile Wallet,Trà sữa,Beverage,46000,1,0,45956.55,
+305,11344,2025-07-16,Female,25-34,South,Phone,Cash,Bánh ngọt,Dessert,23000,1,0,23275.6,5.0
+306,11795,2025-04-19,Male,35-44,North,App,Card,Khoai tây chiên,Snacks,36000,1,5,33392.37,
+307,10044,2025-07-09,Female,25-34,South,Third-party,Cash,Sinh tố,Beverage,40000,1,0,38913.9,
+308,10522,2025-05-15,Female,18-24,South,In-store,Third-party Pay,Trà sữa,Beverage,51000,1,0,50974.94,2.0
+309,11321,2025-05-09,Male,<18,Central,In-store,Card,Kem que,Dessert,15000,1,0,15044.38,
+310,10416,2025-05-14,Male,25-34,North,App,Cash,Chè,Dessert,22000,1,0,22187.32,
+311,10746,2025-03-20,Male,35-44,North,Phone,Cash,Bánh tráng trộn,Street Food,23000,1,15,20265.29,4.0
+312,11447,2025-02-20,Male,35-44,South,App,Third-party Pay,Ngô nướng,Snacks,22000,1,5,20943.15,
+313,11202,2025-01-18,Male,25-34,Central,Website,Card,Cá viên,Street Food,21000,1,0,21455.26,
+314,10637,2025-03-08,Female,18-24,North,Third-party,Card,Khoai tây chiên,Snacks,31000,1,0,31056.3,
+315,10259,2025-07-24,Male,18-24,South,Phone,Card,Cá viên,Street Food,19000,1,0,19190.11,
+316,10617,2025-03-08,Female,25-34,North,Phone,Cash,Sinh tố,Beverage,46000,1,0,46452.36,
+317,11274,2025-02-13,Female,25-34,North,App,Cash,Trà sữa,Beverage,45000,1,0,45961.34,5.0
+318,10036,2025-03-04,Female,18-24,South,Website,Card,Trà sữa,Beverage,46000,1,0,44822.67,
+319,10301,2025-02-26,Female,18-24,North,App,Mobile Wallet,Trà sữa,Beverage,48000,1,0,47081.9,3.0
+320,10591,2025-07-15,Female,25-34,South,Phone,Cash,Ngô nướng,Snacks,23000,1,5,21494.1,
+321,10271,2025-06-17,Female,25-34,Central,Website,Card,Bánh ngọt,Dessert,29000,1,0,28473.62,
+322,10243,2025-03-01,Male,18-24,North,In-store,Cash,Ngô nướng,Snacks,19000,1,0,18836.32,5.0
+323,10171,2025-03-09,Male,18-24,North,Website,Cash,Bánh tráng trộn,Street Food,29000,2,30,41342.99,
+324,11300,2025-03-27,Male,25-34,South,App,Card,Xúc xích chiên,Street Food,24000,3,20,57224.73,
+325,10662,2025-03-05,Male,25-34,North,Third-party,Mobile Wallet,Cá viên,Street Food,19000,1,5,17925.69,2.0
+326,10416,2025-08-03,Male,25-34,North,App,Mobile Wallet,Khoai tây chiên,Snacks,35000,1,0,35656.25,4.0
+327,11780,2025-01-26,Male,<18,Central,In-store,Mobile Wallet,Bánh ngọt,Dessert,28000,1,0,27372.11,
+328,11157,2025-01-25,Female,35-44,North,In-store,Card,Sinh tố,Beverage,38000,1,0,36638.6,3.0
+329,11197,2025-06-03,Male,25-34,South,Third-party,Cash,Khoai tây chiên,Snacks,28000,1,0,27869.25,5.0
+330,11762,2025-01-10,Male,25-34,South,Website,Card,Sinh tố,Beverage,42000,1,0,40373.85,
+331,10952,2025-05-12,Male,25-34,Central,In-store,Cash,Bánh tráng trộn,Street Food,24000,1,0,23239.28,1.0
+332,10333,2025-06-23,Female,<18,South,Website,Card,Kem que,Dessert,18000,2,0,36667.83,
+333,11248,2025-05-17,Male,18-24,Central,Third-party,Mobile Wallet,Trà sữa,Beverage,43000,1,15,36539.21,4.0
+334,10580,2025-03-28,Male,35-44,South,App,Cash,Khoai tây chiên,Snacks,27000,1,20,21416.92,4.0
+335,11266,2025-02-23,Female,18-24,Central,App,Cash,Bánh ngọt,Dessert,28000,2,0,56787.67,
+336,11002,2025-08-08,Female,18-24,North,App,Cash,Bánh ngọt,Dessert,26000,3,0,78117.5,5.0
+337,10470,2025-07-28,Female,18-24,North,Phone,Cash,Bánh tráng trộn,Street Food,23000,1,5,22110.66,
+338,11094,2025-04-14,Female,45+,South,Website,Mobile Wallet,Trà sữa,Beverage,43000,1,0,42884.03,
+339,11991,2025-08-09,Male,25-34,North,App,Card,Trà sữa,Beverage,45000,1,0,44210.53,
+340,11939,2025-08-16,Female,25-34,North,In-store,Card,Trà sữa,Beverage,49000,1,25,37349.4,3.0
+341,11447,2025-08-15,Female,35-44,Central,In-store,Card,Trà sữa,Beverage,51000,1,0,50926.47,5.0
+342,11311,2025-05-08,Female,18-24,South,App,Card,Chè,Dessert,18000,1,0,18069.72,2.0
+343,11101,2025-04-26,Male,25-34,North,App,Mobile Wallet,Ngô nướng,Snacks,19000,2,0,37801.21,5.0
+344,11473,2025-04-03,Female,25-34,North,In-store,Card,Khoai tây chiên,Snacks,32000,2,0,65628.21,4.0
+345,11761,2025-04-28,Female,25-34,North,App,Card,Xúc xích chiên,Street Food,21000,1,0,20488.19,2.0
+346,10227,2025-02-17,Female,25-34,North,App,Mobile Wallet,Trà sữa,Beverage,49000,1,5,45707.02,
+347,10834,2025-06-11,Female,18-24,North,App,Card,Bánh ngọt,Dessert,30000,2,0,59282.67,5.0
+348,10869,2025-04-10,Female,25-34,South,App,Cash,Trà sữa,Beverage,51000,1,0,49316.74,
+349,10359,2025-02-04,Female,18-24,South,Third-party,Mobile Wallet,Bắp rang bơ,Snacks,20000,1,0,19721.36,
+350,10600,2025-07-14,Male,<18,North,Third-party,Mobile Wallet,Bánh tráng trộn,Street Food,26000,1,0,25772.99,3.0
+351,11668,2025-05-22,Female,35-44,North,In-store,Card,Sinh tố,Beverage,37000,1,0,36376.11,4.0
+352,11418,2025-08-14,Male,18-24,South,App,Cash,Bắp rang bơ,Snacks,24000,1,0,24179.62,
+353,10823,2025-04-26,Female,35-44,Central,Third-party,Card,Khoai tây chiên,Snacks,27000,2,10,49931.84,
+354,10968,2025-07-15,Female,25-34,Central,In-store,Cash,Ngô nướng,Snacks,21000,2,0,41913.84,
+355,10478,2025-07-11,Male,25-34,Central,App,Mobile Wallet,Bánh mì kẹp,Street Food,34000,1,0,34611.42,
+356,10996,2025-04-13,Female,18-24,South,In-store,Cash,Trà sữa,Beverage,45000,2,0,84958.42,3.0
+357,10199,2025-06-09,Male,<18,South,App,Third-party Pay,Sinh tố,Beverage,42000,1,0,41823.8,
+358,10138,2025-06-02,Female,45+,South,Third-party,Mobile Wallet,Khoai tây chiên,Snacks,33000,1,10,29865.37,5.0
+359,11532,2025-03-22,Male,<18,North,In-store,Card,Khoai tây chiên,Snacks,30000,1,10,27069.88,
+360,11898,2025-07-31,Male,35-44,Central,App,Cash,Trà sữa,Beverage,54000,1,5,51253.13,
+361,11292,2025-08-16,Female,18-24,South,In-store,Card,Xúc xích chiên,Street Food,21000,3,0,63315.15,
+362,10042,2025-02-06,Male,25-34,South,App,Cash,Khoai tây chiên,Snacks,32000,1,20,26652.38,
+363,10688,2025-01-15,Female,18-24,South,Third-party,Card,Xúc xích chiên,Street Food,23000,1,25,17389.66,5.0
+364,10995,2025-05-07,Female,45+,North,In-store,Cash,Sinh tố,Beverage,42000,2,20,67000.16,
+365,10913,2025-01-03,Female,25-34,North,App,Cash,Khoai tây chiên,Snacks,30000,1,0,28893.33,
+366,11996,2025-04-25,Female,18-24,South,App,Cash,Bánh ngọt,Dessert,28000,1,0,28292.37,5.0
+367,10650,2025-02-19,Female,45+,South,Phone,Cash,Bánh ngọt,Dessert,25000,1,0,25292.45,
+368,10295,2025-06-12,Female,35-44,South,Phone,Cash,Bánh mì kẹp,Street Food,40000,1,10,36648.43,3.0
+369,11556,2025-07-04,Male,18-24,North,Website,Card,Bánh tráng trộn,Street Food,26000,2,0,52639.2,2.0
+370,11148,2025-07-15,Female,18-24,South,Third-party,Card,Khoai tây chiên,Snacks,35000,1,0,35176.74,
+371,10564,2025-01-08,Male,<18,South,Website,Card,Bánh tráng trộn,Street Food,24000,1,0,23992.78,3.0
+372,11227,2025-07-20,Male,35-44,South,App,Card,Bánh ngọt,Dessert,26000,1,5,24347.98,
+373,11706,2025-06-30,Male,18-24,North,In-store,Card,Kem que,Dessert,18000,1,0,18683.81,4.0
+374,10026,2025-01-21,Female,25-34,North,In-store,Mobile Wallet,Khoai tây chiên,Snacks,31000,3,0,97142.99,5.0
+375,11958,2025-06-17,Male,25-34,North,App,Card,Bánh tráng trộn,Street Food,26000,1,0,26463.82,4.0
+376,11546,2025-01-03,Male,25-34,Central,Third-party,Card,Khoai tây chiên,Snacks,35000,1,0,33992.27,
+377,10466,2025-06-19,Female,18-24,Central,In-store,Cash,Bánh ngọt,Dessert,28000,1,0,28064.42,
+378,11483,2025-03-04,Female,35-44,South,In-store,Card,Bánh mì kẹp,Street Food,34000,1,0,33215.89,
+379,11830,2025-08-04,Female,18-24,South,In-store,Third-party Pay,Trà sữa,Beverage,47000,3,0,140741.65,5.0
+380,11446,2025-06-01,Female,25-34,Central,In-store,Card,Bánh mì kẹp,Street Food,37000,1,15,30634.72,4.0
+381,10977,2025-05-27,Female,45+,South,Website,Mobile Wallet,Sinh tố,Beverage,39000,1,0,39606.08,5.0
+382,11442,2025-02-03,Female,35-44,North,App,Card,Sinh tố,Beverage,38000,1,0,37869.62,4.0
+383,11715,2025-02-12,Male,25-34,Central,In-store,Third-party Pay,Sinh tố,Beverage,47000,1,0,46542.46,
+384,10486,2025-06-11,Male,35-44,Central,In-store,Cash,Khoai tây chiên,Snacks,31000,1,0,30663.94,
+385,11791,2025-02-10,Female,35-44,Central,In-store,Card,Bánh ngọt,Dessert,28000,1,5,27080.01,
+386,10480,2025-04-07,Female,18-24,North,In-store,Cash,Trà sữa,Beverage,46000,1,25,32951.96,5.0
+387,11625,2025-05-22,Male,25-34,South,Website,Card,Trà sữa,Beverage,51000,1,0,50702.57,
+388,10198,2025-01-15,Male,18-24,South,App,Card,Bánh ngọt,Dessert,26000,2,0,50076.82,4.0
+389,11491,2025-04-01,Male,25-34,South,In-store,Card,Xúc xích chiên,Street Food,22000,1,25,16248.94,5.0
+390,10635,2025-03-24,Female,25-34,North,App,Cash,Bánh mì kẹp,Street Food,34000,1,10,30266.63,
+391,10684,2025-05-02,Female,18-24,North,Phone,Card,Trà sữa,Beverage,45000,1,5,44711.25,
+392,11270,2025-06-10,Female,35-44,North,Website,Mobile Wallet,Trà sữa,Beverage,46000,1,15,39248.19,3.0
+393,11182,2025-08-02,Female,<18,North,Phone,Mobile Wallet,Khoai tây chiên,Snacks,28000,1,0,28762.72,3.0
+394,11742,2025-01-10,Male,25-34,North,In-store,Cash,Bánh tráng trộn,Street Food,28000,2,15,47198.06,3.0
+395,11949,2025-03-28,Female,<18,South,In-store,Card,Trà sữa,Beverage,45000,1,0,45380.15,
+396,10432,2025-05-19,Female,25-34,South,App,Mobile Wallet,Sinh tố,Beverage,41000,1,0,40389.27,
+397,11743,2025-03-29,Male,18-24,South,In-store,Card,Bánh tráng trộn,Street Food,30000,1,5,27771.28,
+398,11765,2025-04-25,Female,25-34,North,Website,Cash,Bánh ngọt,Dessert,25000,1,0,25493.69,
+399,11023,2025-02-23,Male,45+,Central,App,Mobile Wallet,Sinh tố,Beverage,47000,1,0,48240.23,
+400,10717,2025-06-29,Male,25-34,North,Third-party,Mobile Wallet,Bánh tráng trộn,Street Food,28000,2,0,57222.3,
+401,11225,2025-04-11,Female,25-34,South,App,Card,Trà sữa,Beverage,41000,1,0,42039.05,
+402,10750,2025-06-05,Female,18-24,South,Third-party,Card,Trà sữa,Beverage,46000,1,0,45364.64,
+403,11352,2025-05-10,Male,45+,Central,App,Mobile Wallet,Ngô nướng,Snacks,23000,1,0,23228.56,
+404,11585,2025-03-22,Female,25-34,South,App,Card,Trà sữa,Beverage,45000,2,0,88677.51,3.0
+405,10028,2025-01-20,Female,35-44,South,In-store,Cash,Bánh tráng trộn,Street Food,27000,4,10,98682.75,
+406,10041,2025-07-12,Female,35-44,South,In-store,Third-party Pay,Trà sữa,Beverage,43000,2,0,86751.8,
+407,10919,2025-07-08,Female,25-34,North,Third-party,Mobile Wallet,Bánh ngọt,Dessert,30000,1,0,30589.26,
+408,10720,2025-06-03,Male,25-34,Central,Phone,Card,Khoai tây chiên,Snacks,33000,1,0,33484.67,
+409,11542,2025-06-07,Male,25-34,Central,In-store,Cash,Ngô nướng,Snacks,23000,1,25,17273.37,
+410,11299,2025-05-10,Female,35-44,North,Third-party,Card,Sinh tố,Beverage,41000,3,15,103491.97,
+411,10914,2025-04-02,Female,35-44,Central,App,Mobile Wallet,Cá viên,Street Food,16000,1,20,12892.4,
+412,11051,2025-07-05,Female,18-24,North,App,Cash,Cá viên,Street Food,18000,1,0,17651.85,3.0
+413,10474,2025-06-27,Female,18-24,North,In-store,Third-party Pay,Khoai tây chiên,Snacks,31000,1,10,27839.8,3.0
+414,10693,2025-03-26,Female,45+,North,Third-party,Cash,Cá viên,Street Food,21000,1,20,17013.28,
+415,11409,2025-07-25,Female,25-34,North,App,Card,Sinh tố,Beverage,48000,1,0,47997.96,
+416,11726,2025-07-04,Male,35-44,North,App,Mobile Wallet,Bánh tráng trộn,Street Food,29000,4,0,116500.78,1.0
+417,11218,2025-04-20,Female,25-34,Central,App,Card,Ngô nướng,Snacks,21000,1,0,21470.24,
+418,10648,2025-07-11,Male,35-44,Central,App,Cash,Bánh ngọt,Dessert,23000,1,10,20918.58,
+419,10688,2025-06-29,Male,18-24,Central,Phone,Mobile Wallet,Khoai tây chiên,Snacks,28000,1,0,27778.59,3.0
+420,11303,2025-03-31,Male,25-34,Central,In-store,Cash,Xúc xích chiên,Street Food,20000,3,0,59542.35,
+421,10504,2025-08-25,Female,35-44,North,Website,Card,Trà sữa,Beverage,53000,1,0,52706.19,
+422,11084,2025-07-09,Female,25-34,North,Website,Card,Trà sữa,Beverage,54000,1,30,37513.51,4.0
+423,11859,2025-08-23,Male,18-24,Central,In-store,Card,Cá viên,Street Food,19000,1,0,19189.34,4.0
+424,11851,2025-02-22,Female,<18,Central,Third-party,Cash,Bắp rang bơ,Snacks,19000,4,0,78033.3,
+425,10781,2025-03-26,Female,25-34,Central,App,Cash,Trà sữa,Beverage,43000,2,0,86515.21,
+426,10456,2025-02-20,Female,18-24,North,In-store,Card,Ngô nướng,Snacks,18000,1,0,17879.36,5.0
+427,10880,2025-05-22,Female,18-24,Central,Phone,Card,Bánh ngọt,Dessert,29000,1,0,29169.18,5.0
+428,11321,2025-04-09,Female,25-34,South,Third-party,Card,Xúc xích chiên,Street Food,22000,1,0,21124.69,
+429,11172,2025-07-26,Male,35-44,North,App,Cash,Khoai tây chiên,Snacks,28000,1,0,27555.43,
+430,11351,2025-02-28,Female,<18,South,In-store,Cash,Trà sữa,Beverage,41000,1,20,32251.55,
+431,10047,2025-04-02,Female,25-34,North,Third-party,Card,Sinh tố,Beverage,40000,1,5,38884.48,5.0
+432,10541,2025-06-14,Male,18-24,North,App,Card,Bánh tráng trộn,Street Food,29000,1,0,27585.25,
+433,11037,2025-02-24,Male,35-44,North,Website,Card,Bánh tráng trộn,Street Food,24000,1,15,20982.82,5.0
+434,11749,2025-02-18,Male,25-34,South,App,Card,Trà sữa,Beverage,43000,1,0,43622.98,
+435,11083,2025-08-17,Female,18-24,North,Website,Third-party Pay,Ngô nướng,Snacks,21000,3,0,62896.92,
+436,10377,2025-01-17,Male,<18,North,Third-party,Cash,Ngô nướng,Snacks,22000,1,0,22224.84,
+437,10687,2025-04-03,Male,35-44,South,Website,Card,Xúc xích chiên,Street Food,23000,1,0,22373.78,
+438,11613,2025-06-26,Male,18-24,South,App,Card,Kem que,Dessert,17000,1,0,16825.57,
+439,11624,2025-07-29,Female,18-24,Central,Phone,Mobile Wallet,Trà sữa,Beverage,44000,1,0,44150.21,
+440,10628,2025-02-14,Female,25-34,Central,In-store,Cash,Ngô nướng,Snacks,20000,1,0,19749.84,
+441,11573,2025-08-26,Female,25-34,Central,App,Cash,Chè,Dessert,22000,1,0,21606.06,
+442,10265,2025-02-05,Female,18-24,North,Phone,Card,Bánh ngọt,Dessert,29000,1,0,28893.3,
+443,11544,2025-05-26,Female,18-24,North,Third-party,Cash,Trà sữa,Beverage,44000,1,0,44144.11,
+444,10123,2025-01-30,Male,18-24,North,Website,Card,Bánh tráng trộn,Street Food,28000,1,0,28931.72,
+445,11869,2025-06-09,Female,18-24,South,Third-party,Mobile Wallet,Trà sữa,Beverage,45000,1,0,44470.17,4.0
+446,10619,2025-06-21,Male,25-34,South,In-store,Card,Khoai tây chiên,Snacks,32000,1,0,31843.55,
+447,10557,2025-06-11,Male,25-34,Central,Website,Cash,Trà sữa,Beverage,50000,1,0,49378.18,
+448,11898,2025-06-02,Male,18-24,North,App,Mobile Wallet,Chè,Dessert,21000,2,0,43215.92,
+449,10168,2025-02-04,Male,35-44,Central,App,Third-party Pay,Khoai tây chiên,Snacks,34000,1,0,34473.43,
+450,10315,2025-07-08,Male,35-44,Central,In-store,Card,Khoai tây chiên,Snacks,34000,1,5,31760.08,
+451,10570,2025-06-23,Female,35-44,South,App,Card,Sinh tố,Beverage,41000,1,0,41361.08,
+452,11408,2025-05-03,Male,25-34,Central,In-store,Mobile Wallet,Ngô nướng,Snacks,24000,1,25,18420.77,5.0
+453,10927,2025-01-26,Male,35-44,North,App,Card,Bánh tráng trộn,Street Food,26000,1,0,26806.98,
+454,11006,2025-08-19,Female,35-44,North,In-store,Card,Khoai tây chiên,Snacks,29000,1,25,21892.73,
+455,10067,2025-03-14,Male,25-34,North,In-store,Card,Xúc xích chiên,Street Food,24000,2,0,47721.47,5.0
+456,11164,2025-05-11,Male,25-34,North,Website,Mobile Wallet,Bánh tráng trộn,Street Food,27000,1,25,20458.74,
+457,10814,2025-02-24,Male,25-34,South,In-store,Cash,Bánh tráng trộn,Street Food,25000,2,0,48851.42,5.0
+458,10228,2025-01-22,Female,18-24,North,App,Mobile Wallet,Trà sữa,Beverage,50000,1,15,41694.17,
+459,11805,2025-04-20,Male,35-44,North,In-store,Cash,Khoai tây chiên,Snacks,28000,1,25,21083.12,
+460,11865,2025-03-08,Female,25-34,Central,In-store,Cash,Chè,Dessert,22000,2,0,45340.2,
+461,11406,2025-07-03,Male,35-44,North,Third-party,Card,Bánh tráng trộn,Street Food,30000,2,0,59343.33,
+462,11272,2025-06-24,Female,25-34,Central,Website,Card,Chè,Dessert,21000,1,15,18037.94,4.0
+463,10947,2025-08-19,Male,25-34,Central,Third-party,Card,Xúc xích chiên,Street Food,21000,1,0,20305.65,
+464,10024,2025-02-22,Female,45+,South,Website,Cash,Ngô nướng,Snacks,21000,1,0,21020.76,
+465,10106,2025-01-07,Male,45+,South,In-store,Mobile Wallet,Khoai tây chiên,Snacks,35000,1,30,24582.9,5.0
+466,10177,2025-05-26,Female,25-34,North,App,Cash,Trà sữa,Beverage,45000,1,0,44700.55,
+467,11947,2025-07-30,Female,25-34,North,App,Card,Cá viên,Street Food,20000,1,5,18930.17,
+468,11583,2025-06-07,Female,18-24,North,In-store,Cash,Bánh ngọt,Dessert,28000,1,5,26196.06,
+469,11772,2025-03-05,Male,25-34,North,In-store,Mobile Wallet,Trà sữa,Beverage,54000,1,0,53949.57,
+470,10601,2025-03-07,Male,<18,South,Third-party,Card,Ngô nướng,Snacks,23000,3,0,70247.25,5.0
+471,11974,2025-06-11,Female,45+,North,In-store,Mobile Wallet,Ngô nướng,Snacks,23000,2,0,44152.24,
+472,10957,2025-01-29,Male,25-34,Central,App,Cash,Bánh ngọt,Dessert,24000,1,15,20170.98,5.0
+473,10551,2025-08-04,Female,18-24,Central,In-store,Cash,Trà sữa,Beverage,48000,1,0,48442.63,
+474,11562,2025-05-14,Male,18-24,Central,In-store,Mobile Wallet,Khoai tây chiên,Snacks,27000,1,0,26423.57,4.0
+475,11978,2025-07-06,Male,18-24,North,Third-party,Cash,Xúc xích chiên,Street Food,18000,2,0,34754.07,
+476,11051,2025-02-27,Male,25-34,South,App,Cash,Cá viên,Street Food,19000,1,0,19163.22,2.0
+477,11371,2025-08-11,Female,35-44,North,In-store,Mobile Wallet,Sinh tố,Beverage,45000,1,0,47694.97,
+478,10759,2025-01-03,Female,35-44,North,App,Mobile Wallet,Trà sữa,Beverage,42000,2,10,74536.24,4.0
+479,11455,2025-03-11,Female,25-34,North,App,Cash,Trà sữa,Beverage,45000,1,10,39685.68,
+480,10811,2025-06-23,Female,35-44,Central,App,Cash,Trà sữa,Beverage,41000,1,0,40404.04,
+481,11332,2025-02-27,Male,25-34,North,In-store,Cash,Xúc xích chiên,Street Food,20000,1,0,19819.51,
+482,11203,2025-05-27,Female,25-34,Central,App,Mobile Wallet,Khoai tây chiên,Snacks,29000,1,0,29522.49,
+483,11040,2025-01-22,Male,25-34,South,In-store,Card,Xúc xích chiên,Street Food,23000,1,15,19123.76,5.0
+484,10127,2025-04-07,Male,<18,South,In-store,Cash,Chè,Dessert,23000,2,0,47510.65,4.0
+485,11848,2025-01-21,Female,25-34,South,Website,Card,Bánh ngọt,Dessert,26000,1,0,25923.72,
+486,11521,2025-01-25,Male,35-44,South,App,Cash,Sinh tố,Beverage,39000,1,0,38723.81,
+487,11678,2025-07-10,Female,35-44,Central,In-store,Cash,Kem que,Dessert,14000,2,0,28461.67,1.0
+488,10251,2025-02-27,Male,25-34,North,Website,Third-party Pay,Sinh tố,Beverage,47000,2,0,94678.5,3.0
+489,10334,2025-03-31,Male,25-34,South,In-store,Card,Bánh tráng trộn,Street Food,27000,1,10,24394.32,4.0
+490,11842,2025-03-08,Male,18-24,Central,App,Card,Sinh tố,Beverage,42000,1,0,40898.36,
+491,10496,2025-07-26,Female,<18,South,Website,Mobile Wallet,Bánh tráng trộn,Street Food,28000,1,0,27773.22,4.0
+492,10490,2025-05-17,Female,18-24,Central,Phone,Card,Bánh ngọt,Dessert,24000,1,20,19355.64,1.0
+493,10904,2025-04-10,Female,25-34,South,App,Mobile Wallet,Trà sữa,Beverage,54000,1,10,48884.84,4.0
+494,11445,2025-02-04,Male,35-44,North,App,Cash,Trà sữa,Beverage,45000,2,0,87325.15,2.0
+495,11051,2025-06-08,Male,25-34,Central,In-store,Card,Xúc xích chiên,Street Food,22000,3,0,65628.28,
+496,11119,2025-07-15,Female,18-24,Central,Third-party,Card,Ngô nướng,Snacks,20000,1,0,19992.27,3.0
+497,10938,2025-01-13,Male,18-24,South,App,Cash,Khoai tây chiên,Snacks,33000,1,0,34649.06,
+498,11577,2025-03-26,Female,25-34,South,In-store,Cash,Xúc xích chiên,Street Food,19000,1,15,16316.48,4.0
+499,11266,2025-03-03,Female,35-44,North,Website,Card,Sinh tố,Beverage,40000,1,5,38378.55,5.0
+500,10235,2025-01-03,Male,18-24,North,Website,Cash,Cá viên,Street Food,17000,1,0,17243.69,
+501,11398,2025-05-03,Female,<18,Central,In-store,Card,Sinh tố,Beverage,47000,2,0,93693.2,
+502,10561,2025-02-02,Female,25-34,South,App,Mobile Wallet,Bánh tráng trộn,Street Food,23000,1,0,23209.37,5.0
+503,10750,2025-05-09,Female,35-44,North,In-store,Card,Bánh tráng trộn,Street Food,25000,1,10,22078.6,
+504,10367,2025-01-29,Female,<18,Central,App,Cash,Sinh tố,Beverage,41000,1,25,31007.93,
+505,11677,2025-08-06,Female,25-34,South,Website,Cash,Bánh tráng trộn,Street Food,24000,3,0,72112.12,3.0
+506,10398,2025-02-27,Female,25-34,South,Website,Mobile Wallet,Khoai tây chiên,Snacks,30000,1,0,29269.99,5.0
+507,11189,2025-01-22,Female,25-34,Central,App,Cash,Sinh tố,Beverage,38000,2,0,76926.74,
+508,11441,2025-01-31,Male,25-34,South,Phone,Card,Cá viên,Street Food,18000,1,15,15146.67,
+509,11858,2025-01-15,Male,<18,North,In-store,Cash,Sinh tố,Beverage,38000,1,0,36950.42,4.0
+510,10760,2025-05-27,Female,18-24,North,App,Card,Khoai tây chiên,Snacks,36000,1,0,36605.46,
+511,10572,2025-08-01,Female,25-34,North,In-store,Card,Bánh ngọt,Dessert,28000,1,0,28367.37,
+512,11733,2025-06-13,Male,18-24,Central,Phone,Cash,Bánh ngọt,Dessert,23000,2,25,34091.34,3.0
+513,11580,2025-07-13,Male,18-24,North,In-store,Cash,Bánh tráng trộn,Street Food,28000,1,0,27979.05,
+514,11956,2025-03-10,Male,18-24,South,In-store,Card,Khoai tây chiên,Snacks,35000,2,0,70423.76,
+515,10827,2025-07-04,Female,<18,South,App,Card,Bánh tráng trộn,Street Food,28000,3,0,81308.64,
+516,10623,2025-05-16,Male,<18,Central,In-store,Cash,Trà sữa,Beverage,46000,1,20,36265.09,
+517,10466,2025-03-23,Female,45+,Central,Phone,Card,Cá viên,Street Food,18000,1,10,15984.97,
+518,11749,2025-06-02,Female,18-24,Central,In-store,Mobile Wallet,Chè,Dessert,20000,1,5,18744.64,4.0
+519,11233,2025-03-27,Female,35-44,South,Website,Mobile Wallet,Khoai tây chiên,Snacks,36000,1,0,36596.77,4.0
+520,11961,2025-07-22,Female,<18,Central,In-store,Card,Bắp rang bơ,Snacks,19000,1,0,18959.93,
+521,11806,2025-01-03,Female,45+,North,App,Cash,Trà sữa,Beverage,47000,1,0,48261.8,
+522,11372,2025-03-07,Male,25-34,Central,Website,Cash,Khoai tây chiên,Snacks,28000,1,5,26027.45,
+523,10328,2025-08-18,Male,18-24,Central,Website,Card,Xúc xích chiên,Street Food,18000,1,0,17762.29,1.0
+524,10538,2025-07-22,Male,25-34,Central,Third-party,Mobile Wallet,Bánh ngọt,Dessert,23000,1,0,23210.72,
+525,10071,2025-06-06,Female,18-24,North,In-store,Card,Bánh tráng trộn,Street Food,26000,1,0,26314.53,4.0
+526,10925,2025-02-04,Female,45+,North,In-store,Mobile Wallet,Trà sữa,Beverage,52000,1,0,52065.31,5.0
+527,10504,2025-07-13,Male,<18,North,Phone,Card,Ngô nướng,Snacks,18000,1,0,18106.92,
+528,11151,2025-02-05,Female,18-24,South,App,Mobile Wallet,Trà sữa,Beverage,48000,1,0,50520.4,5.0
+529,11066,2025-03-30,Female,25-34,North,Phone,Card,Bánh ngọt,Dessert,26000,3,0,79215.99,5.0
+530,10747,2025-03-27,Male,25-34,North,In-store,Mobile Wallet,Khoai tây chiên,Snacks,34000,1,0,34274.23,
+531,11790,2025-04-11,Female,25-34,Central,In-store,Cash,Kem que,Dessert,16000,2,0,32427.88,4.0
+532,10969,2025-08-06,Male,25-34,South,App,Mobile Wallet,Trà sữa,Beverage,52000,3,0,155018.73,3.0
+533,11952,2025-07-13,Female,35-44,North,Phone,Card,Trà sữa,Beverage,49000,2,15,81349.08,4.0
+534,10673,2025-04-21,Male,18-24,Central,Website,Card,Trà sữa,Beverage,47000,2,0,94979.97,
+535,10345,2025-05-28,Male,25-34,North,Phone,Card,Khoai tây chiên,Snacks,33000,1,0,33302.49,
+536,11080,2025-01-28,Female,25-34,North,In-store,Cash,Khoai tây chiên,Snacks,28000,1,0,27113.25,
+537,11199,2025-08-24,Female,25-34,South,Website,Card,Trà sữa,Beverage,42000,1,0,40921.3,3.0
+538,10989,2025-08-24,Female,25-34,South,Third-party,Card,Bánh ngọt,Dessert,24000,1,0,23594.67,
+539,10119,2025-04-29,Male,45+,North,Third-party,Card,Cá viên,Street Food,20000,3,0,59618.05,
+540,11809,2025-02-18,Male,18-24,South,Website,Card,Cá viên,Street Food,17000,1,0,16909.45,3.0
+541,10794,2025-08-15,Female,25-34,Central,Website,Mobile Wallet,Trà sữa,Beverage,43000,1,0,43780.77,
+542,11420,2025-03-20,Male,25-34,North,Website,Card,Khoai tây chiên,Snacks,36000,1,0,36175.09,4.0
+543,11659,2025-07-01,Female,45+,South,Phone,Mobile Wallet,Sinh tố,Beverage,44000,1,0,42575.89,
+544,11699,2025-03-05,Female,25-34,South,Third-party,Card,Sinh tố,Beverage,40000,1,5,38239.37,
+545,10231,2025-01-11,Male,25-34,Central,App,Cash,Xúc xích chiên,Street Food,18000,1,15,15186.21,
+546,10654,2025-02-25,Male,18-24,South,App,Mobile Wallet,Khoai tây chiên,Snacks,33000,4,0,130085.84,
+547,11108,2025-04-02,Male,35-44,North,Website,Mobile Wallet,Cá viên,Street Food,20000,1,0,19699.25,4.0
+548,10906,2025-03-17,Female,35-44,Central,Third-party,Cash,Khoai tây chiên,Snacks,31000,1,20,23868.14,5.0
+549,10427,2025-08-01,Female,25-34,Central,Website,Cash,Bánh ngọt,Dessert,27000,1,20,22433.34,2.0
+550,11506,2025-04-10,Male,25-34,North,App,Card,Khoai tây chiên,Snacks,30000,1,0,31133.18,
+551,11616,2025-06-28,Male,25-34,South,App,Third-party Pay,Trà sữa,Beverage,47000,2,0,90626.16,4.0
+552,11638,2025-07-12,Male,18-24,South,In-store,Mobile Wallet,Khoai tây chiên,Snacks,33000,2,0,64389.77,
+553,11199,2025-06-20,Male,25-34,Central,Third-party,Card,Bánh tráng trộn,Street Food,26000,1,10,23102.17,
+554,11973,2025-06-23,Male,25-34,South,In-store,Mobile Wallet,Cá viên,Street Food,18000,1,0,17813.99,5.0
+555,11451,2025-04-24,Female,45+,North,In-store,Card,Bánh ngọt,Dessert,23000,1,0,23423.76,5.0
+556,10329,2025-02-27,Male,18-24,Central,In-store,Cash,Cá viên,Street Food,17000,1,0,16821.99,
+557,11741,2025-08-20,Male,18-24,South,In-store,Mobile Wallet,Chè,Dessert,22000,2,0,43196.1,4.0
+558,11859,2025-02-22,Female,25-34,Central,In-store,Card,Trà sữa,Beverage,45000,1,15,38626.93,5.0
+559,10676,2025-05-15,Female,35-44,South,Phone,Cash,Chè,Dessert,23000,1,0,22907.29,4.0
+560,11901,2025-04-30,Female,25-34,North,App,Mobile Wallet,Khoai tây chiên,Snacks,35000,3,0,101148.9,5.0
+561,10649,2025-03-12,Male,18-24,South,Website,Cash,Chè,Dessert,18000,1,10,16150.25,
+562,11429,2025-01-11,Male,45+,North,In-store,Card,Xúc xích chiên,Street Food,19000,5,15,81806.63,
+563,11093,2025-07-13,Female,25-34,South,In-store,Card,Kem que,Dessert,17000,2,20,27493.09,3.0
+564,11858,2025-04-25,Male,18-24,South,App,Mobile Wallet,Khoai tây chiên,Snacks,32000,1,0,31914.01,
+565,10452,2025-08-20,Female,35-44,Central,Third-party,Card,Xúc xích chiên,Street Food,23000,3,5,66532.96,
+566,10856,2025-02-22,Male,<18,South,In-store,Card,Ngô nướng,Snacks,22000,1,0,22055.87,
+567,11816,2025-04-19,Female,25-34,North,Third-party,Card,Trà sữa,Beverage,47000,1,0,47437.65,
+568,11562,2025-01-03,Male,25-34,South,Third-party,Card,Khoai tây chiên,Snacks,31000,1,0,31297.94,
+569,10668,2025-02-13,Male,18-24,South,Phone,Cash,Trà sữa,Beverage,52000,1,0,54679.57,
+570,11427,2025-02-25,Male,35-44,South,In-store,Mobile Wallet,Cá viên,Street Food,18000,1,0,18405.01,
+571,11210,2025-03-15,Male,25-34,South,Website,Cash,Trà sữa,Beverage,42000,1,5,40160.66,4.0
+572,11910,2025-08-23,Female,18-24,North,In-store,Card,Ngô nướng,Snacks,18000,3,0,53932.17,2.0
+573,11747,2025-04-28,Male,18-24,North,Third-party,Cash,Khoai tây chiên,Snacks,29000,1,0,28467.63,
+574,11463,2025-01-18,Male,18-24,South,In-store,Cash,Khoai tây chiên,Snacks,31000,1,0,31379.72,
+575,10476,2025-06-18,Female,25-34,South,Phone,Card,Bánh ngọt,Dessert,24000,1,0,23607.25,
+576,10263,2025-04-30,Female,18-24,Central,In-store,Card,Bánh tráng trộn,Street Food,27000,1,0,27348.1,
+577,10266,2025-03-25,Male,35-44,South,Third-party,Cash,Xúc xích chiên,Street Food,22000,1,0,22062.81,1.0
+578,11706,2025-04-08,Male,25-34,North,App,Card,Cá viên,Street Food,21000,3,15,51217.49,
+579,11671,2025-04-25,Male,18-24,North,App,Card,Cá viên,Street Food,21000,1,0,20881.02,3.0
+580,10499,2025-02-25,Female,35-44,South,In-store,Card,Trà sữa,Beverage,44000,1,0,44059.96,4.0
+581,11382,2025-06-01,Female,18-24,South,Website,Cash,Trà sữa,Beverage,41000,1,0,41921.09,
+582,10385,2025-06-19,Female,18-24,North,App,Cash,Sinh tố,Beverage,40000,1,0,40228.07,3.0
+583,10524,2025-04-06,Female,18-24,South,Website,Mobile Wallet,Sinh tố,Beverage,39000,1,0,39047.68,
+584,11753,2025-05-15,Female,18-24,South,Phone,Cash,Bánh ngọt,Dessert,30000,1,25,22320.61,3.0
+585,10801,2025-04-06,Female,18-24,North,In-store,Card,Sinh tố,Beverage,38000,4,0,156138.46,
+586,11308,2025-05-15,Male,35-44,Central,Website,Mobile Wallet,Xúc xích chiên,Street Food,22000,2,0,43409.42,
+587,11235,2025-02-28,Female,35-44,South,Phone,Card,Trà sữa,Beverage,51000,1,0,50179.09,
+588,10540,2025-08-05,Female,25-34,South,Website,Card,Sinh tố,Beverage,42000,1,15,36219.48,
+589,10315,2025-02-28,Female,<18,South,Website,Card,Bắp rang bơ,Snacks,21000,1,15,18333.35,
+590,11882,2025-02-12,Male,18-24,South,Third-party,Cash,Bánh tráng trộn,Street Food,27000,1,0,26238.65,4.0
+591,10044,2025-02-26,Female,18-24,South,In-store,Card,Trà sữa,Beverage,48000,1,5,45427.68,
+592,10278,2025-02-23,Male,25-34,Central,Website,Card,Khoai tây chiên,Snacks,29000,1,0,29503.83,3.0
+593,10201,2025-07-22,Female,25-34,South,App,Cash,Bánh tráng trộn,Street Food,26000,1,0,26398.99,
+594,11585,2025-03-21,Female,18-24,South,In-store,Cash,Sinh tố,Beverage,37000,1,10,33116.16,5.0
+595,11727,2025-03-07,Female,<18,South,App,Mobile Wallet,Bắp rang bơ,Snacks,22000,1,0,21342.99,2.0
+596,10728,2025-04-24,Male,25-34,North,App,Card,Cá viên,Street Food,18000,1,0,17925.35,
+597,10295,2025-04-19,Female,45+,North,In-store,Mobile Wallet,Sinh tố,Beverage,37000,1,15,32059.22,5.0
+598,10321,2025-05-12,Male,25-34,South,In-store,Card,Khoai tây chiên,Snacks,32000,1,0,31659.03,
+599,11180,2025-08-06,Male,35-44,Central,App,Third-party Pay,Chè,Dessert,18000,3,0,55731.5,
+600,10010,2025-08-19,Female,18-24,North,App,Third-party Pay,Trà sữa,Beverage,46000,2,0,93591.04,2.0
+601,11909,2025-06-30,Male,18-24,South,In-store,Cash,Sinh tố,Beverage,40000,1,10,37396.89,
+602,10235,2025-01-08,Female,35-44,South,App,Mobile Wallet,Trà sữa,Beverage,53000,2,0,109180.96,4.0
+603,11390,2025-01-07,Female,18-24,Central,In-store,Card,Sinh tố,Beverage,46000,2,5,88229.21,
+604,11984,2025-04-17,Female,25-34,North,App,Cash,Xúc xích chiên,Street Food,22000,1,0,21606.77,
+605,10598,2025-08-03,Female,25-34,North,In-store,Card,Trà sữa,Beverage,49000,1,0,49539.78,
+606,11669,2025-02-08,Female,18-24,South,App,Card,Chè,Dessert,20000,1,0,19758.94,
+607,10080,2025-08-02,Male,35-44,South,In-store,Card,Xúc xích chiên,Street Food,22000,1,0,21920.26,
+608,10788,2025-06-10,Female,<18,North,Third-party,Card,Sinh tố,Beverage,44000,1,10,39083.02,
+609,10355,2025-06-18,Female,35-44,South,Website,Mobile Wallet,Trà sữa,Beverage,51000,1,30,35834.48,
+610,10774,2025-07-03,Male,35-44,South,Phone,Mobile Wallet,Cá viên,Street Food,20000,1,0,19936.18,
+611,10999,2025-06-16,Female,45+,Central,Website,Card,Sinh tố,Beverage,40000,2,15,67715.95,
+612,11455,2025-08-20,Female,18-24,South,App,Mobile Wallet,Bánh mì kẹp,Street Food,38000,1,0,37072.4,
+613,11556,2025-03-13,Male,25-34,South,In-store,Cash,Bánh ngọt,Dessert,27000,1,5,25466.02,
+614,10575,2025-04-15,Male,<18,South,In-store,Card,Khoai tây chiên,Snacks,35000,2,0,67850.92,4.0
+615,11974,2025-06-07,Male,18-24,South,App,Card,Khoai tây chiên,Snacks,28000,2,0,56320.52,5.0
+616,11188,2025-03-04,Female,35-44,North,Third-party,Card,Trà sữa,Beverage,46000,4,5,176132.34,
+617,11756,2025-03-15,Female,45+,North,Phone,Card,Sinh tố,Beverage,37000,4,20,119916.26,5.0
+618,11032,2025-06-26,Female,<18,South,Phone,Card,Trà sữa,Beverage,54000,1,15,45220.43,
+619,11207,2025-05-11,Female,18-24,Central,In-store,Cash,Chè,Dessert,22000,1,0,21678.67,4.0
+620,10156,2025-05-08,Male,<18,Central,In-store,Third-party Pay,Xúc xích chiên,Street Food,19000,4,0,78913.22,
+621,10198,2025-03-06,Male,25-34,South,App,Mobile Wallet,Khoai tây chiên,Snacks,29000,1,0,30229.89,4.0
+622,11962,2025-07-23,Female,18-24,North,App,Card,Bánh tráng trộn,Street Food,30000,1,0,28570.81,1.0
+623,10806,2025-07-09,Female,<18,North,In-store,Card,Trà sữa,Beverage,51000,1,0,50753.93,
+624,11387,2025-05-31,Male,45+,North,Phone,Card,Chè,Dessert,18000,1,0,17840.99,5.0
+625,10284,2025-08-03,Female,18-24,South,In-store,Card,Trà sữa,Beverage,41000,1,0,41560.09,
+626,10105,2025-03-26,Female,18-24,South,In-store,Card,Bắp rang bơ,Snacks,23000,2,0,46788.46,3.0
+627,11261,2025-08-15,Female,35-44,North,In-store,Mobile Wallet,Bánh tráng trộn,Street Food,28000,5,0,134607.06,
+628,11329,2025-04-24,Female,35-44,South,Third-party,Card,Sinh tố,Beverage,39000,2,0,77686.55,4.0
+629,11309,2025-03-15,Female,18-24,North,App,Cash,Khoai tây chiên,Snacks,36000,2,5,67800.12,4.0
+630,11473,2025-01-09,Male,35-44,South,Third-party,Card,Bắp rang bơ,Snacks,19000,2,0,37156.13,5.0
+631,11506,2025-02-08,Female,25-34,North,Third-party,Mobile Wallet,Ngô nướng,Snacks,23000,1,0,22636.48,
+632,11998,2025-06-21,Female,25-34,South,App,Cash,Trà sữa,Beverage,53000,1,5,49431.33,
+633,10768,2025-08-20,Female,25-34,North,Website,Mobile Wallet,Bánh tráng trộn,Street Food,27000,1,5,26650.02,5.0
+634,11707,2025-01-09,Female,18-24,South,App,Card,Trà sữa,Beverage,42000,1,0,42833.12,
+635,11109,2025-04-15,Female,45+,Central,App,Mobile Wallet,Chè,Dessert,20000,4,0,81009.34,5.0
+636,10036,2025-07-27,Male,18-24,South,App,Card,Trà sữa,Beverage,54000,1,0,54253.05,3.0
+637,11991,2025-06-01,Female,<18,North,Phone,Card,Trà sữa,Beverage,45000,1,0,45987.72,2.0
+638,11477,2025-07-22,Female,25-34,Central,In-store,Mobile Wallet,Ngô nướng,Snacks,22000,1,0,22540.39,
+639,11589,2025-04-16,Female,18-24,North,In-store,Cash,Bắp rang bơ,Snacks,23000,1,0,22064.84,
+640,10931,2025-08-26,Male,25-34,South,Website,Cash,Cá viên,Street Food,21000,1,20,16935.76,
+641,11511,2025-07-06,Female,25-34,South,App,Mobile Wallet,Bánh ngọt,Dessert,29000,1,10,26351.06,1.0
+642,11495,2025-04-15,Female,25-34,North,Phone,Card,Bắp rang bơ,Snacks,20000,1,5,19315.9,5.0
+643,11035,2025-08-04,Female,18-24,Central,In-store,Mobile Wallet,Khoai tây chiên,Snacks,35000,1,0,35633.2,
+644,10493,2025-07-05,Female,45+,North,In-store,Card,Bánh ngọt,Dessert,24000,1,0,24362.43,
+645,10546,2025-07-21,Male,18-24,North,App,Card,Xúc xích chiên,Street Food,23000,2,0,45675.32,
+646,11507,2025-06-15,Female,45+,South,Website,Card,Bánh ngọt,Dessert,27000,1,15,22558.34,
+647,11999,2025-04-07,Male,35-44,South,App,Cash,Chè,Dessert,22000,1,0,22167.4,
+648,10428,2025-02-03,Male,25-34,North,Website,Cash,Khoai tây chiên,Snacks,29000,1,30,20542.12,4.0
+649,11628,2025-04-16,Female,18-24,South,Website,Card,Trà sữa,Beverage,48000,1,25,36276.59,3.0
+650,10990,2025-08-13,Female,25-34,South,Website,Mobile Wallet,Trà sữa,Beverage,45000,1,10,40023.2,3.0
+651,10425,2025-07-19,Male,25-34,North,Third-party,Card,Chè,Dessert,22000,1,0,20936.01,1.0
+652,10864,2025-08-24,Male,18-24,South,In-store,Card,Khoai tây chiên,Snacks,32000,2,10,57974.9,5.0
+653,11249,2025-02-06,Female,18-24,North,Website,Card,Sinh tố,Beverage,40000,1,0,39088.03,
+654,11950,2025-02-26,Female,45+,North,App,Mobile Wallet,Sinh tố,Beverage,45000,1,10,40604.0,
+655,10996,2025-06-29,Male,<18,South,Website,Cash,Bánh tráng trộn,Street Food,27000,1,0,27576.61,
+656,11305,2025-04-29,Female,18-24,South,Third-party,Card,Khoai tây chiên,Snacks,29000,1,0,28689.98,3.0
+657,10337,2025-08-11,Male,18-24,South,App,Mobile Wallet,Bánh tráng trộn,Street Food,29000,1,0,29152.03,
+658,11674,2025-01-01,Male,18-24,North,App,Card,Bánh tráng trộn,Street Food,27000,3,0,79887.27,
+659,11013,2025-04-07,Male,18-24,South,In-store,Card,Bánh tráng trộn,Street Food,24000,2,0,47857.63,
+660,11441,2025-08-23,Female,25-34,North,App,Card,Chè,Dessert,19000,2,0,37628.34,5.0
+661,10215,2025-01-19,Female,25-34,Central,Third-party,Card,Trà sữa,Beverage,43000,2,0,88573.44,
+662,11970,2025-04-17,Female,45+,Central,In-store,Mobile Wallet,Bắp rang bơ,Snacks,24000,1,0,24781.28,3.0
+663,10998,2025-05-18,Male,25-34,North,In-store,Third-party Pay,Bánh tráng trộn,Street Food,26000,1,0,26294.02,3.0
+664,11411,2025-07-18,Female,25-34,North,In-store,Card,Chè,Dessert,21000,1,0,20609.01,
+665,11369,2025-05-08,Female,25-34,Central,App,Card,Ngô nướng,Snacks,19000,1,0,19195.44,
+666,11853,2025-08-24,Male,45+,Central,App,Card,Bánh ngọt,Dessert,28000,1,0,28494.22,
+667,11063,2025-08-06,Male,35-44,Central,App,Card,Trà sữa,Beverage,43000,3,0,128902.79,
+668,10741,2025-03-17,Male,25-34,North,In-store,Card,Trà sữa,Beverage,47000,1,0,46136.89,
+669,11559,2025-05-12,Female,25-34,Central,App,Card,Trà sữa,Beverage,46000,1,5,42945.0,
+670,10588,2025-01-10,Female,45+,South,App,Card,Chè,Dessert,20000,2,10,35465.83,1.0
+671,10748,2025-03-13,Male,18-24,South,App,Mobile Wallet,Khoai tây chiên,Snacks,34000,3,0,101380.05,3.0
+672,11026,2025-07-18,Female,18-24,South,Website,Cash,Chè,Dessert,20000,2,0,39553.97,
+673,11727,2025-06-24,Male,35-44,South,Website,Cash,Bánh tráng trộn,Street Food,28000,1,25,21409.81,
+674,11101,2025-07-24,Male,18-24,Central,Website,Third-party Pay,Chè,Dessert,20000,2,15,33927.76,4.0
+675,10261,2025-07-28,Female,35-44,Central,Website,Cash,Ngô nướng,Snacks,23000,1,15,19480.76,5.0
+676,11480,2025-06-16,Male,<18,Central,App,Third-party Pay,Trà sữa,Beverage,42000,2,0,84027.15,
+677,10918,2025-03-10,Female,35-44,North,App,Card,Trà sữa,Beverage,51000,1,15,43769.27,
+678,11650,2025-08-13,Male,25-34,South,App,Cash,Xúc xích chiên,Street Food,24000,2,0,49111.57,5.0
+679,11693,2025-02-21,Male,18-24,North,In-store,Card,Khoai tây chiên,Snacks,34000,1,15,28321.16,
+680,11189,2025-06-18,Male,25-34,South,In-store,Mobile Wallet,Bánh ngọt,Dessert,24000,1,0,23529.73,
+681,10784,2025-01-10,Female,18-24,South,Phone,Cash,Chè,Dessert,20000,2,0,40098.91,2.0
+682,10534,2025-05-24,Male,25-34,North,Phone,Mobile Wallet,Khoai tây chiên,Snacks,28000,1,25,21404.22,5.0
+683,11654,2025-06-07,Female,<18,South,Third-party,Card,Khoai tây chiên,Snacks,28000,2,10,49323.42,
+684,10732,2025-02-18,Male,18-24,North,Third-party,Mobile Wallet,Xúc xích chiên,Street Food,21000,1,5,20515.58,5.0
+685,11082,2025-01-16,Female,<18,South,Third-party,Card,Bánh tráng trộn,Street Food,26000,1,0,25352.37,5.0
+686,10611,2025-01-16,Female,18-24,North,In-store,Mobile Wallet,Sinh tố,Beverage,47000,3,0,143150.59,3.0
+687,11278,2025-05-09,Male,35-44,South,Third-party,Mobile Wallet,Khoai tây chiên,Snacks,28000,1,20,22446.22,
+688,11451,2025-08-23,Female,18-24,Central,Website,Card,Sinh tố,Beverage,46000,1,0,44832.54,
+689,10250,2025-04-06,Female,35-44,Central,Phone,Card,Sinh tố,Beverage,46000,2,0,92262.51,
+690,11344,2025-04-23,Female,18-24,Central,Third-party,Card,Bánh ngọt,Dessert,24000,1,0,23877.17,4.0
+691,10116,2025-04-21,Male,18-24,North,In-store,Card,Ngô nướng,Snacks,18000,2,0,35203.77,5.0
+692,10051,2025-05-29,Female,25-34,South,Website,Mobile Wallet,Cá viên,Street Food,17000,1,5,16138.74,
+693,11185,2025-07-20,Female,25-34,North,In-store,Cash,Chè,Dessert,20000,1,0,20222.07,4.0
+694,11157,2025-05-20,Female,<18,South,In-store,Cash,Sinh tố,Beverage,36000,1,0,36608.58,4.0
+695,10939,2025-06-13,Female,45+,North,App,Third-party Pay,Chè,Dessert,24000,3,0,71082.0,
+696,11817,2025-02-18,Male,<18,South,Phone,Card,Bánh tráng trộn,Street Food,28000,4,0,109236.92,5.0
+697,11346,2025-05-26,Female,25-34,South,In-store,Cash,Sinh tố,Beverage,48000,1,0,49117.15,
+698,11647,2025-01-09,Male,18-24,North,Third-party,Mobile Wallet,Khoai tây chiên,Snacks,35000,1,0,35560.44,4.0
+699,10260,2025-01-08,Female,35-44,South,Website,Card,Sinh tố,Beverage,43000,1,0,43719.41,
+700,10116,2025-03-23,Male,35-44,South,App,Card,Trà sữa,Beverage,41000,2,20,65967.76,5.0
+701,10382,2025-08-01,Female,45+,South,In-store,Mobile Wallet,Chè,Dessert,19000,1,0,18420.17,4.0
+702,10543,2025-04-13,Male,25-34,North,App,Card,Bánh ngọt,Dessert,26000,4,0,105717.19,
+703,10543,2025-01-04,Male,25-34,North,Third-party,Cash,Khoai tây chiên,Snacks,30000,1,0,30761.36,
+704,11959,2025-01-06,Male,25-34,Central,In-store,Card,Ngô nướng,Snacks,22000,1,0,21517.04,
+705,11569,2025-06-29,Male,18-24,North,App,Card,Kem que,Dessert,14000,1,10,13077.68,
+706,11983,2025-07-30,Male,35-44,Central,App,Cash,Khoai tây chiên,Snacks,31000,1,10,27801.93,
+707,10953,2025-05-09,Male,18-24,South,App,Card,Xúc xích chiên,Street Food,24000,2,25,36064.24,4.0
+708,10718,2025-05-27,Female,45+,North,Third-party,Cash,Bánh mì kẹp,Street Food,35000,1,0,34451.46,
+709,11237,2025-08-04,Male,25-34,South,In-store,Mobile Wallet,Ngô nướng,Snacks,24000,2,0,48319.15,
+710,10139,2025-06-25,Male,45+,North,In-store,Card,Xúc xích chiên,Street Food,22000,1,0,21734.47,4.0
+711,11965,2025-04-20,Female,45+,Central,App,Cash,Sinh tố,Beverage,46000,1,0,45878.27,4.0
+712,10746,2025-05-17,Female,35-44,South,Third-party,Card,Sinh tố,Beverage,41000,1,0,41333.8,
+713,11657,2025-01-09,Female,18-24,North,Website,Mobile Wallet,Chè,Dessert,19000,1,5,17990.82,4.0
+714,10175,2025-01-22,Female,18-24,South,In-store,Card,Bánh ngọt,Dessert,28000,3,0,84372.49,5.0
+715,10562,2025-04-03,Female,18-24,North,Website,Cash,Bánh tráng trộn,Street Food,26000,2,0,52240.83,
+716,10019,2025-08-14,Female,35-44,Central,Third-party,Card,Sinh tố,Beverage,46000,1,0,47329.81,
+717,10280,2025-01-01,Male,18-24,North,Third-party,Third-party Pay,Khoai tây chiên,Snacks,28000,2,0,54448.98,
+718,11737,2025-07-28,Female,35-44,Central,App,Card,Kem que,Dessert,16000,1,0,15392.1,5.0
+719,10926,2025-05-08,Male,35-44,North,Third-party,Card,Sinh tố,Beverage,41000,1,0,39829.92,
+720,10636,2025-07-26,Male,18-24,South,In-store,Card,Bánh ngọt,Dessert,27000,4,0,108410.19,
+721,11983,2025-04-09,Male,18-24,South,In-store,Card,Trà sữa,Beverage,44000,1,0,44149.74,3.0
+722,11369,2025-01-25,Female,18-24,South,App,Card,Xúc xích chiên,Street Food,19000,1,0,19260.45,2.0
+723,11992,2025-05-15,Female,<18,South,App,Card,Bánh ngọt,Dessert,28000,1,5,26723.23,3.0
+724,10777,2025-02-02,Female,<18,South,In-store,Mobile Wallet,Sinh tố,Beverage,36000,3,20,84201.01,3.0
+725,11336,2025-05-05,Female,18-24,North,In-store,Cash,Sinh tố,Beverage,41000,2,0,81088.15,
+726,10831,2025-03-26,Female,25-34,Central,Website,Card,Bắp rang bơ,Snacks,20000,4,0,79590.26,
+727,11468,2025-06-30,Male,18-24,Central,Website,Card,Cá viên,Street Food,19000,1,0,19144.95,4.0
+728,10351,2025-01-08,Female,18-24,South,Third-party,Mobile Wallet,Trà sữa,Beverage,48000,1,5,45190.47,
+729,11785,2025-06-10,Male,25-34,South,App,Cash,Trà sữa,Beverage,41000,1,0,41413.2,5.0
+730,11338,2025-03-27,Male,18-24,North,Website,Card,Bánh ngọt,Dessert,28000,1,20,21915.44,3.0
+731,10950,2025-04-13,Female,35-44,South,Third-party,Card,Kem que,Dessert,18000,1,0,17819.39,
+732,10818,2025-05-20,Female,35-44,South,Third-party,Card,Trà sữa,Beverage,42000,1,5,40700.61,
+733,10146,2025-02-03,Female,18-24,South,In-store,Cash,Trà sữa,Beverage,45000,2,0,87921.87,5.0
+734,10446,2025-07-27,Female,35-44,North,Website,Card,Sinh tố,Beverage,41000,1,0,41596.37,
+735,10028,2025-01-04,Female,25-34,South,Phone,Mobile Wallet,Trà sữa,Beverage,52000,1,15,43921.57,
+736,10891,2025-07-12,Male,45+,North,Phone,Mobile Wallet,Cá viên,Street Food,18000,1,0,18146.95,4.0
+737,11969,2025-03-13,Female,45+,South,App,Mobile Wallet,Bánh mì kẹp,Street Food,33000,1,0,33587.43,
+738,11888,2025-01-10,Male,25-34,North,Website,Card,Xúc xích chiên,Street Food,20000,1,0,20287.41,3.0
+739,11806,2025-01-19,Male,18-24,South,Website,Cash,Ngô nướng,Snacks,19000,3,15,48659.77,
+740,10624,2025-08-18,Male,25-34,North,In-store,Cash,Khoai tây chiên,Snacks,30000,1,20,23991.92,
+741,10074,2025-08-20,Female,18-24,South,In-store,Cash,Sinh tố,Beverage,42000,1,0,42479.33,
+742,11183,2025-08-14,Female,35-44,North,Website,Card,Trà sữa,Beverage,49000,1,0,49032.12,
+743,10257,2025-02-07,Male,25-34,Central,In-store,Cash,Cá viên,Street Food,21000,2,0,41686.48,4.0
+744,11132,2025-08-01,Male,35-44,South,In-store,Card,Trà sữa,Beverage,47000,1,0,47556.47,3.0
+745,11277,2025-04-22,Male,<18,South,App,Cash,Cá viên,Street Food,20000,1,0,20603.95,3.0
+746,11200,2025-03-28,Female,25-34,Central,Third-party,Card,Sinh tố,Beverage,48000,1,0,47769.71,3.0
+747,10105,2025-06-09,Male,25-34,North,In-store,Card,Bánh tráng trộn,Street Food,23000,2,0,44751.02,3.0
+748,11111,2025-05-10,Female,25-34,North,Third-party,Card,Bánh ngọt,Dessert,23000,1,0,22373.48,5.0
+749,11142,2025-02-03,Male,18-24,Central,Third-party,Card,Bánh tráng trộn,Street Food,29000,1,0,29456.71,4.0
+750,10800,2025-05-28,Female,25-34,North,App,Card,Kem que,Dessert,14000,2,0,27712.78,
+751,11541,2025-01-10,Female,<18,South,In-store,Mobile Wallet,Bắp rang bơ,Snacks,18000,1,0,17580.23,
+752,11035,2025-05-09,Male,18-24,South,App,Card,Bánh tráng trộn,Street Food,24000,1,0,24227.63,5.0
+753,10342,2025-02-28,Male,25-34,Central,App,Cash,Bánh tráng trộn,Street Food,30000,4,0,120974.0,4.0
+754,11062,2025-02-06,Male,25-34,South,Website,Card,Khoai tây chiên,Snacks,31000,2,10,55395.15,5.0
+755,11156,2025-08-21,Male,35-44,Central,Website,Mobile Wallet,Cá viên,Street Food,18000,1,25,13414.01,
+756,10618,2025-04-21,Female,18-24,North,In-store,Mobile Wallet,Sinh tố,Beverage,41000,1,10,37346.37,5.0
+757,11572,2025-04-28,Female,18-24,South,In-store,Cash,Bánh tráng trộn,Street Food,23000,2,0,46196.77,
+758,10147,2025-08-21,Female,25-34,South,In-store,Card,Bánh ngọt,Dessert,23000,1,15,19732.37,
+759,10785,2025-04-06,Female,35-44,North,Website,Cash,Bánh ngọt,Dessert,24000,1,0,23812.62,4.0
+760,10333,2025-07-31,Female,18-24,South,In-store,Card,Trà sữa,Beverage,50000,2,0,100876.89,
+761,11545,2025-06-09,Female,35-44,North,In-store,Mobile Wallet,Bắp rang bơ,Snacks,21000,1,0,21084.19,
+762,11813,2025-06-28,Female,<18,North,App,Card,Trà sữa,Beverage,51000,2,15,88210.77,
+763,10931,2025-02-14,Female,35-44,South,Third-party,Mobile Wallet,Cá viên,Street Food,21000,1,0,21356.34,4.0
+764,11775,2025-02-06,Female,<18,North,In-store,Cash,Xúc xích chiên,Street Food,19000,3,15,47404.05,
+765,11068,2025-07-04,Female,35-44,North,App,Card,Ngô nướng,Snacks,21000,1,0,21554.6,
+766,11301,2025-03-16,Male,35-44,North,Website,Cash,Ngô nướng,Snacks,24000,1,10,21309.54,
+767,10640,2025-03-02,Female,25-34,Central,In-store,Cash,Trà sữa,Beverage,45000,2,0,90530.93,
+768,10795,2025-07-26,Female,35-44,Central,App,Mobile Wallet,Trà sữa,Beverage,50000,2,0,99999.43,
+769,10826,2025-06-28,Male,35-44,North,Third-party,Cash,Bánh ngọt,Dessert,25000,1,5,23695.24,4.0
+770,10569,2025-04-05,Female,25-34,North,Website,Card,Ngô nướng,Snacks,18000,3,0,54233.37,
+771,10491,2025-03-05,Male,18-24,South,Website,Cash,Bánh tráng trộn,Street Food,29000,2,0,58765.88,5.0
+772,10302,2025-08-08,Female,25-34,South,In-store,Mobile Wallet,Trà sữa,Beverage,48000,1,0,47560.9,
+773,10657,2025-08-12,Female,45+,South,Website,Card,Chè,Dessert,18000,1,0,17515.6,
+774,10203,2025-07-16,Female,18-24,North,Third-party,Card,Sinh tố,Beverage,47000,1,0,47658.55,
+775,10299,2025-01-09,Female,25-34,North,Third-party,Card,Bắp rang bơ,Snacks,21000,1,25,15683.21,
+776,10189,2025-07-23,Male,<18,South,Phone,Card,Cá viên,Street Food,22000,3,10,57233.21,3.0
+777,10849,2025-01-02,Female,25-34,South,In-store,Cash,Cá viên,Street Food,17000,1,10,15767.69,
+778,11858,2025-02-04,Female,18-24,South,In-store,Card,Bánh ngọt,Dessert,23000,1,30,15566.22,5.0
+779,11752,2025-04-22,Female,25-34,South,Third-party,Card,Chè,Dessert,21000,1,0,20336.97,
+780,10928,2025-03-17,Female,<18,South,Website,Cash,Trà sữa,Beverage,46000,1,0,46347.99,5.0
+781,10086,2025-02-27,Male,45+,North,App,Cash,Cá viên,Street Food,20000,1,0,20046.39,2.0
+782,10917,2025-08-17,Male,35-44,Central,Third-party,Mobile Wallet,Khoai tây chiên,Snacks,32000,1,0,32196.5,
+783,10232,2025-04-08,Male,25-34,South,Website,Mobile Wallet,Bánh ngọt,Dessert,25000,4,0,104729.35,4.0
+784,11146,2025-08-20,Female,25-34,Central,In-store,Mobile Wallet,Bánh ngọt,Dessert,28000,1,5,26788.28,5.0
+785,10147,2025-03-23,Male,25-34,Central,In-store,Card,Trà sữa,Beverage,52000,1,0,52645.85,5.0
+786,10392,2025-03-02,Male,45+,Central,Website,Card,Khoai tây chiên,Snacks,29000,1,0,29144.38,
+787,11498,2025-05-27,Female,25-34,Central,Third-party,Third-party Pay,Xúc xích chiên,Street Food,18000,2,0,35800.2,
+788,11468,2025-02-08,Female,18-24,North,Third-party,Card,Khoai tây chiên,Snacks,27000,1,30,19168.76,
+789,11001,2025-05-12,Male,25-34,South,In-store,Cash,Cá viên,Street Food,17000,1,0,17229.26,
+790,11220,2025-02-21,Male,25-34,Central,App,Card,Xúc xích chiên,Street Food,22000,1,0,22119.16,
+791,10687,2025-02-12,Female,25-34,North,App,Card,Trà sữa,Beverage,53000,1,0,52930.53,4.0
+792,11968,2025-03-04,Male,18-24,Central,Website,Mobile Wallet,Kem que,Dessert,16000,1,10,14456.44,5.0
+793,11052,2025-01-26,Female,25-34,North,In-store,Card,Trà sữa,Beverage,46000,1,0,46761.93,3.0
+794,10287,2025-03-26,Female,18-24,North,Third-party,Card,Chè,Dessert,23000,3,20,55425.8,
+795,11951,2025-07-11,Male,25-34,South,In-store,Card,Xúc xích chiên,Street Food,21000,1,0,20454.76,
+796,10727,2025-08-08,Female,35-44,South,In-store,Card,Sinh tố,Beverage,40000,5,15,169787.34,
+797,10553,2025-06-21,Female,35-44,North,Phone,Card,Bánh ngọt,Dessert,30000,1,0,28940.9,
+798,10679,2025-02-06,Female,45+,Central,Third-party,Card,Bánh ngọt,Dessert,26000,1,0,26501.66,4.0
+799,11492,2025-02-06,Female,35-44,North,App,Mobile Wallet,Bánh ngọt,Dessert,25000,1,5,23181.17,
+800,11227,2025-04-30,Female,18-24,South,Website,Mobile Wallet,Sinh tố,Beverage,43000,1,10,37977.81,

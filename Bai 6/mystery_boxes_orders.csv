@@ -1,0 +1,901 @@
+OrderID,OrderDate,CustomerID,Region,BoxTheme,AcquisitionChannel,Price,Discount,ShippingCost,ItemsCount,FulfillmentDays,Rating,Returned,Revenue,Profit
+MB20250089,2024-03-01 13:36:24,C1558,CanTho,Handicraft_Box,Organic Search,26.83,0.0,4.07,6,3,4,False,30.9,5.95
+MB20250186,2024-03-01 16:58:07,C2141,Hanoi,ForestForage_Box,Email,23.58,2.4,4.07,4,3,5,False,25.25,2.49
+MB20250884,2024-03-01 18:47:41,C1791,DaNang,IndieMusic_Box,Facebook Ads,22.03,2.09,0.0,4,2,5,False,19.94,3.99
+MB20250551,2024-03-01 19:37:20,C1488,Hanoi,Handicraft_Box,Email,28.18,1.36,2.68,4,3,5,False,29.5,6.78
+MB20250773,2024-03-02 01:36:33,C2417,DaNang,IndieMusic_Box,Email,21.58,1.37,4.12,3,3,3,True,2.02,-7.51
+MB20250401,2024-03-02 09:00:34,C2022,CanTho,StreetSnacks_Box,Marketplace,17.66,0.79,5.37,3,1,4,False,22.24,-0.85
+MB20250591,2024-03-03 06:56:15,C1982,HoChiMinh,Handicraft_Box,Referral,26.98,3.07,3.76,4,0,5,False,27.67,5.11
+MB20250066,2024-03-04 03:30:36,C1117,HoChiMinh,Handicraft_Box,Email,28.42,1.67,3.7199999999999998,3,1,4,False,30.47,6.13
+MB20250640,2024-03-06 04:32:25,C1375,HaiPhong,ForestForage_Box,Facebook Ads,24.34,3.91,4.84,5,4,3,False,25.27,1.82
+MB20250420,2024-03-06 04:49:55,C2181,Hanoi,ForestForage_Box,Facebook Ads,24.11,2.83,3.01,6,3,4,False,24.29,3.15
+MB20250706,2024-03-06 18:12:42,C1634,BinhDuong,Handicraft_Box,Email,26.95,2.88,3.4699999999999998,3,1,5,False,27.54,5.34
+MB20250377,2024-03-06 18:34:23,C1490,CanTho,StreetSnacks_Box,Organic Search,17.04,0.21,4.13,4,2,5,False,20.96,-0.11
+MB20250451,2024-03-07 03:05:25,C1040,DaNang,StreetSnacks_Box,Marketplace,18.59,1.85,3.76,6,5,2,False,20.5,0.09
+MB20250879,2024-03-08 08:33:25,C1933,Hanoi,Handicraft_Box,Organic Search,27.2,1.36,2.56,3,3,4,False,28.4,6.5
+MB20250399,2024-03-08 12:19:10,C1708,HaiPhong,StreetSnacks_Box,Organic Search,19.38,0.89,3.88,5,5,1,False,22.37,0.37
+MB20250398,2024-03-08 17:05:26,C1814,Hanoi,ForestForage_Box,Instagram,24.34,2.14,2.75,4,3,4,False,24.95,3.57
+MB20250132,2024-03-09 21:46:38,C1004,Hanoi,StreetSnacks_Box,Email,18.93,0.98,2.59,4,3,4,False,20.54,1.04
+MB20250446,2024-03-10 07:08:48,C1837,HoChiMinh,NightMarket_Box,Facebook Ads,19.36,1.51,3.08,4,1,5,False,20.93,1.08
+MB20250201,2024-03-10 09:52:48,C2434,CanTho,IndieMusic_Box,Instagram,23.79,4.08,0.0,6,5,3,False,19.71,3.93
+MB20250396,2024-03-12 12:42:41,C1081,Hanoi,TeaCeremony_Box,Referral,25.89,2.31,2.89,5,3,5,False,26.47,4.34
+MB20250448,2024-03-13 01:47:13,C1127,Hanoi,TeaCeremony_Box,Email,25.11,1.34,3.05,6,6,3,False,26.82,4.3
+MB20250832,2024-03-13 09:57:27,C1284,Hanoi,NightMarket_Box,Email,19.74,0.74,2.77,4,2,4,False,21.77,1.52
+MB20250405,2024-03-13 11:53:20,C2142,HoChiMinh,ForestForage_Box,Facebook Ads,24.03,2.74,3.23,3,1,4,False,24.52,3.02
+MB20250218,2024-03-13 22:50:43,C1301,BinhDuong,Handicraft_Box,Facebook Ads,27.88,3.36,3.25,5,4,4,False,27.77,5.63
+MB20250866,2024-03-15 03:41:09,C1848,CanTho,NightMarket_Box,Email,20.68,0.79,4.49,5,4,3,False,24.38,0.69
+MB20250086,2024-03-15 20:59:20,C1531,BinhDuong,ForestForage_Box,Referral,25.11,1.47,3.45,6,5,1,False,27.09,3.55
+MB20250627,2024-03-15 21:24:03,C2463,DaNang,StreetSnacks_Box,Facebook Ads,18.45,1.8,3.87,4,2,3,False,20.52,0.01
+MB20250701,2024-03-16 13:20:27,C1579,HoChiMinh,NightMarket_Box,Instagram,20.14,1.81,3.65,3,1,4,False,21.98,0.84
+MB20250434,2024-03-17 11:21:26,C2224,CanTho,ForestForage_Box,Organic Search,24.98,1.64,4.29,3,3,4,False,27.63,2.97
+MB20250047,2024-03-17 23:08:09,C2469,Hanoi,Handicraft_Box,Organic Search,28.97,1.5,2.85,5,7,3,False,30.32,6.9
+MB20250736,2024-03-19 22:12:36,C2063,Hanoi,NightMarket_Box,Marketplace,20.79,1.52,2.56,5,5,1,True,1.93,-6.97
+MB20250751,2024-03-20 22:25:20,C2191,HoChiMinh,Handicraft_Box,Instagram,28.03,2.64,3.79,4,2,4,False,29.18,5.62
+MB20250466,2024-03-21 05:33:34,C1267,Hanoi,StreetSnacks_Box,Email,17.17,0.92,2.81,3,3,5,True,1.62,-6.75
+MB20250057,2024-03-22 15:42:08,C1547,BinhDuong,StreetSnacks_Box,Instagram,17.02,1.55,3.16,5,5,2,True,1.55,-6.77
+MB20250841,2024-03-23 02:45:05,C1906,HoChiMinh,TeaCeremony_Box,Email,23.58,1.69,3.71,3,3,5,False,25.6,3.34
+MB20250177,2024-03-23 14:48:29,C1996,BinhDuong,ForestForage_Box,Email,23.44,1.33,0.0,5,4,1,False,22.11,5.19
+MB20250317,2024-03-23 22:58:29,C1722,HoChiMinh,TeaCeremony_Box,Organic Search,26.32,0.97,3.02,6,3,4,False,28.37,4.79
+MB20250360,2024-03-24 00:32:53,C1442,HoChiMinh,Handicraft_Box,Organic Search,27.55,0.06,3.44,6,8,2,True,2.75,-5.81
+MB20250670,2024-03-26 18:08:20,C1884,HoChiMinh,TeaCeremony_Box,Facebook Ads,27.22,5.57,3.12,4,0,5,False,24.77,3.62
+MB20250168,2024-03-26 20:50:00,C1477,Hanoi,ForestForage_Box,Facebook Ads,24.58,2.01,2.75,4,4,4,False,25.32,3.67
+MB20250606,2024-03-27 08:19:20,C2473,BinhDuong,StreetSnacks_Box,Facebook Ads,18.12,2.19,3.42,5,1,4,False,19.35,0.14
+MB20250469,2024-03-27 11:43:47,C1905,CanTho,TeaCeremony_Box,Instagram,24.53,2.18,0.0,6,2,5,False,22.35,5.7
+MB20250584,2024-03-27 19:42:16,C2121,DaNang,ForestForage_Box,Email,23.84,0.0,3.9699999999999998,4,5,4,False,27.81,3.3
+MB20250676,2024-03-28 11:12:19,C1824,HaiPhong,TeaCeremony_Box,Facebook Ads,24.24,2.55,4.87,4,2,3,True,2.17,-7.17
+MB20250850,2024-03-28 13:45:57,C2308,HaiPhong,IndieMusic_Box,Marketplace,21.47,0.87,3.1,4,1,4,False,23.7,2.29
+MB20250040,2024-03-29 02:33:08,C2460,Hanoi,StreetSnacks_Box,Organic Search,17.85,0.1,2.74,3,4,4,False,20.49,0.91
+MB20250802,2024-03-29 09:35:52,C2247,HoChiMinh,Handicraft_Box,Organic Search,29.47,1.0,3.31,7,4,1,True,2.85,-5.84
+MB20250162,2024-03-29 18:06:53,C1390,Hanoi,IndieMusic_Box,Organic Search,22.55,1.34,3.29,4,2,3,False,24.5,2.33
+MB20250394,2024-03-29 23:29:31,C2308,DaNang,NightMarket_Box,Facebook Ads,18.75,2.66,4.58,6,5,3,False,20.67,-0.21
+MB20250531,2024-03-31 01:31:20,C1523,BinhDuong,TeaCeremony_Box,Organic Search,26.37,0.66,4.64,6,3,4,False,30.35,3.93
+MB20250083,2024-03-31 10:45:08,C1835,CanTho,StreetSnacks_Box,Facebook Ads,17.76,2.12,4.5,3,2,4,False,20.14,-0.57
+MB20250545,2024-03-31 13:25:28,C1975,CanTho,Handicraft_Box,Organic Search,27.17,0.41,4.08,4,4,2,True,2.68,-6.12
+MB20250695,2024-03-31 21:04:27,C1159,CanTho,ForestForage_Box,Facebook Ads,25.12,2.94,4.59,5,1,5,False,26.77,2.46
+MB20250051,2024-03-31 21:39:55,C1758,CanTho,ForestForage_Box,Marketplace,24.4,0.82,4.08,3,3,5,False,27.66,3.15
+MB20250820,2024-04-01 03:34:36,C1917,Hanoi,StreetSnacks_Box,Facebook Ads,18.55,2.89,2.57,6,1,5,False,18.23,0.59
+MB20250586,2024-04-01 23:40:42,C1804,HaiPhong,Handicraft_Box,Email,24.5,2.36,0.0,3,3,3,False,22.14,6.75
+MB20250427,2024-04-03 13:43:23,C2232,HoChiMinh,IndieMusic_Box,Organic Search,21.13,0.2,0.0,3,3,3,True,2.09,-5.19
+MB20250163,2024-04-03 15:36:00,C2202,Hanoi,StreetSnacks_Box,Facebook Ads,17.88,1.88,3.92,4,0,4,False,19.92,-0.15
+MB20250893,2024-04-04 08:00:22,C1590,DaNang,NightMarket_Box,Facebook Ads,18.58,1.35,3.52,4,6,4,False,20.75,0.68
+MB20250520,2024-04-04 10:44:02,C1938,HoChiMinh,TeaCeremony_Box,Facebook Ads,26.0,2.64,3.7199999999999998,3,0,5,False,27.08,3.78
+MB20250539,2024-04-04 14:24:35,C2341,DaNang,Handicraft_Box,Email,31.69,2.75,3.66,4,5,3,True,2.89,-6.09
+MB20250868,2024-04-06 04:09:14,C1747,HoChiMinh,NightMarket_Box,Marketplace,19.71,1.5,3.68,3,2,5,False,21.89,0.8
+MB20250395,2024-04-06 18:43:45,C1699,CanTho,IndieMusic_Box,Instagram,19.83,0.86,4.05,5,1,4,False,23.02,1.31
+MB20250568,2024-04-07 18:55:08,C1726,HoChiMinh,ForestForage_Box,Facebook Ads,24.69,2.57,3.66,3,1,4,False,25.78,2.99
+MB20250136,2024-04-08 13:17:48,C2433,CanTho,StreetSnacks_Box,Instagram,17.7,1.42,4.71,4,2,5,False,20.99,-0.57
+MB20250019,2024-04-08 17:06:09,C1108,HoChiMinh,Handicraft_Box,Organic Search,28.08,0.69,3.04,4,2,4,False,30.43,6.77
+MB20250080,2024-04-08 23:10:12,C1325,CanTho,Handicraft_Box,Marketplace,26.44,1.0,4.04,6,2,3,False,29.48,5.48
+MB20250541,2024-04-09 00:02:00,C1338,DaNang,StreetSnacks_Box,Organic Search,18.17,0.35,6.859999999999999,4,1,4,False,24.68,-1.56
+MB20250426,2024-04-09 02:46:09,C2138,HaiPhong,NightMarket_Box,Marketplace,21.14,0.35,4.02,7,5,2,False,24.81,1.16
+MB20250044,2024-04-09 04:22:37,C1515,DaNang,StreetSnacks_Box,Email,16.92,0.83,4.09,5,4,3,False,20.18,-0.23
+MB20250340,2024-04-09 22:42:36,C1946,HoChiMinh,StreetSnacks_Box,Referral,18.83,1.19,3.03,5,5,3,False,20.67,0.71
+MB20250410,2024-04-10 13:05:57,C2279,HoChiMinh,TeaCeremony_Box,Referral,23.95,2.55,3.7199999999999998,4,3,5,False,25.12,3.19
+MB20250067,2024-04-11 11:45:02,C1880,CanTho,Handicraft_Box,Organic Search,27.92,0.0,4.06,5,5,2,True,2.79,-6.23
+MB20250254,2024-04-11 19:30:00,C1982,Hanoi,ForestForage_Box,Organic Search,25.21,0.2,2.98,6,4,3,False,27.99,4.21
+MB20250460,2024-04-11 19:30:10,C1026,DaNang,Handicraft_Box,Instagram,29.8,2.31,3.85,4,3,5,False,31.34,6.31
+MB20250485,2024-04-12 17:55:05,C1148,HoChiMinh,StreetSnacks_Box,Email,16.87,0.48,3.32,5,4,3,False,19.71,0.29
+MB20250435,2024-04-12 18:39:21,C2301,HaiPhong,TeaCeremony_Box,Organic Search,25.0,1.01,3.68,3,2,4,False,27.67,3.99
+MB20250457,2024-04-12 19:36:31,C2401,Hanoi,NightMarket_Box,Email,20.84,1.02,2.73,5,4,2,False,22.55,1.72
+MB20250894,2024-04-12 22:10:54,C2050,CanTho,TeaCeremony_Box,Organic Search,24.35,1.52,4.43,5,4,2,True,2.28,-7.08
+MB20250559,2024-04-13 07:13:16,C2109,Hanoi,Handicraft_Box,Email,29.6,0.93,3.98,4,6,3,False,32.65,6.64
+MB20250357,2024-04-14 23:33:22,C1832,DaNang,TeaCeremony_Box,Organic Search,24.6,0.7,4.85,5,2,4,False,28.75,3.26
+MB20250733,2024-04-15 06:55:42,C1972,HaiPhong,StreetSnacks_Box,Referral,16.98,1.65,3.75,3,3,3,False,19.08,-0.18
+MB20250766,2024-04-16 00:47:46,C1132,DaNang,TeaCeremony_Box,Marketplace,23.55,0.5,3.65,5,1,5,False,26.7,3.73
+MB20250508,2024-04-16 17:04:11,C1957,BinhDuong,TeaCeremony_Box,Email,25.85,1.86,3.17,4,3,5,False,27.16,4.3
+MB20250793,2024-04-17 11:04:33,C1364,DaNang,TeaCeremony_Box,Facebook Ads,25.5,5.43,3.57,3,4,3,True,2.01,-6.15
+MB20250241,2024-04-17 20:41:54,C2013,HoChiMinh,ForestForage_Box,Facebook Ads,22.64,3.38,3.64,5,3,4,False,22.9,2.21
+MB20250702,2024-04-18 05:21:40,C2380,Hanoi,TeaCeremony_Box,Facebook Ads,26.03,1.49,3.09,4,2,4,False,27.63,4.51
+MB20250397,2024-04-18 10:10:39,C1513,HaiPhong,TeaCeremony_Box,Referral,24.05,1.07,4.22,5,4,3,True,2.3,-6.98
+MB20250442,2024-04-19 16:55:39,C2132,Hanoi,Handicraft_Box,Facebook Ads,28.49,3.23,2.76,5,5,2,True,2.53,-5.19
+MB20250267,2024-04-20 06:02:27,C1312,Hanoi,TeaCeremony_Box,Organic Search,26.51,1.82,2.87,4,1,5,False,27.56,4.69
+MB20250743,2024-04-20 07:09:20,C2346,Hanoi,StreetSnacks_Box,Marketplace,18.68,1.09,2.52,3,5,4,False,20.11,1.01
+MB20250404,2024-04-21 04:23:21,C1470,HoChiMinh,NightMarket_Box,Facebook Ads,19.24,2.97,3.56,6,4,4,False,19.83,0.44
+MB20250740,2024-04-21 15:50:18,C1348,HoChiMinh,StreetSnacks_Box,Organic Search,18.17,0.0,3.52,5,3,4,False,21.69,0.52
+MB20250487,2024-04-21 16:37:51,C1010,BinhDuong,TeaCeremony_Box,Facebook Ads,22.42,2.41,3.18,4,3,5,False,23.19,3.09
+MB20250017,2024-04-22 07:56:13,C1066,Hanoi,IndieMusic_Box,Email,21.28,1.03,3.0,3,3,3,False,23.25,2.26
+MB20250109,2024-04-22 14:39:43,C1776,HoChiMinh,NightMarket_Box,Facebook Ads,20.47,2.43,3.03,5,1,4,False,21.07,1.15
+MB20250708,2024-04-22 23:43:58,C2218,CanTho,StreetSnacks_Box,Instagram,16.35,1.13,4.09,6,3,5,False,19.31,-0.41
+MB20250455,2024-04-23 06:03:40,C2176,DaNang,NightMarket_Box,Instagram,19.16,1.32,4.04,4,2,5,False,21.88,0.5
+MB20250806,2024-04-23 21:48:13,C1334,BinhDuong,StreetSnacks_Box,Organic Search,18.19,0.42,4.32,6,4,3,False,22.09,-0.04
+MB20250542,2024-04-24 12:37:55,C1660,Hanoi,Handicraft_Box,Email,28.66,0.0,2.53,6,4,2,False,31.19,7.51
+MB20250526,2024-04-25 22:32:57,C1107,HaiPhong,TeaCeremony_Box,Instagram,25.22,2.44,0.0,4,3,4,False,22.78,5.83
+MB20250667,2024-04-26 02:44:47,C1563,HaiPhong,IndieMusic_Box,Marketplace,20.22,2.93,3.07,4,2,4,False,20.36,1.48
+MB20250200,2024-04-27 11:10:50,C1129,BinhDuong,StreetSnacks_Box,Facebook Ads,18.32,2.62,3.54,3,1,5,False,19.24,0.02
+MB20250014,2024-04-27 15:45:05,C2235,HoChiMinh,IndieMusic_Box,Marketplace,22.24,2.92,0.0,5,2,4,False,19.32,3.83
+MB20250739,2024-04-27 21:10:45,C1317,HoChiMinh,NightMarket_Box,Facebook Ads,20.56,2.48,3.43,4,2,5,False,21.51,0.92
+MB20250481,2024-04-28 20:28:41,C2315,DaNang,Handicraft_Box,Organic Search,27.88,0.0,0.0,6,5,2,True,2.79,-3.79
+MB20250339,2024-04-29 09:06:37,C2245,HoChiMinh,StreetSnacks_Box,Marketplace,19.46,0.37,4.29,6,2,3,False,23.38,0.25
+MB20250274,2024-04-30 00:08:22,C1385,HoChiMinh,NightMarket_Box,Instagram,19.39,1.2,3.29,4,2,4,False,21.48,1.03
+MB20250297,2024-05-01 13:53:05,C1155,HoChiMinh,IndieMusic_Box,Marketplace,22.58,1.44,3.2800000000000002,4,4,4,False,24.42,2.31
+MB20250634,2024-05-02 14:44:21,C1339,CanTho,IndieMusic_Box,Email,23.19,0.46,4.22,5,2,4,False,26.95,2.15
+MB20250618,2024-05-03 05:26:50,C1813,Hanoi,NightMarket_Box,Email,21.13,0.0,2.64,4,2,4,False,23.77,2.07
+MB20250215,2024-05-03 09:40:47,C1022,CanTho,StreetSnacks_Box,Referral,18.61,1.2,4.2,6,5,4,False,21.61,-0.04
+MB20250711,2024-05-04 09:01:07,C2355,HaiPhong,StreetSnacks_Box,Referral,17.35,1.59,3.16,6,5,4,False,18.92,0.25
+MB20250139,2024-05-05 10:37:17,C1600,Hanoi,StreetSnacks_Box,Organic Search,17.03,1.04,3.17,7,5,4,False,19.16,0.3
+MB20250207,2024-05-05 16:18:39,C2306,BinhDuong,Handicraft_Box,Instagram,27.68,2.86,3.73,5,3,4,False,28.55,5.45
+MB20250478,2024-05-05 23:00:48,C2386,DaNang,Handicraft_Box,Referral,26.35,2.46,3.61,6,3,4,False,27.5,5.19
+MB20250847,2024-05-06 05:53:21,C1569,HaiPhong,Handicraft_Box,Email,29.96,1.72,3.05,3,6,3,True,2.82,-5.66
+MB20250171,2024-05-07 09:16:24,C1419,BinhDuong,IndieMusic_Box,Organic Search,19.6,0.91,3.56,3,3,3,False,22.25,1.53
+MB20250313,2024-05-07 17:59:44,C1989,HoChiMinh,StreetSnacks_Box,Facebook Ads,17.66,1.32,3.29,4,1,4,False,19.63,0.3
+MB20250898,2024-05-07 23:12:34,C1959,HoChiMinh,ForestForage_Box,Facebook Ads,23.05,1.02,3.13,4,4,3,True,2.2,-6.62
+MB20250280,2024-05-09 22:11:35,C1938,HaiPhong,StreetSnacks_Box,Facebook Ads,17.39,2.4,3.35,4,2,3,True,1.5,-6.76
+MB20250681,2024-05-10 09:25:50,C1258,Hanoi,ForestForage_Box,Instagram,24.0,1.99,2.69,7,2,4,False,24.7,3.55
+MB20250444,2024-05-10 13:18:49,C1804,HoChiMinh,TeaCeremony_Box,Instagram,24.7,3.78,3.44,3,2,5,False,24.36,3.22
+MB20250387,2024-05-10 14:20:28,C1329,HoChiMinh,Handicraft_Box,Organic Search,27.84,0.25,3.73,4,7,3,False,31.32,6.42
+MB20250323,2024-05-10 15:58:45,C1428,Hanoi,ForestForage_Box,Instagram,21.8,1.84,2.56,7,6,3,True,2.0,-5.93
+MB20250765,2024-05-11 16:53:20,C1006,Hanoi,StreetSnacks_Box,Instagram,16.64,1.77,2.53,4,6,4,False,17.4,0.45
+MB20250630,2024-05-11 18:24:06,C1265,HoChiMinh,TeaCeremony_Box,Facebook Ads,25.74,3.32,3.67,5,4,1,True,2.24,-6.56
+MB20250731,2024-05-12 17:51:28,C1972,BinhDuong,TeaCeremony_Box,Email,25.0,0.82,3.61,4,3,3,False,27.79,4.08
+MB20250232,2024-05-13 01:55:27,C2007,HaiPhong,StreetSnacks_Box,Email,17.07,1.91,3.11,4,0,4,False,18.27,0.16
+MB20250432,2024-05-13 03:28:27,C2304,HoChiMinh,NightMarket_Box,Organic Search,20.7,0.24,3.25,4,4,3,False,23.71,1.55
+MB20250055,2024-05-14 01:13:06,C2063,DaNang,TeaCeremony_Box,Instagram,26.24,2.51,3.77,6,2,5,False,27.5,3.86
+MB20250240,2024-05-14 02:53:23,C2401,HoChiMinh,ForestForage_Box,Facebook Ads,23.73,3.31,4.53,7,5,1,True,2.04,-7.19
+MB20250129,2024-05-15 08:27:05,C2314,DaNang,TeaCeremony_Box,Facebook Ads,23.23,3.06,3.9,4,3,4,False,24.07,2.71
+MB20250385,2024-05-15 09:00:40,C1943,HaiPhong,TeaCeremony_Box,Instagram,26.48,1.59,3.07,4,2,3,False,27.96,4.63
+MB20250823,2024-05-15 19:19:06,C1704,DaNang,IndieMusic_Box,Facebook Ads,22.08,2.58,3.96,5,2,4,False,23.46,1.5
+MB20250091,2024-05-15 21:09:28,C1089,Hanoi,Handicraft_Box,Referral,28.32,2.17,2.64,4,1,5,False,28.79,6.57
+MB20250472,2024-05-16 08:38:39,C1980,Hanoi,Handicraft_Box,Organic Search,29.41,2.33,3.49,3,5,1,True,2.71,-5.8
+MB20250226,2024-05-17 01:58:28,C1992,HoChiMinh,ForestForage_Box,Referral,23.6,2.57,3.1,3,3,3,True,2.1,-6.43
+MB20250649,2024-05-18 00:54:31,C1816,Hanoi,ForestForage_Box,Referral,24.48,1.86,2.55,6,3,5,False,25.17,3.8
+MB20250544,2024-05-19 08:01:40,C1373,DaNang,ForestForage_Box,Instagram,23.9,2.73,3.54,4,5,2,True,2.12,-6.72
+MB20250121,2024-05-20 00:42:30,C2319,HoChiMinh,Handicraft_Box,Facebook Ads,27.91,3.93,3.18,5,5,1,True,2.4,-5.31
+MB20250798,2024-05-20 11:35:57,C1413,Hanoi,StreetSnacks_Box,Referral,17.67,1.29,2.52,4,4,1,True,1.64,-6.6
+MB20250631,2024-05-20 19:58:16,C1925,DaNang,ForestForage_Box,Instagram,22.17,1.7,3.53,4,2,4,False,24.0,2.61
+MB20250787,2024-05-22 04:49:33,C1359,HoChiMinh,TeaCeremony_Box,Email,24.84,0.03,4.83,5,5,3,False,29.64,3.54
+MB20250108,2024-05-22 12:35:44,C1784,BinhDuong,ForestForage_Box,Instagram,25.03,4.41,3.19,5,3,4,False,23.81,2.86
+MB20250725,2024-05-22 14:13:49,C2274,DaNang,NightMarket_Box,Referral,20.65,1.74,3.69,5,6,2,True,1.89,-7.56
+MB20250735,2024-05-26 10:40:10,C2137,HoChiMinh,NightMarket_Box,Email,20.79,0.65,3.73,4,0,4,False,23.87,1.19
+MB20250454,2024-05-26 12:14:07,C2040,HoChiMinh,IndieMusic_Box,Facebook Ads,21.98,2.45,3.59,4,2,5,False,23.12,1.73
+MB20250880,2024-05-26 13:43:41,C2185,BinhDuong,NightMarket_Box,Referral,21.09,0.74,3.84,4,3,4,False,24.19,1.18
+MB20250886,2024-05-27 18:59:13,C1491,CanTho,NightMarket_Box,Organic Search,21.5,0.42,4.03,5,1,5,False,25.11,1.22
+MB20250193,2024-05-28 14:21:49,C1014,Hanoi,IndieMusic_Box,Instagram,22.39,2.93,2.8,6,1,4,False,22.26,2.18
+MB20250494,2024-05-29 04:39:18,C2333,HaiPhong,NightMarket_Box,Facebook Ads,18.88,1.9,3.09,6,3,4,False,20.07,0.89
+MB20250206,2024-05-29 12:21:42,C1793,Hanoi,IndieMusic_Box,Instagram,23.38,2.38,3.16,5,1,5,True,2.1,-7.1
+MB20250642,2024-05-30 14:18:14,C1145,Hanoi,Handicraft_Box,Organic Search,27.49,0.0,2.79,5,6,3,False,30.28,6.95
+MB20250705,2024-05-31 06:07:59,C2346,HaiPhong,TeaCeremony_Box,Referral,24.21,1.38,3.54,4,2,4,False,26.37,3.73
+MB20250131,2024-05-31 07:02:19,C2188,DaNang,IndieMusic_Box,Marketplace,19.95,0.45,3.61,4,3,4,False,23.11,1.71
+MB20250852,2024-05-31 11:34:29,C2122,BinhDuong,ForestForage_Box,Instagram,26.19,1.21,0.0,5,1,5,False,24.98,5.99
+MB20250135,2024-06-01 06:16:19,C1077,HoChiMinh,ForestForage_Box,Instagram,21.4,1.7,3.23,4,5,2,False,22.93,2.58
+MB20250296,2024-06-01 09:37:21,C1665,BinhDuong,TeaCeremony_Box,Facebook Ads,23.58,3.03,3.33,3,2,4,False,23.88,3.16
+MB20250875,2024-06-02 13:18:43,C2476,HoChiMinh,NightMarket_Box,Organic Search,21.46,0.12,3.98,4,4,1,False,25.32,1.3
+MB20250836,2024-06-04 07:24:39,C1947,DaNang,IndieMusic_Box,Organic Search,20.62,0.25,3.9,4,4,4,False,24.27,1.75
+MB20250763,2024-06-04 11:02:32,C1421,Hanoi,Handicraft_Box,Organic Search,29.88,1.46,2.54,3,1,4,False,30.96,7.43
+MB20250156,2024-06-05 03:21:01,C1502,CanTho,StreetSnacks_Box,Instagram,17.54,1.16,4.72,3,0,4,False,21.1,-0.55
+MB20250638,2024-06-06 09:36:38,C2452,Hanoi,IndieMusic_Box,Organic Search,22.31,0.29,2.61,4,1,4,False,24.63,2.93
+MB20250529,2024-06-06 20:29:21,C1101,HoChiMinh,ForestForage_Box,Referral,23.94,2.86,3.48,5,6,4,False,24.56,2.81
+MB20250860,2024-06-07 03:41:13,C1883,HoChiMinh,IndieMusic_Box,Organic Search,22.02,0.0,3.2,5,3,3,True,2.2,-7.33
+MB20250069,2024-06-08 08:49:37,C1946,HaiPhong,IndieMusic_Box,Referral,20.19,1.98,3.24,6,2,3,False,21.45,1.61
+MB20250208,2024-06-09 05:02:24,C1068,CanTho,Handicraft_Box,Facebook Ads,29.63,2.6,5.85,4,2,4,False,32.88,4.95
+MB20250412,2024-06-11 10:17:31,C2249,DaNang,Handicraft_Box,Referral,25.78,2.56,3.61,5,2,5,False,26.83,4.96
+MB20250251,2024-06-14 16:49:42,C2369,BinhDuong,StreetSnacks_Box,Email,17.84,0.45,3.46,5,5,2,True,1.74,-7.43
+MB20250641,2024-06-14 18:14:42,C1323,BinhDuong,ForestForage_Box,Facebook Ads,24.19,3.45,0.0,4,2,3,False,20.74,4.81
+MB20250381,2024-06-15 07:34:47,C1468,HoChiMinh,NightMarket_Box,Facebook Ads,21.9,3.18,3.32,3,3,4,False,22.04,1.13
+MB20250878,2024-06-16 17:02:47,C1569,CanTho,TeaCeremony_Box,Email,24.43,2.24,4.1,5,4,3,False,26.29,3.2
+MB20250312,2024-06-17 20:40:34,C2164,HoChiMinh,ForestForage_Box,Facebook Ads,22.63,2.54,3.02,4,2,4,False,23.11,2.82
+MB20250009,2024-06-20 10:35:19,C2497,HoChiMinh,ForestForage_Box,Referral,25.41,2.04,4.53,5,4,2,False,27.9,2.82
+MB20250517,2024-06-21 07:11:41,C2040,HoChiMinh,StreetSnacks_Box,Facebook Ads,18.11,1.77,3.01,4,4,3,False,19.35,0.46
+MB20250623,2024-06-21 13:44:50,C1244,Hanoi,Handicraft_Box,Facebook Ads,26.03,3.38,3.63,4,2,5,False,26.28,4.75
+MB20250024,2024-06-22 05:57:13,C2493,HaiPhong,TeaCeremony_Box,Organic Search,24.62,0.41,3.04,3,2,4,False,27.25,4.44
+MB20250869,2024-06-22 15:15:59,C2463,DaNang,TeaCeremony_Box,Marketplace,24.85,2.01,4.0600000000000005,4,1,5,False,26.9,3.41
+MB20250628,2024-06-23 20:09:52,C2262,DaNang,IndieMusic_Box,Organic Search,21.62,1.21,4.08,4,2,4,False,24.49,1.65
+MB20250259,2024-06-25 06:57:33,C1935,DaNang,NightMarket_Box,Email,18.27,1.06,3.95,5,5,2,True,1.72,-7.32
+MB20250459,2024-06-25 14:35:01,C1341,Hanoi,Handicraft_Box,Facebook Ads,28.48,4.35,0.0,4,2,5,False,24.13,7.45
+MB20250639,2024-06-25 16:05:46,C2165,HoChiMinh,Handicraft_Box,Referral,28.48,0.0,3.19,4,2,4,False,31.67,7.06
+MB20250450,2024-06-25 21:39:09,C2379,BinhDuong,NightMarket_Box,Facebook Ads,22.28,1.93,3.6,4,2,3,False,23.95,1.32
+MB20250738,2024-06-26 12:53:44,C1223,HaiPhong,NightMarket_Box,Instagram,18.31,1.29,0.0,4,3,4,False,17.02,2.74
+MB20250605,2024-06-26 15:33:31,C1893,BinhDuong,IndieMusic_Box,Referral,22.35,2.39,0.0,5,3,4,False,19.96,3.99
+MB20250322,2024-06-26 16:07:14,C2328,DaNang,NightMarket_Box,Instagram,21.77,2.17,0.0,3,1,4,False,19.6,3.31
+MB20250371,2024-06-26 23:10:57,C1095,HaiPhong,StreetSnacks_Box,Facebook Ads,17.3,2.3,3.71,4,4,4,False,18.71,-0.23
+MB20250588,2024-06-27 00:54:59,C1935,Hanoi,IndieMusic_Box,Organic Search,21.63,0.48,0.0,4,2,4,False,21.15,4.29
+MB20250189,2024-06-27 22:03:41,C1814,CanTho,Handicraft_Box,Facebook Ads,28.21,3.86,5.14,6,4,4,False,29.49,4.44
+MB20250462,2024-06-28 03:04:18,C1645,Hanoi,IndieMusic_Box,Organic Search,23.5,0.69,3.13,5,3,4,False,25.94,2.82
+MB20250803,2024-06-28 10:54:15,C1993,HoChiMinh,Handicraft_Box,Facebook Ads,28.47,1.45,0.0,6,2,5,False,27.02,8.46
+MB20250553,2024-06-29 05:59:59,C2311,HaiPhong,TeaCeremony_Box,Instagram,24.71,2.53,4.45,4,2,4,False,26.63,2.98
+MB20250246,2024-06-29 14:59:18,C2320,DaNang,StreetSnacks_Box,Organic Search,17.9,0.76,4.15,3,3,4,False,21.29,-0.06
+MB20250889,2024-06-30 03:23:35,C1429,HaiPhong,IndieMusic_Box,Instagram,22.27,1.29,3.17,5,3,4,False,24.15,2.34
+MB20250489,2024-06-30 11:21:40,C2136,Hanoi,ForestForage_Box,Facebook Ads,22.89,2.49,2.57,4,1,4,False,22.97,3.17
+MB20250304,2024-06-30 19:23:47,C1688,HaiPhong,IndieMusic_Box,Referral,20.74,1.13,3.73,3,1,5,False,23.34,1.66
+MB20250537,2024-07-01 21:14:04,C1329,BinhDuong,Handicraft_Box,Instagram,27.86,4.2,3.43,4,2,4,False,27.09,5.22
+MB20250321,2024-07-01 22:04:28,C1284,HoChiMinh,IndieMusic_Box,Organic Search,20.55,0.74,3.2,3,6,3,False,23.01,2.03
+MB20250031,2024-07-02 04:14:50,C1612,HoChiMinh,NightMarket_Box,Facebook Ads,21.43,3.03,3.36,6,6,4,False,21.76,1.03
+MB20250247,2024-07-02 20:23:15,C1778,CanTho,StreetSnacks_Box,Instagram,18.08,1.28,4.06,3,3,4,False,20.86,-0.08
+MB20250090,2024-07-03 20:51:18,C1000,Hanoi,ForestForage_Box,Instagram,21.74,3.29,2.61,3,2,3,False,21.06,2.6
+MB20250692,2024-07-04 20:30:03,C2168,Hanoi,NightMarket_Box,Email,17.49,1.15,2.5,6,3,5,False,18.84,1.09
+MB20250864,2024-07-05 00:51:04,C2045,Hanoi,TeaCeremony_Box,Facebook Ads,24.49,2.43,2.51,4,1,4,False,24.57,4.11
+MB20250042,2024-07-05 20:10:14,C1276,HoChiMinh,TeaCeremony_Box,Marketplace,25.17,2.57,3.39,5,4,4,False,25.99,3.75
+MB20250477,2024-07-05 23:25:23,C2019,Hanoi,NightMarket_Box,Organic Search,17.74,1.58,3.55,5,1,4,False,19.71,0.43
+MB20250682,2024-07-06 03:54:28,C1053,DaNang,IndieMusic_Box,Email,21.75,0.11,3.66,3,4,2,True,2.16,-7.53
+MB20250286,2024-07-06 08:08:29,C1663,HoChiMinh,ForestForage_Box,Marketplace,24.86,2.42,4.27,5,1,4,False,26.71,2.72
+MB20250870,2024-07-07 23:59:12,C1988,Hanoi,Handicraft_Box,Instagram,29.04,2.11,2.62,5,2,4,False,29.55,6.86
+MB20250518,2024-07-08 02:08:01,C2240,HaiPhong,ForestForage_Box,Facebook Ads,23.05,2.31,3.77,4,4,3,False,24.51,2.55
+MB20250345,2024-07-09 12:06:52,C1799,Hanoi,ForestForage_Box,Referral,24.87,0.5,2.64,4,7,3,False,27.01,4.24
+MB20250289,2024-07-09 21:49:12,C1709,CanTho,IndieMusic_Box,Referral,21.11,0.74,4.67,3,1,4,False,25.04,1.29
+MB20250326,2024-07-10 02:10:37,C2447,Hanoi,IndieMusic_Box,Organic Search,22.23,0.0,3.23,3,2,5,False,25.46,2.62
+MB20250050,2024-07-10 20:32:46,C2160,CanTho,NightMarket_Box,Referral,21.15,1.52,4.52,4,3,5,False,24.15,0.61
+MB20250598,2024-07-10 22:12:46,C2420,Hanoi,NightMarket_Box,Instagram,20.07,1.94,2.63,5,2,5,False,20.76,1.41
+MB20250601,2024-07-11 06:09:38,C1015,CanTho,StreetSnacks_Box,Instagram,17.56,1.98,4.0,4,2,5,False,19.58,-0.28
+MB20250503,2024-07-11 09:20:59,C2312,Hanoi,NightMarket_Box,Referral,19.17,0.93,3.12,5,4,4,False,21.36,1.14
+MB20250293,2024-07-11 18:36:01,C1062,Hanoi,TeaCeremony_Box,Organic Search,26.96,0.87,2.86,4,1,5,False,28.95,5.11
+MB20250203,2024-07-12 04:11:45,C1626,DaNang,NightMarket_Box,Referral,19.7,2.26,0.0,5,4,3,True,1.74,-5.01
+MB20250550,2024-07-12 16:58:11,C2291,Hanoi,NightMarket_Box,Organic Search,21.53,1.06,2.55,6,3,4,False,23.02,1.97
+MB20250443,2024-07-13 08:44:36,C1609,DaNang,ForestForage_Box,Facebook Ads,23.64,1.88,3.53,4,1,5,False,25.29,2.97
+MB20250370,2024-07-13 10:46:50,C2441,DaNang,TeaCeremony_Box,Referral,27.44,2.14,4.7,3,3,4,False,30.0,3.77
+MB20250603,2024-07-13 12:57:46,C2449,HaiPhong,TeaCeremony_Box,Organic Search,22.95,0.0,3.36,4,0,5,False,26.31,3.86
+MB20250687,2024-07-14 11:53:58,C2043,HaiPhong,TeaCeremony_Box,Instagram,23.89,2.44,3.22,3,1,4,False,24.67,3.51
+MB20250219,2024-07-14 15:01:10,C1362,HoChiMinh,NightMarket_Box,Email,21.51,0.93,3.32,4,2,4,False,23.9,1.54
+MB20250564,2024-07-14 15:41:17,C1136,HoChiMinh,NightMarket_Box,Facebook Ads,20.57,2.9,3.01,5,4,3,False,20.68,1.08
+MB20250499,2024-07-14 17:18:18,C1757,HoChiMinh,TeaCeremony_Box,Instagram,28.06,2.95,3.33,5,3,3,False,28.44,4.53
+MB20250438,2024-07-15 14:27:09,C1003,BinhDuong,StreetSnacks_Box,Email,19.3,0.6,3.18,3,2,4,False,21.88,0.83
+MB20250671,2024-07-16 14:44:36,C2266,HoChiMinh,ForestForage_Box,Organic Search,24.79,0.0,3.26,5,2,5,False,28.05,3.98
+MB20250107,2024-07-16 20:20:49,C1328,BinhDuong,ForestForage_Box,Facebook Ads,23.74,2.51,3.59,4,1,5,False,24.82,2.79
+MB20250257,2024-07-19 02:44:38,C1566,HoChiMinh,NightMarket_Box,Facebook Ads,20.34,3.21,4.28,6,3,4,False,21.41,0.2
+MB20250176,2024-07-20 03:33:46,C2020,BinhDuong,Handicraft_Box,Referral,29.93,2.41,3.1,5,3,3,False,30.62,6.77
+MB20250355,2024-07-20 16:00:32,C2372,HoChiMinh,ForestForage_Box,Referral,23.75,0.61,3.04,4,3,3,False,26.18,3.66
+MB20250761,2024-07-20 16:50:26,C1355,HoChiMinh,IndieMusic_Box,Email,22.12,1.18,3.88,5,3,4,False,24.82,1.91
+MB20250305,2024-07-21 20:54:56,C1147,BinhDuong,Handicraft_Box,Referral,28.72,1.64,3.03,6,4,4,False,30.11,6.66
+MB20250386,2024-07-22 21:09:55,C1006,BinhDuong,Handicraft_Box,Referral,29.62,0.43,3.11,7,4,4,False,32.3,7.35
+MB20250861,2024-07-22 21:39:56,C2153,BinhDuong,TeaCeremony_Box,Instagram,24.71,2.05,3.22,6,3,4,False,25.88,3.87
+MB20250865,2024-07-23 04:18:00,C2482,BinhDuong,Handicraft_Box,Organic Search,28.67,0.3,3.66,7,4,2,False,32.03,6.73
+MB20250732,2024-07-23 05:10:55,C1795,Hanoi,Handicraft_Box,Instagram,29.61,2.71,2.56,5,3,4,False,29.46,6.87
+MB20250278,2024-07-23 17:07:27,C1346,HoChiMinh,ForestForage_Box,Organic Search,23.21,1.16,4.35,6,3,3,False,26.4,2.56
+MB20250334,2024-07-24 14:27:11,C1193,DaNang,NightMarket_Box,Instagram,19.6,1.49,3.8,4,5,4,False,21.91,0.7
+MB20250036,2024-07-25 09:30:37,C1314,HoChiMinh,ForestForage_Box,Organic Search,22.66,0.94,4.1,6,4,4,False,25.82,2.62
+MB20250338,2024-07-26 01:43:55,C1113,CanTho,ForestForage_Box,Organic Search,26.03,1.11,4.19,6,3,4,False,29.11,3.47
+MB20250095,2024-07-26 05:07:22,C1844,HaiPhong,StreetSnacks_Box,Marketplace,18.7,0.88,3.6,3,1,4,False,21.42,0.4
+MB20250116,2024-07-26 05:54:54,C1375,HaiPhong,TeaCeremony_Box,Facebook Ads,24.15,3.49,3.05,7,3,4,False,23.71,3.37
+MB20250120,2024-07-27 02:42:12,C1512,Hanoi,NightMarket_Box,Email,20.58,0.99,2.57,4,0,4,False,22.16,1.77
+MB20250637,2024-07-27 12:19:55,C1002,HoChiMinh,TeaCeremony_Box,Organic Search,26.5,1.42,3.19,5,3,5,False,28.27,4.61
+MB20250808,2024-07-27 13:40:02,C1036,HoChiMinh,ForestForage_Box,Facebook Ads,26.17,4.27,3.19,3,0,4,False,25.09,3.22
+MB20250673,2024-07-27 15:24:19,C2353,Hanoi,NightMarket_Box,Facebook Ads,19.74,2.48,2.62,3,1,4,False,19.88,1.23
+MB20250248,2024-07-29 06:53:28,C2430,DaNang,NightMarket_Box,Referral,19.48,1.24,3.68,4,1,5,False,21.92,0.8
+MB20250718,2024-07-29 17:06:13,C1954,Hanoi,Handicraft_Box,Referral,29.66,3.91,2.87,4,1,5,False,28.62,6.29
+MB20250190,2024-07-29 17:25:04,C1227,Hanoi,ForestForage_Box,Instagram,25.22,2.07,2.87,4,2,5,False,26.02,3.76
+MB20250721,2024-07-30 00:01:08,C2147,Hanoi,StreetSnacks_Box,Organic Search,19.71,0.33,2.84,4,2,4,False,22.22,1.18
+MB20250828,2024-07-30 09:49:42,C1305,HoChiMinh,StreetSnacks_Box,Email,17.34,0.8,3.04,4,2,3,False,19.58,0.49
+MB20250774,2024-07-30 11:47:42,C1671,BinhDuong,StreetSnacks_Box,Email,18.65,0.73,3.06,5,3,3,True,1.79,-7.32
+MB20250056,2024-07-31 15:07:57,C1228,CanTho,StreetSnacks_Box,Organic Search,18.93,0.33,4.02,5,4,3,True,1.86,-8.06
+MB20250565,2024-07-31 23:34:08,C1882,Hanoi,ForestForage_Box,Facebook Ads,22.17,2.84,2.65,4,0,4,False,21.98,2.82
+MB20250264,2024-08-01 02:29:35,C2160,BinhDuong,NightMarket_Box,Instagram,20.78,1.74,3.34,4,5,3,False,22.38,1.19
+MB20250752,2024-08-01 21:59:32,C1091,HoChiMinh,TeaCeremony_Box,Email,23.17,0.43,3.09,4,0,5,False,25.83,3.97
+MB20250002,2024-08-02 02:38:12,C1484,HaiPhong,TeaCeremony_Box,Organic Search,26.11,0.0,3.27,3,0,4,False,29.38,4.87
+MB20250619,2024-08-02 23:00:09,C1028,Hanoi,NightMarket_Box,Referral,18.61,0.96,4.2,4,4,4,False,21.85,0.36
+MB20250656,2024-08-03 15:59:23,C2403,HaiPhong,StreetSnacks_Box,Email,17.53,0.52,3.02,3,2,5,False,20.03,0.59
+MB20250486,2024-08-03 21:42:17,C2319,Hanoi,Handicraft_Box,Facebook Ads,28.03,3.04,3.48,3,1,5,True,2.5,-5.59
+MB20250054,2024-08-04 00:24:14,C1542,Hanoi,TeaCeremony_Box,Facebook Ads,23.77,2.87,2.74,5,5,4,False,23.64,3.63
+MB20250187,2024-08-05 08:44:15,C1805,Hanoi,TeaCeremony_Box,Marketplace,23.5,1.2,2.7800000000000002,5,3,4,False,25.08,4.02
+MB20250853,2024-08-05 18:08:04,C1396,DaNang,StreetSnacks_Box,Instagram,16.51,0.55,3.53,6,2,5,False,19.49,0.07
+MB20250624,2024-08-06 02:23:03,C1747,DaNang,Handicraft_Box,Marketplace,31.7,3.12,5.2,3,3,4,False,33.78,5.88
+MB20250855,2024-08-07 12:08:57,C2294,CanTho,NightMarket_Box,Referral,20.08,1.43,4.92,5,3,5,True,1.87,-8.24
+MB20250770,2024-08-08 02:24:00,C2054,Hanoi,NightMarket_Box,Facebook Ads,19.55,1.86,3.9299999999999997,5,2,4,False,21.62,0.53
+MB20250621,2024-08-08 06:07:00,C1476,HaiPhong,NightMarket_Box,Facebook Ads,20.62,3.54,3.14,6,4,2,False,20.22,0.88
+MB20250780,2024-08-09 09:12:34,C1588,HoChiMinh,StreetSnacks_Box,Facebook Ads,19.11,3.5,3.15,5,4,1,False,18.76,0.23
+MB20250015,2024-08-09 11:56:07,C1024,HoChiMinh,StreetSnacks_Box,Facebook Ads,18.02,2.25,3.76,6,3,4,False,19.53,-0.11
+MB20250221,2024-08-10 04:22:18,C1217,HaiPhong,StreetSnacks_Box,Facebook Ads,19.18,3.99,3.21,7,5,4,False,18.4,0.11
+MB20250062,2024-08-11 02:14:21,C1467,Hanoi,Handicraft_Box,Marketplace,26.25,1.68,2.6,3,2,3,False,27.17,6.04
+MB20250814,2024-08-11 16:23:44,C2265,HaiPhong,ForestForage_Box,Organic Search,24.38,0.86,3.22,4,1,5,False,26.74,3.66
+MB20250178,2024-08-14 22:01:08,C2434,Hanoi,TeaCeremony_Box,Facebook Ads,24.64,2.63,2.89,5,2,3,True,2.2,-6.03
+MB20250756,2024-08-15 03:30:44,C1780,HoChiMinh,NightMarket_Box,Email,20.76,1.57,3.38,5,5,2,True,1.92,-7.45
+MB20250632,2024-08-15 22:19:47,C1920,CanTho,TeaCeremony_Box,Facebook Ads,22.87,3.23,4.03,4,4,3,False,23.67,2.47
+MB20250574,2024-08-16 16:10:58,C1994,DaNang,IndieMusic_Box,Facebook Ads,22.61,2.84,3.59,5,2,4,True,1.98,-7.11
+MB20250153,2024-08-17 11:46:35,C1144,Hanoi,StreetSnacks_Box,Referral,18.3,1.54,2.72,4,2,4,False,19.48,0.72
+MB20250353,2024-08-17 13:31:11,C2201,HoChiMinh,ForestForage_Box,Email,23.66,0.02,3.24,4,4,3,False,26.88,3.68
+MB20250859,2024-08-17 20:57:49,C2098,BinhDuong,StreetSnacks_Box,Referral,18.0,1.26,3.86,4,3,4,True,1.67,-7.5
+MB20250791,2024-08-17 22:08:36,C1447,HoChiMinh,ForestForage_Box,Email,24.98,1.04,3.52,4,1,4,False,27.46,3.59
+MB20250365,2024-08-18 07:58:15,C2252,HoChiMinh,IndieMusic_Box,Facebook Ads,21.4,2.25,4.15,6,1,5,False,23.3,1.3
+MB20250249,2024-08-18 21:22:40,C1813,HoChiMinh,Handicraft_Box,Email,27.5,0.99,0.0,6,3,4,False,26.51,8.28
+MB20250470,2024-08-19 18:17:40,C2424,BinhDuong,NightMarket_Box,Organic Search,19.84,0.3,3.6,4,1,4,False,23.14,1.14
+MB20250113,2024-08-20 05:48:48,C1317,Hanoi,ForestForage_Box,Marketplace,22.77,2.74,2.54,5,4,2,False,22.57,3.09
+MB20250383,2024-08-20 10:53:47,C1734,HoChiMinh,TeaCeremony_Box,Instagram,25.14,3.53,5.09,3,6,3,False,26.7,2.43
+MB20250504,2024-08-22 00:04:48,C1750,Hanoi,IndieMusic_Box,Referral,21.6,0.09,4.5600000000000005,4,4,3,False,26.07,1.64
+MB20250456,2024-08-23 01:48:22,C1997,HoChiMinh,ForestForage_Box,Marketplace,22.7,1.45,3.02,3,0,4,False,24.27,3.14
+MB20250874,2024-08-23 09:09:54,C1083,BinhDuong,StreetSnacks_Box,Facebook Ads,16.66,2.19,0.0,5,3,5,False,14.47,1.89
+MB20250461,2024-08-23 20:03:37,C2310,CanTho,IndieMusic_Box,Instagram,21.12,0.87,5.2,4,2,5,False,25.45,0.94
+MB20250512,2024-08-24 22:28:58,C1153,HoChiMinh,Handicraft_Box,Instagram,28.36,1.54,3.74,4,2,3,False,30.56,6.15
+MB20250198,2024-08-26 11:37:20,C1323,CanTho,ForestForage_Box,Marketplace,23.33,1.28,5.89,7,4,2,False,27.94,1.64
+MB20250856,2024-08-26 13:44:13,C1886,HaiPhong,ForestForage_Box,Facebook Ads,25.98,2.63,3.01,4,2,5,False,26.36,3.73
+MB20250867,2024-08-28 15:34:06,C2405,Hanoi,TeaCeremony_Box,Facebook Ads,25.19,2.54,2.93,6,2,5,False,25.58,4.04
+MB20250819,2024-08-30 02:36:49,C1523,HoChiMinh,ForestForage_Box,Instagram,24.43,1.63,3.19,3,2,3,False,25.99,3.47
+MB20250576,2024-08-30 17:30:03,C2466,CanTho,ForestForage_Box,Instagram,24.16,2.43,4.96,4,4,2,True,2.17,-7.68
+MB20250644,2024-08-31 01:00:28,C1431,HaiPhong,NightMarket_Box,Organic Search,18.93,1.46,5.05,5,2,4,False,22.52,-0.19
+MB20250331,2024-09-01 00:47:56,C2394,DaNang,Handicraft_Box,Instagram,28.93,2.22,4.1,4,2,3,False,30.81,5.89
+MB20250105,2024-09-02 08:10:46,C1320,HaiPhong,Handicraft_Box,Facebook Ads,30.67,2.69,3.58,5,1,4,False,31.56,6.64
+MB20250096,2024-09-02 12:51:28,C1258,HaiPhong,TeaCeremony_Box,Marketplace,22.97,1.65,0.0,4,4,4,False,21.32,5.4
+MB20250263,2024-09-02 14:53:47,C2332,CanTho,TeaCeremony_Box,Instagram,24.7,3.28,4.46,5,5,4,False,25.88,2.75
+MB20250816,2024-09-02 17:11:47,C1730,Hanoi,NightMarket_Box,Facebook Ads,20.94,2.35,3.04,6,6,4,False,21.63,1.27
+MB20250858,2024-09-03 08:00:48,C1156,BinhDuong,StreetSnacks_Box,Facebook Ads,16.49,2.59,3.43,4,5,4,False,17.33,-0.28
+MB20250625,2024-09-04 02:03:24,C1696,BinhDuong,ForestForage_Box,Referral,22.92,1.28,3.29,6,3,4,False,24.93,3.09
+MB20250181,2024-09-05 06:27:53,C2277,BinhDuong,Handicraft_Box,Referral,29.62,3.29,3.69,3,0,5,False,30.02,6.01
+MB20250253,2024-09-06 15:36:42,C2205,HoChiMinh,Handicraft_Box,Facebook Ads,27.05,2.91,3.24,3,4,3,True,2.41,-5.35
+MB20250614,2024-09-07 05:05:43,C2164,Hanoi,Handicraft_Box,Organic Search,27.55,0.56,2.55,7,8,2,True,2.7,-5.23
+MB20250562,2024-09-08 22:32:02,C1334,CanTho,Handicraft_Box,Instagram,28.3,3.42,5.62,4,1,5,False,30.5,4.34
+MB20250848,2024-09-09 08:09:13,C2453,DaNang,ForestForage_Box,Organic Search,23.54,0.37,4.21,6,2,5,False,27.38,2.96
+MB20250826,2024-09-09 20:41:28,C2143,BinhDuong,Handicraft_Box,Instagram,29.11,4.1,3.3,4,1,5,False,28.31,5.77
+MB20250784,2024-09-10 03:51:28,C2136,HoChiMinh,NightMarket_Box,Organic Search,20.03,1.77,3.6,3,2,3,False,21.86,0.86
+MB20250392,2024-09-10 13:09:33,C2404,DaNang,StreetSnacks_Box,Marketplace,19.56,1.84,3.8,3,2,5,False,21.52,0.26
+MB20250691,2024-09-10 17:03:33,C1061,Hanoi,IndieMusic_Box,Marketplace,22.64,2.75,3.1,6,2,4,False,22.99,2.11
+MB20250191,2024-09-11 15:16:09,C1215,CanTho,TeaCeremony_Box,Referral,25.02,0.62,4.61,5,4,1,True,2.44,-7.43
+MB20250048,2024-09-11 23:16:04,C1349,Hanoi,StreetSnacks_Box,Marketplace,16.68,1.34,3.3,5,4,2,False,18.64,0.09
+MB20250037,2024-09-12 03:51:10,C1876,DaNang,StreetSnacks_Box,Organic Search,18.67,0.84,3.61,4,5,2,True,1.78,-7.62
+MB20250231,2024-09-12 10:54:54,C1355,HoChiMinh,TeaCeremony_Box,Organic Search,24.11,0.95,3.5,3,3,4,False,26.66,3.85
+MB20250536,2024-09-12 23:59:40,C2040,CanTho,Handicraft_Box,Email,26.86,2.11,4.08,5,4,3,False,28.83,5.21
+MB20250453,2024-09-13 05:23:51,C1033,HoChiMinh,NightMarket_Box,Facebook Ads,21.97,2.22,0.0,5,3,4,False,19.75,3.34
+MB20250507,2024-09-14 02:11:48,C2267,HaiPhong,NightMarket_Box,Facebook Ads,19.16,2.38,3.64,5,1,5,False,20.42,0.51
+MB20250196,2024-09-16 00:08:16,C2180,BinhDuong,StreetSnacks_Box,Email,19.29,1.5,3.0,5,2,5,False,20.79,0.76
+MB20250600,2024-09-17 08:34:12,C2184,BinhDuong,TeaCeremony_Box,Email,25.75,2.04,3.15,4,4,3,False,26.86,4.22
+MB20250722,2024-09-17 20:08:14,C1974,Hanoi,ForestForage_Box,Referral,24.9,1.08,2.69,4,3,4,False,26.51,4.06
+MB20250302,2024-09-18 08:08:03,C2107,BinhDuong,StreetSnacks_Box,Organic Search,16.71,1.04,3.11,3,2,4,False,18.78,0.26
+MB20250359,2024-09-19 03:28:41,C1758,HaiPhong,Handicraft_Box,Facebook Ads,27.74,3.38,3.07,4,1,4,False,27.43,5.69
+MB20250500,2024-09-19 12:49:23,C1405,HaiPhong,ForestForage_Box,Facebook Ads,23.35,1.83,3.1,5,5,4,False,24.62,3.17
+MB20250473,2024-09-20 00:35:37,C2499,Hanoi,TeaCeremony_Box,Referral,26.53,1.98,2.83,5,5,3,False,27.38,4.66
+MB20250593,2024-09-20 07:05:10,C1038,HoChiMinh,TeaCeremony_Box,Organic Search,25.16,1.06,3.79,5,3,3,False,27.89,3.96
+MB20250284,2024-09-20 08:19:47,C2202,CanTho,IndieMusic_Box,Organic Search,20.7,1.47,4.32,5,5,4,False,23.55,1.22
+MB20250255,2024-09-20 17:43:52,C1824,HoChiMinh,Handicraft_Box,Email,28.14,0.03,4.75,3,3,3,True,2.81,-6.66
+MB20250768,2024-09-20 22:38:59,C1825,HoChiMinh,NightMarket_Box,Email,19.27,0.87,3.15,5,1,5,False,21.55,1.16
+MB20250141,2024-09-22 10:46:04,C1088,HoChiMinh,TeaCeremony_Box,Email,24.91,1.92,4.0600000000000005,6,1,5,False,27.05,3.46
+MB20250416,2024-09-22 19:24:22,C2387,BinhDuong,Handicraft_Box,Marketplace,27.13,0.94,3.24,6,3,4,False,29.43,6.23
+MB20250073,2024-09-23 07:06:53,C1846,Hanoi,TeaCeremony_Box,Organic Search,26.03,0.81,2.61,5,4,3,False,27.83,5.0
+MB20250764,2024-09-23 18:22:37,C1699,BinhDuong,TeaCeremony_Box,Email,24.13,1.15,3.06,4,3,4,False,26.04,4.05
+MB20250369,2024-09-23 23:25:50,C2287,CanTho,TeaCeremony_Box,Instagram,27.03,1.81,4.11,3,1,5,False,29.33,4.1
+MB20250775,2024-09-24 22:01:43,C1362,Hanoi,StreetSnacks_Box,Marketplace,17.49,1.24,0.0,4,6,2,False,16.25,2.25
+MB20250071,2024-09-25 21:35:57,C2464,Hanoi,ForestForage_Box,Referral,26.49,2.28,2.71,6,3,4,False,26.92,4.15
+MB20250750,2024-09-26 11:58:19,C1335,Hanoi,Handicraft_Box,Organic Search,30.27,0.0,3.09,5,4,4,False,33.36,7.74
+MB20250613,2024-09-26 14:26:53,C1758,CanTho,Handicraft_Box,Instagram,24.3,2.31,4.23,5,2,4,False,26.22,4.16
+MB20250804,2024-09-26 20:10:54,C2435,Hanoi,NightMarket_Box,Email,19.67,0.77,2.7800000000000002,4,2,4,False,21.68,1.49
+MB20250556,2024-09-26 20:52:27,C1710,HoChiMinh,StreetSnacks_Box,Referral,16.7,1.72,4.2,3,4,3,False,19.18,-0.52
+MB20250188,2024-09-28 11:56:32,C2182,HoChiMinh,NightMarket_Box,Email,19.71,0.96,3.32,5,2,5,True,1.88,-7.31
+MB20250093,2024-09-28 14:13:20,C1319,HoChiMinh,IndieMusic_Box,Facebook Ads,21.93,3.22,3.51,3,1,4,False,22.22,1.57
+MB20250319,2024-09-28 19:01:57,C1031,Hanoi,Handicraft_Box,Marketplace,27.61,2.83,2.93,4,0,5,False,27.71,5.91
+MB20250212,2024-09-29 06:09:05,C1549,HoChiMinh,StreetSnacks_Box,Referral,17.57,1.67,3.04,6,2,3,False,18.94,0.36
+MB20250016,2024-10-01 15:08:27,C2417,Hanoi,Handicraft_Box,Instagram,29.24,3.27,2.57,3,1,4,False,28.54,6.55
+MB20250840,2024-10-03 18:06:23,C1028,HaiPhong,StreetSnacks_Box,Instagram,18.94,0.69,3.86,4,3,5,False,22.11,0.33
+MB20250414,2024-10-04 03:53:24,C1939,BinhDuong,ForestForage_Box,Facebook Ads,23.29,1.41,3.67,4,4,4,False,25.55,2.93
+MB20250298,2024-10-05 11:40:37,C2492,HaiPhong,Handicraft_Box,Organic Search,27.54,0.57,3.04,6,5,3,False,30.01,6.62
+MB20250679,2024-10-05 15:46:48,C1752,HoChiMinh,IndieMusic_Box,Organic Search,19.97,0.0,3.14,4,2,4,False,23.11,2.11
+MB20250356,2024-10-06 19:39:43,C2031,Hanoi,TeaCeremony_Box,Marketplace,25.67,1.59,3.07,4,3,4,False,27.15,4.38
+MB20250101,2024-10-07 00:16:41,C1171,Hanoi,Handicraft_Box,Email,27.61,1.71,2.6,5,2,4,False,28.5,6.5
+MB20250063,2024-10-07 20:43:49,C1074,BinhDuong,StreetSnacks_Box,Marketplace,17.58,1.25,3.25,5,3,3,True,1.63,-7.03
+MB20250660,2024-10-08 19:28:48,C2342,HoChiMinh,ForestForage_Box,Organic Search,24.32,0.0,0.0,4,2,4,False,24.32,5.81
+MB20250327,2024-10-09 14:53:20,C2042,Hanoi,StreetSnacks_Box,Marketplace,18.84,1.01,4.1899999999999995,5,1,4,False,22.02,0.06
+MB20250801,2024-10-10 23:13:55,C2256,Hanoi,TeaCeremony_Box,Email,24.56,2.1,3.1,4,3,3,True,2.25,-6.23
+MB20250230,2024-10-11 22:09:14,C2003,HaiPhong,TeaCeremony_Box,Facebook Ads,23.56,2.65,0.0,6,4,3,False,20.91,5.27
+MB20250070,2024-10-11 22:48:41,C1573,Hanoi,ForestForage_Box,Facebook Ads,24.01,1.76,3.25,5,1,4,False,25.5,3.28
+MB20250781,2024-10-12 14:38:50,C1294,CanTho,TeaCeremony_Box,Instagram,27.78,2.66,0.0,3,4,2,True,2.51,-4.76
+MB20250561,2024-10-12 19:51:52,C1390,Hanoi,Handicraft_Box,Marketplace,29.78,2.11,2.59,7,7,4,False,30.26,7.13
+MB20250245,2024-10-13 01:43:59,C2319,Hanoi,StreetSnacks_Box,Marketplace,17.47,1.65,2.53,6,2,4,False,18.35,0.64
+MB20250294,2024-10-13 13:58:23,C2002,DaNang,StreetSnacks_Box,Facebook Ads,17.23,2.46,3.98,4,2,3,True,1.48,-7.09
+MB20250892,2024-10-14 18:20:30,C1519,HaiPhong,StreetSnacks_Box,Instagram,17.49,2.28,4.58,4,2,3,True,1.52,-7.55
+MB20250535,2024-10-15 00:01:53,C1956,CanTho,ForestForage_Box,Email,24.67,0.32,5.6,5,1,4,True,2.43,-8.5
+MB20250205,2024-10-15 20:29:41,C2315,DaNang,ForestForage_Box,Organic Search,24.18,0.0,3.96,3,0,5,False,28.14,3.39
+MB20250723,2024-10-16 19:56:57,C1037,HaiPhong,TeaCeremony_Box,Instagram,25.6,0.86,3.1,6,5,4,False,27.84,4.56
+MB20250716,2024-10-19 12:06:05,C2284,DaNang,TeaCeremony_Box,Instagram,23.05,0.99,3.92,4,4,3,False,25.98,3.27
+MB20250777,2024-10-19 18:40:33,C1081,HoChiMinh,Handicraft_Box,Facebook Ads,28.46,2.36,3.51,4,4,4,False,29.61,6.03
+MB20250400,2024-10-20 06:06:13,C1745,HaiPhong,TeaCeremony_Box,Facebook Ads,24.18,2.97,3.07,3,4,4,False,24.28,3.52
+MB20250043,2024-10-20 17:24:40,C1623,Hanoi,IndieMusic_Box,Email,21.23,0.0,2.59,5,2,5,False,23.82,2.76
+MB20250812,2024-10-21 06:22:47,C1915,Hanoi,NightMarket_Box,Instagram,20.38,2.46,2.72,5,2,4,False,20.64,1.31
+MB20250727,2024-10-21 06:40:58,C1913,BinhDuong,IndieMusic_Box,Referral,21.7,1.64,3.31,3,1,5,False,23.37,2.02
+MB20250476,2024-10-21 17:17:26,C1129,CanTho,TeaCeremony_Box,Organic Search,24.28,1.53,4.27,5,7,2,False,27.02,3.26
+MB20250265,2024-10-21 17:48:09,C1201,Hanoi,NightMarket_Box,Email,19.37,0.19,0.0,4,6,3,False,19.18,3.22
+MB20250661,2024-10-23 22:26:32,C2325,Hanoi,IndieMusic_Box,Organic Search,24.83,0.38,4.03,3,1,5,False,28.48,2.69
+MB20250072,2024-10-24 19:22:11,C1193,HoChiMinh,ForestForage_Box,Referral,23.55,1.96,3.49,4,0,5,False,25.08,2.96
+MB20250204,2024-10-24 23:08:11,C1754,BinhDuong,TeaCeremony_Box,Email,25.34,0.88,3.65,4,4,4,False,28.11,4.15
+MB20250843,2024-10-25 01:31:37,C1878,BinhDuong,StreetSnacks_Box,Email,18.19,2.51,3.93,4,4,1,True,1.57,-7.28
+MB20250329,2024-10-25 05:45:04,C1768,CanTho,ForestForage_Box,Referral,25.76,2.26,5.0,4,1,4,False,28.5,2.58
+MB20250418,2024-10-25 22:38:36,C1592,Hanoi,Handicraft_Box,Email,28.38,0.41,2.68,4,6,3,False,30.65,7.18
+MB20250064,2024-10-26 10:30:13,C1003,DaNang,ForestForage_Box,Instagram,22.61,3.35,4.98,7,3,4,False,24.24,1.4
+MB20250663,2024-10-27 21:18:29,C1010,BinhDuong,TeaCeremony_Box,Facebook Ads,23.25,3.27,0.0,5,2,5,False,19.98,4.99
+MB20250709,2024-10-27 21:56:32,C1920,HoChiMinh,Handicraft_Box,Organic Search,25.82,1.44,3.7,5,3,5,False,28.08,5.31
+MB20250335,2024-10-27 23:03:12,C1501,HoChiMinh,IndieMusic_Box,Email,21.5,0.85,3.33,4,4,3,False,23.98,2.16
+MB20250447,2024-10-28 04:56:14,C2169,Hanoi,ForestForage_Box,Facebook Ads,22.98,2.45,2.96,6,2,4,False,23.49,2.97
+MB20250857,2024-10-30 07:47:45,C1796,HoChiMinh,NightMarket_Box,Instagram,20.9,2.87,3.03,6,4,2,False,21.06,1.15
+MB20250577,2024-10-30 07:50:54,C1614,DaNang,NightMarket_Box,Organic Search,19.41,1.69,3.84,4,2,4,False,21.56,0.6
+MB20250569,2024-10-30 11:49:14,C1593,HaiPhong,NightMarket_Box,Instagram,18.66,1.67,0.0,6,4,1,False,16.99,2.74
+MB20250001,2024-10-31 00:03:08,C2215,DaNang,Handicraft_Box,Facebook Ads,27.9,3.96,3.67,4,3,4,False,27.61,5.18
+MB20250291,2024-10-31 06:26:32,C1176,DaNang,Handicraft_Box,Facebook Ads,30.38,4.85,3.54,5,4,2,False,29.07,5.82
+MB20250244,2024-10-31 09:00:03,C2485,HoChiMinh,NightMarket_Box,Instagram,19.49,1.04,3.15,5,1,4,False,21.6,1.17
+MB20250374,2024-10-31 13:32:23,C2311,DaNang,NightMarket_Box,Organic Search,19.2,0.0,3.6,4,0,4,False,22.8,1.06
+MB20250179,2024-11-01 08:54:56,C1950,BinhDuong,StreetSnacks_Box,Facebook Ads,17.04,1.94,3.11,4,2,3,False,18.21,0.15
+MB20250010,2024-11-01 22:41:27,C1125,Hanoi,StreetSnacks_Box,Facebook Ads,17.67,1.99,2.53,6,3,5,False,18.21,0.62
+MB20250710,2024-11-02 09:35:48,C1737,CanTho,Handicraft_Box,Instagram,30.61,3.43,4.42,4,4,1,True,2.72,-6.37
+MB20250012,2024-11-02 12:54:45,C1536,HoChiMinh,Handicraft_Box,Facebook Ads,26.45,2.77,3.18,4,4,2,False,26.86,5.38
+MB20250149,2024-11-03 02:58:29,C1574,HoChiMinh,TeaCeremony_Box,Email,24.01,1.57,3.21,6,5,2,True,2.24,-6.3
+MB20250730,2024-11-04 19:20:23,C2339,BinhDuong,StreetSnacks_Box,Organic Search,17.67,0.43,4.01,4,3,5,False,21.25,0.04
+MB20250034,2024-11-04 19:49:15,C2343,DaNang,Handicraft_Box,Instagram,27.38,2.17,4.7,3,0,5,False,29.91,5.0
+MB20250785,2024-11-06 03:12:53,C2256,BinhDuong,IndieMusic_Box,Organic Search,23.09,0.0,3.65,6,2,4,False,26.74,2.58
+MB20250635,2024-11-07 08:16:59,C1388,HaiPhong,IndieMusic_Box,Email,21.39,0.85,3.19,4,4,3,False,23.73,2.23
+MB20250292,2024-11-07 14:42:36,C1284,CanTho,TeaCeremony_Box,Email,23.92,1.07,5.8,5,2,4,False,28.65,2.38
+MB20250053,2024-11-08 00:38:31,C1242,BinhDuong,ForestForage_Box,Facebook Ads,22.84,3.23,3.05,4,3,5,True,1.96,-6.16
+MB20250213,2024-11-08 10:00:11,C2157,CanTho,NightMarket_Box,Instagram,22.35,2.43,5.14,4,4,4,False,25.06,0.3
+MB20250844,2024-11-09 11:25:38,C1078,Hanoi,TeaCeremony_Box,Facebook Ads,24.3,2.19,2.79,4,6,4,False,24.9,3.96
+MB20250421,2024-11-09 17:11:57,C1631,HaiPhong,Handicraft_Box,Organic Search,27.21,0.67,3.63,5,5,2,False,30.17,6.11
+MB20250146,2024-11-10 06:59:18,C1799,HoChiMinh,NightMarket_Box,Instagram,18.7,2.05,3.68,5,5,2,True,1.66,-7.04
+MB20250505,2024-11-10 21:48:16,C2171,HoChiMinh,Handicraft_Box,Organic Search,26.44,0.61,3.03,4,4,2,True,2.58,-5.4
+MB20250849,2024-11-11 06:52:44,C1737,CanTho,NightMarket_Box,Organic Search,20.51,0.99,4.44,6,4,4,False,23.96,0.63
+MB20250790,2024-11-11 08:58:54,C1699,HoChiMinh,TeaCeremony_Box,Facebook Ads,25.97,3.23,3.86,5,4,2,True,2.27,-6.73
+MB20250133,2024-11-11 10:35:11,C1850,HoChiMinh,NightMarket_Box,Facebook Ads,20.43,2.75,4.24,6,3,5,False,21.92,0.35
+MB20250581,2024-11-12 11:25:03,C1994,HoChiMinh,Handicraft_Box,Organic Search,27.28,1.77,3.59,5,3,5,False,29.1,5.78
+MB20250118,2024-11-12 16:40:34,C2160,CanTho,ForestForage_Box,Organic Search,26.5,0.45,4.0,3,1,5,False,30.05,3.89
+MB20250384,2024-11-13 17:46:46,C1822,CanTho,IndieMusic_Box,Referral,22.17,0.77,4.12,5,5,4,False,25.52,1.88
+MB20250210,2024-11-13 20:12:02,C2277,Hanoi,IndieMusic_Box,Email,21.77,1.35,2.71,6,2,3,False,23.13,2.47
+MB20250065,2024-11-14 12:13:55,C1645,HaiPhong,Handicraft_Box,Marketplace,26.47,1.84,3.08,4,1,5,False,27.71,5.77
+MB20250431,2024-11-14 20:29:50,C1236,CanTho,TeaCeremony_Box,Facebook Ads,27.17,3.82,4.71,6,4,1,True,2.33,-7.34
+MB20250078,2024-11-14 22:53:47,C1172,Hanoi,ForestForage_Box,Organic Search,24.84,0.85,2.99,5,3,3,False,26.98,3.93
+MB20250839,2024-11-15 01:43:30,C2030,CanTho,ForestForage_Box,Instagram,24.02,1.33,0.0,6,2,3,False,22.69,5.35
+MB20250167,2024-11-16 02:58:05,C2312,BinhDuong,TeaCeremony_Box,Facebook Ads,25.22,3.26,3.93,5,2,5,False,25.89,3.23
+MB20250665,2024-11-16 04:42:33,C1225,HoChiMinh,TeaCeremony_Box,Email,26.51,0.0,3.48,7,2,4,False,29.99,4.86
+MB20250336,2024-11-16 06:24:16,C1987,BinhDuong,NightMarket_Box,Marketplace,20.89,1.95,3.71,5,2,4,False,22.65,0.94
+MB20250655,2024-11-16 16:03:24,C1938,Hanoi,Handicraft_Box,Marketplace,24.32,2.71,3.42,5,2,4,False,25.03,4.51
+MB20250566,2024-11-17 02:19:41,C1687,Hanoi,NightMarket_Box,Facebook Ads,21.75,1.96,2.8,3,1,5,False,22.59,1.67
+MB20250402,2024-11-19 00:42:36,C2409,Hanoi,NightMarket_Box,Instagram,20.28,2.03,3.2,4,3,4,False,21.45,1.09
+MB20250501,2024-11-19 03:12:11,C1068,Hanoi,Handicraft_Box,Facebook Ads,25.48,2.69,3.6100000000000003,4,6,4,False,26.4,4.81
+MB20250087,2024-11-20 13:22:22,C1112,CanTho,ForestForage_Box,Organic Search,23.4,0.0,4.84,6,5,4,False,28.24,2.65
+MB20250713,2024-11-21 02:05:35,C1520,HoChiMinh,IndieMusic_Box,Facebook Ads,20.36,2.72,3.2,4,2,5,False,20.84,1.49
+MB20250877,2024-11-21 11:38:22,C2280,CanTho,Handicraft_Box,Email,27.85,0.0,4.49,4,1,4,False,32.34,6.06
+MB20250122,2024-11-21 13:28:30,C2343,BinhDuong,StreetSnacks_Box,Marketplace,18.41,0.91,4.3,4,2,5,False,21.8,-0.08
+MB20250749,2024-11-21 19:39:49,C2170,Hanoi,TeaCeremony_Box,Facebook Ads,25.66,4.15,2.57,5,3,3,True,2.15,-5.77
+MB20250145,2024-11-22 03:03:40,C1615,DaNang,IndieMusic_Box,Marketplace,21.39,1.98,3.63,5,3,5,False,23.04,1.67
+MB20250626,2024-11-22 10:41:25,C1271,HaiPhong,IndieMusic_Box,Facebook Ads,20.56,2.69,3.19,5,3,3,False,21.06,1.56
+MB20250061,2024-11-22 12:24:35,C2345,HaiPhong,IndieMusic_Box,Marketplace,21.1,1.95,0.0,4,4,3,False,19.15,3.79
+MB20250636,2024-11-23 05:29:02,C1576,Hanoi,NightMarket_Box,Email,21.6,1.23,2.84,4,1,5,False,23.21,1.78
+MB20250283,2024-11-23 09:03:03,C1762,DaNang,IndieMusic_Box,Facebook Ads,22.28,1.86,3.52,4,1,4,False,23.94,2.0
+MB20250533,2024-11-23 22:56:57,C2067,BinhDuong,Handicraft_Box,Instagram,27.01,1.85,3.3,5,4,3,False,28.46,5.83
+MB20250184,2024-11-24 22:01:50,C1516,HoChiMinh,TeaCeremony_Box,Facebook Ads,24.15,3.05,4.71,5,3,4,False,25.81,2.5
+MB20250837,2024-11-24 23:49:44,C1380,HoChiMinh,TeaCeremony_Box,Instagram,21.6,2.39,3.11,6,2,4,False,22.32,2.89
+MB20250449,2024-11-25 01:11:59,C1041,Hanoi,NightMarket_Box,Email,21.18,2.14,2.77,5,2,4,True,1.9,-7.04
+MB20250573,2024-11-25 06:07:56,C1934,Hanoi,ForestForage_Box,Organic Search,25.68,0.26,2.76,7,6,1,False,28.18,4.46
+MB20250471,2024-11-25 14:52:59,C1921,HoChiMinh,TeaCeremony_Box,Referral,25.96,1.94,3.04,7,7,1,False,27.06,4.39
+MB20250887,2024-11-26 02:03:57,C1207,BinhDuong,TeaCeremony_Box,Email,24.99,1.08,3.69,4,0,5,False,27.6,3.96
+MB20250276,2024-11-27 09:31:14,C1474,HoChiMinh,Handicraft_Box,Referral,26.91,2.22,3.41,5,3,4,False,28.1,5.59
+MB20250160,2024-11-27 17:33:15,C1197,DaNang,Handicraft_Box,Organic Search,28.07,0.86,4.4399999999999995,3,2,4,False,31.65,5.86
+MB20250150,2024-11-27 19:23:07,C1142,DaNang,NightMarket_Box,Facebook Ads,17.76,1.85,5.13,5,5,3,False,21.04,-0.58
+MB20250311,2024-11-28 02:01:42,C1326,BinhDuong,Handicraft_Box,Instagram,29.96,2.41,3.06,5,3,4,False,30.61,6.8
+MB20250596,2024-11-29 07:37:29,C1981,BinhDuong,StreetSnacks_Box,Marketplace,18.16,1.52,3.83,4,2,3,False,20.47,0.03
+MB20250161,2024-11-29 13:53:42,C1578,BinhDuong,StreetSnacks_Box,Email,19.55,1.44,3.23,4,1,5,False,21.34,0.68
+MB20250169,2024-11-30 03:22:27,C2254,Hanoi,StreetSnacks_Box,Facebook Ads,17.81,1.92,2.53,4,4,1,False,18.42,0.66
+MB20250301,2024-11-30 08:47:36,C1848,CanTho,NightMarket_Box,Marketplace,19.53,1.22,4.14,4,4,3,True,1.83,-7.69
+MB20250094,2024-11-30 12:08:55,C1138,BinhDuong,Handicraft_Box,Facebook Ads,25.41,2.19,3.46,5,2,4,False,26.68,5.05
+MB20250700,2024-11-30 22:52:33,C1328,HoChiMinh,ForestForage_Box,Facebook Ads,23.47,2.39,3.3,3,2,4,False,24.38,2.92
+MB20250560,2024-12-01 02:01:58,C1249,Hanoi,ForestForage_Box,Facebook Ads,23.33,3.32,2.55,7,3,3,False,22.56,3.07
+MB20250143,2024-12-01 22:46:02,C1295,Hanoi,Handicraft_Box,Organic Search,29.73,0.78,2.65,4,3,4,False,31.6,7.54
+MB20250543,2024-12-02 14:45:29,C2104,HaiPhong,NightMarket_Box,Email,21.38,2.37,3.43,6,2,3,False,22.44,1.12
+MB20250744,2024-12-02 23:29:44,C2063,DaNang,TeaCeremony_Box,Instagram,26.32,2.79,4.01,6,2,4,False,27.54,3.65
+MB20250689,2024-12-03 06:06:01,C1689,HaiPhong,StreetSnacks_Box,Instagram,18.77,2.06,3.19,4,2,5,False,19.9,0.43
+MB20250007,2024-12-03 13:30:28,C2254,HoChiMinh,TeaCeremony_Box,Organic Search,27.42,2.14,3.2,4,5,3,True,2.53,-6.72
+MB20250367,2024-12-05 23:30:39,C2074,CanTho,StreetSnacks_Box,Organic Search,18.2,0.0,4.07,6,5,2,True,1.82,-7.99
+MB20250199,2024-12-06 05:08:32,C1843,HaiPhong,ForestForage_Box,Organic Search,26.39,0.91,3.14,3,1,5,False,28.62,4.25
+MB20250703,2024-12-06 14:31:04,C2290,HoChiMinh,StreetSnacks_Box,Marketplace,17.49,1.74,5.1899999999999995,3,3,4,False,20.94,-0.96
+MB20250100,2024-12-06 15:09:20,C1260,BinhDuong,StreetSnacks_Box,Facebook Ads,17.09,2.09,3.81,5,5,1,True,1.5,-7.04
+MB20250128,2024-12-07 15:49:34,C1797,HoChiMinh,Handicraft_Box,Facebook Ads,27.67,4.02,4.08,5,3,5,False,27.73,4.83
+MB20250368,2024-12-08 07:08:05,C2006,BinhDuong,ForestForage_Box,Instagram,24.09,1.6,3.19,4,3,4,False,25.68,3.39
+MB20250239,2024-12-08 19:40:42,C1603,CanTho,Handicraft_Box,Marketplace,26.82,2.48,4.29,4,3,5,False,28.63,4.95
+MB20250081,2024-12-10 13:02:09,C2433,HoChiMinh,TeaCeremony_Box,Facebook Ads,22.87,3.4,3.2,5,4,1,False,22.67,2.92
+MB20250824,2024-12-12 20:37:03,C1021,Hanoi,Handicraft_Box,Instagram,28.26,2.86,0.0,4,0,4,False,25.4,7.89
+MB20250376,2024-12-13 14:57:57,C1813,Hanoi,NightMarket_Box,Referral,19.76,1.25,2.82,4,0,4,False,21.33,1.38
+MB20250366,2024-12-14 00:10:25,C1578,HoChiMinh,Handicraft_Box,Referral,26.78,3.42,3.49,5,3,5,False,26.85,5.09
+MB20250314,2024-12-14 17:55:44,C1214,HaiPhong,StreetSnacks_Box,Referral,17.81,1.31,0.0,5,3,4,True,1.65,-5.12
+MB20250411,2024-12-15 22:21:30,C1904,HoChiMinh,IndieMusic_Box,Facebook Ads,23.56,2.33,4.33,4,3,4,False,25.56,1.71
+MB20250347,2024-12-18 18:59:57,C2481,DaNang,IndieMusic_Box,Organic Search,22.68,1.1,4.46,6,3,4,False,26.04,1.71
+MB20250737,2024-12-18 20:04:14,C2324,Hanoi,Handicraft_Box,Instagram,26.87,2.96,3.02,5,2,4,False,26.93,5.56
+MB20250760,2024-12-19 03:51:37,C2193,Hanoi,Handicraft_Box,Facebook Ads,27.11,2.11,3.51,4,1,5,False,28.51,5.64
+MB20250805,2024-12-20 04:11:39,C1571,BinhDuong,StreetSnacks_Box,Organic Search,16.79,1.87,3.32,5,2,4,False,18.24,-0.01
+MB20250415,2024-12-20 04:21:15,C1853,HoChiMinh,Handicraft_Box,Referral,27.6,1.74,3.03,4,5,1,True,2.59,-5.41
+MB20250378,2024-12-21 12:37:58,C1451,Hanoi,StreetSnacks_Box,Facebook Ads,17.75,1.8,2.98,4,1,4,False,18.93,0.4
+MB20250256,2024-12-21 14:35:29,C2024,HoChiMinh,Handicraft_Box,Organic Search,27.29,2.47,3.65,5,4,1,True,2.48,-5.67
+MB20250620,2024-12-23 06:12:17,C1957,Hanoi,IndieMusic_Box,Email,21.38,1.37,4.09,5,1,4,False,24.1,1.55
+MB20250612,2024-12-23 08:34:14,C1250,HaiPhong,ForestForage_Box,Marketplace,26.12,0.0,3.63,4,0,5,False,29.75,4.13
+MB20250821,2024-12-24 13:11:25,C1400,HoChiMinh,TeaCeremony_Box,Email,24.72,0.79,3.5300000000000002,5,5,3,False,27.46,4.06
+MB20250817,2024-12-24 19:07:03,C1191,HaiPhong,ForestForage_Box,Instagram,22.83,2.31,0.0,5,5,1,False,20.52,4.75
+MB20250825,2024-12-24 22:17:18,C1473,BinhDuong,StreetSnacks_Box,Referral,16.75,1.42,4.11,3,2,4,False,19.44,-0.4
+MB20250282,2024-12-25 00:07:38,C1875,HoChiMinh,IndieMusic_Box,Referral,19.39,1.79,3.67,3,1,4,False,21.27,1.2
+MB20250216,2024-12-25 03:51:33,C1814,BinhDuong,Handicraft_Box,Referral,25.53,1.12,3.85,5,3,5,False,28.26,5.23
+MB20250546,2024-12-25 06:28:39,C1709,Hanoi,IndieMusic_Box,Facebook Ads,22.93,3.67,2.79,4,3,5,False,22.05,2.14
+MB20250616,2024-12-25 14:00:40,C2439,BinhDuong,ForestForage_Box,Referral,24.61,1.86,3.25,6,4,4,False,26.0,3.42
+MB20250123,2024-12-27 15:47:25,C1917,Hanoi,Handicraft_Box,Instagram,27.4,2.51,2.59,5,6,4,False,27.48,6.16
+MB20250406,2024-12-29 03:25:39,C1395,Hanoi,Handicraft_Box,Email,27.58,2.3,3.8899999999999997,6,3,5,False,29.17,5.52
+MB20250005,2024-12-30 10:04:58,C2062,Hanoi,IndieMusic_Box,Email,21.95,0.61,3.6799999999999997,4,1,5,False,25.02,2.13
+MB20250548,2024-12-30 17:32:32,C1465,CanTho,Handicraft_Box,Marketplace,26.5,2.18,4.15,4,3,5,False,28.47,5.02
+MB20250324,2024-12-31 03:40:10,C1285,HaiPhong,Handicraft_Box,Referral,26.9,2.33,3.23,4,3,3,False,27.8,5.66
+MB20250391,2025-01-01 03:45:49,C1146,BinhDuong,StreetSnacks_Box,Email,19.09,0.15,3.02,6,3,4,False,21.96,0.98
+MB20250838,2025-01-01 09:13:38,C1459,Hanoi,IndieMusic_Box,Referral,23.04,1.02,2.55,5,3,5,False,24.57,2.97
+MB20250684,2025-01-02 16:08:21,C1726,DaNang,IndieMusic_Box,Email,21.0,0.74,0.0,4,1,5,False,20.26,4.07
+MB20250379,2025-01-03 13:10:09,C1164,DaNang,TeaCeremony_Box,Facebook Ads,23.75,2.2,3.52,3,2,4,False,25.07,3.35
+MB20250811,2025-01-04 06:54:01,C2219,DaNang,TeaCeremony_Box,Organic Search,25.47,0.0,5.3,7,3,3,False,30.77,3.46
+MB20250696,2025-01-04 08:45:23,C1780,HaiPhong,ForestForage_Box,Facebook Ads,24.22,3.35,3.73,4,2,4,False,24.6,2.6
+MB20250876,2025-01-04 09:54:22,C2410,BinhDuong,ForestForage_Box,Instagram,24.97,2.74,4.64,4,3,4,True,2.22,-7.56
+MB20250004,2025-01-04 10:37:10,C1713,Hanoi,ForestForage_Box,Instagram,23.75,2.72,3.54,4,5,4,False,24.57,2.77
+MB20250570,2025-01-04 22:30:42,C2246,CanTho,ForestForage_Box,Referral,24.61,1.69,4.17,3,1,4,False,27.09,2.92
+MB20250224,2025-01-06 10:08:37,C2233,BinhDuong,ForestForage_Box,Email,23.43,1.46,3.75,4,3,4,False,25.72,2.9
+MB20250060,2025-01-06 19:07:19,C1005,HoChiMinh,NightMarket_Box,Email,19.2,0.19,3.22,4,2,5,False,22.23,1.25
+MB20250106,2025-01-07 14:33:44,C2342,HoChiMinh,TeaCeremony_Box,Email,26.01,1.36,3.01,5,5,4,False,27.66,4.59
+MB20250346,2025-01-08 15:06:24,C1777,HaiPhong,Handicraft_Box,Facebook Ads,26.55,3.21,3.21,6,5,3,False,26.55,5.24
+MB20250325,2025-01-09 14:05:08,C2167,BinhDuong,ForestForage_Box,Facebook Ads,25.37,3.41,3.05,3,1,5,False,25.01,3.32
+MB20250714,2025-01-11 12:03:40,C2486,HaiPhong,TeaCeremony_Box,Marketplace,25.12,1.56,3.43,4,1,5,True,2.36,-6.59
+MB20250549,2025-01-11 12:56:15,C2112,Hanoi,TeaCeremony_Box,Facebook Ads,23.42,2.69,2.69,5,1,4,False,23.42,3.61
+MB20250409,2025-01-12 16:10:54,C1933,HoChiMinh,NightMarket_Box,Instagram,20.1,1.55,3.6,4,7,3,False,22.15,0.92
+MB20250493,2025-01-12 17:28:47,C2250,HaiPhong,NightMarket_Box,Organic Search,21.58,0.56,3.13,4,1,4,False,24.15,1.74
+MB20250873,2025-01-12 17:57:27,C1868,DaNang,StreetSnacks_Box,Email,16.89,0.02,3.57,6,3,4,False,20.44,0.23
+MB20250373,2025-01-12 19:52:48,C2101,Hanoi,TeaCeremony_Box,Organic Search,25.25,2.71,2.68,5,6,4,False,25.22,4.15
+MB20250440,2025-01-15 02:35:42,C1441,DaNang,NightMarket_Box,Organic Search,18.26,0.25,3.59,4,3,4,False,21.6,0.81
+MB20250344,2025-01-15 07:28:23,C1054,Hanoi,NightMarket_Box,Referral,19.23,0.27,2.9,5,2,5,False,21.86,1.43
+MB20250810,2025-01-15 13:20:03,C1277,CanTho,NightMarket_Box,Email,22.29,0.55,0.0,5,1,5,False,21.74,3.78
+MB20250633,2025-01-16 12:54:59,C2382,BinhDuong,IndieMusic_Box,Referral,21.34,3.04,3.24,7,6,3,True,1.83,-6.6
+MB20250482,2025-01-16 21:05:13,C2394,HoChiMinh,TeaCeremony_Box,Organic Search,25.42,1.33,4.79,4,2,3,False,28.88,3.36
+MB20250524,2025-01-16 21:43:35,C1130,BinhDuong,Handicraft_Box,Email,26.39,1.33,3.32,6,5,4,False,28.38,5.78
+MB20250491,2025-01-16 22:22:07,C1806,HoChiMinh,IndieMusic_Box,Instagram,21.77,2.46,3.76,7,4,2,False,23.07,1.57
+MB20250279,2025-01-17 09:12:34,C1639,HoChiMinh,NightMarket_Box,Email,18.07,1.46,4.28,6,4,3,True,1.66,-7.39
+MB20250103,2025-01-17 19:42:32,C1012,DaNang,StreetSnacks_Box,Marketplace,18.77,0.73,4.58,3,3,4,False,22.62,-0.14
+MB20250164,2025-01-18 11:26:56,C1553,HoChiMinh,NightMarket_Box,Instagram,19.29,1.84,3.49,4,2,4,False,20.94,0.75
+MB20250899,2025-01-20 01:08:02,C1692,HoChiMinh,StreetSnacks_Box,Facebook Ads,18.21,2.1,3.34,5,2,4,False,19.45,0.22
+MB20250776,2025-01-21 02:04:22,C2460,HoChiMinh,ForestForage_Box,Organic Search,24.51,1.25,3.16,6,4,3,True,2.33,-6.86
+MB20250741,2025-01-22 03:59:44,C1114,HaiPhong,TeaCeremony_Box,Instagram,26.26,1.23,3.31,6,3,4,False,28.34,4.52
+MB20250270,2025-01-22 15:04:43,C1574,HoChiMinh,NightMarket_Box,Instagram,20.66,2.5,3.1,5,4,2,True,1.82,-7.03
+MB20250647,2025-01-23 00:45:07,C1584,HaiPhong,StreetSnacks_Box,Instagram,18.14,1.72,3.63,3,1,4,False,20.05,0.1
+MB20250540,2025-01-23 09:10:44,C1215,Hanoi,IndieMusic_Box,Instagram,22.58,2.12,2.76,6,2,4,False,23.22,2.45
+MB20250571,2025-01-23 14:23:31,C1989,HoChiMinh,Handicraft_Box,Referral,29.54,1.49,3.39,3,2,4,False,31.44,6.79
+MB20250413,2025-01-23 23:53:04,C2076,DaNang,ForestForage_Box,Facebook Ads,22.33,2.42,4.3,6,3,4,False,24.21,1.99
+MB20250092,2025-01-24 01:41:43,C1653,HoChiMinh,Handicraft_Box,Organic Search,30.4,0.6,3.18,5,2,4,False,32.98,7.52
+MB20250134,2025-01-24 02:14:08,C2402,BinhDuong,ForestForage_Box,Email,24.52,1.76,3.2,4,3,4,False,25.96,3.45
+MB20250829,2025-01-25 03:09:03,C2293,HoChiMinh,TeaCeremony_Box,Email,23.72,0.4,3.56,4,1,4,False,26.88,3.86
+MB20250049,2025-01-25 14:19:07,C1822,Hanoi,NightMarket_Box,Marketplace,18.83,1.51,3.17,5,5,3,False,20.49,0.91
+MB20250490,2025-01-27 06:49:39,C1186,HoChiMinh,StreetSnacks_Box,Instagram,17.78,2.89,3.18,6,8,1,False,18.07,0.07
+MB20250726,2025-01-27 12:09:21,C2199,HoChiMinh,StreetSnacks_Box,Instagram,17.67,1.74,3.15,4,1,4,False,19.08,0.3
+MB20250779,2025-01-27 17:31:33,C2281,BinhDuong,ForestForage_Box,Facebook Ads,22.64,3.03,6.029999999999999,5,6,3,False,25.64,0.87
+MB20250465,2025-01-27 22:35:57,C1609,HoChiMinh,IndieMusic_Box,Email,22.66,0.91,4.0,4,3,5,False,25.75,2.04
+MB20250762,2025-01-28 13:08:36,C1190,Hanoi,ForestForage_Box,Marketplace,24.09,1.46,2.99,5,3,5,False,25.62,3.55
+MB20250622,2025-01-28 16:34:44,C1317,HaiPhong,NightMarket_Box,Referral,21.04,1.62,3.21,7,4,2,True,1.94,-7.4
+MB20250495,2025-01-30 14:58:09,C1097,Hanoi,TeaCeremony_Box,Facebook Ads,27.49,1.49,2.7,5,5,4,False,28.7,5.18
+MB20250388,2025-01-31 17:38:27,C1774,HoChiMinh,Handicraft_Box,Marketplace,28.35,2.12,3.2800000000000002,4,2,4,False,29.51,6.21
+MB20250154,2025-02-01 21:14:03,C2248,Hanoi,NightMarket_Box,Organic Search,21.96,2.58,0.0,7,5,3,False,19.38,3.26
+MB20250006,2025-02-02 02:05:11,C2296,CanTho,NightMarket_Box,Instagram,18.79,1.8,4.34,5,1,5,False,21.33,0.14
+MB20250575,2025-02-02 16:58:46,C1401,HaiPhong,IndieMusic_Box,Referral,20.3,0.8,4.9,6,3,4,False,24.4,0.94
+MB20250585,2025-02-03 10:10:59,C1130,HaiPhong,Handicraft_Box,Email,28.4,2.43,3.23,7,4,1,True,2.6,-5.54
+MB20250580,2025-02-03 21:06:54,C2175,HaiPhong,StreetSnacks_Box,Instagram,17.81,1.99,3.39,5,3,5,False,19.21,0.13
+MB20250797,2025-02-03 21:31:17,C1466,HaiPhong,ForestForage_Box,Facebook Ads,24.66,3.18,3.29,5,2,3,False,24.77,3.04
+MB20250515,2025-02-05 01:51:08,C1712,HoChiMinh,StreetSnacks_Box,Organic Search,18.17,0.0,3.4699999999999998,3,5,3,False,21.64,0.55
+MB20250419,2025-02-06 00:12:15,C1713,BinhDuong,IndieMusic_Box,Facebook Ads,23.18,3.43,5.04,4,4,2,True,1.97,-7.97
+MB20250753,2025-02-07 18:48:34,C1352,HoChiMinh,NightMarket_Box,Email,19.31,1.3,3.06,5,6,4,False,21.07,1.12
+MB20250250,2025-02-09 08:07:03,C2428,HoChiMinh,Handicraft_Box,Organic Search,27.89,0.0,3.42,5,4,3,False,31.31,6.71
+MB20250307,2025-02-09 08:56:15,C1475,Hanoi,NightMarket_Box,Facebook Ads,19.62,2.19,2.56,4,2,5,False,19.99,1.29
+MB20250173,2025-02-09 14:12:54,C1549,DaNang,NightMarket_Box,Marketplace,20.4,0.63,4.1899999999999995,3,0,5,False,23.96,0.84
+MB20250720,2025-02-10 10:57:03,C1983,HoChiMinh,Handicraft_Box,Facebook Ads,29.4,3.0,3.13,3,4,4,False,29.53,6.36
+MB20250674,2025-02-10 22:36:18,C2130,DaNang,ForestForage_Box,Email,26.93,2.43,3.73,6,5,4,False,28.23,3.62
+MB20250035,2025-02-11 07:37:51,C2466,Hanoi,TeaCeremony_Box,Facebook Ads,25.94,4.38,3.36,5,4,1,False,24.92,3.45
+MB20250382,2025-02-11 12:03:24,C1909,HaiPhong,IndieMusic_Box,Organic Search,22.27,0.68,0.0,4,4,2,True,2.16,-5.32
+MB20250827,2025-02-11 16:21:42,C1209,BinhDuong,ForestForage_Box,Referral,25.2,1.84,3.31,4,5,2,True,2.34,-6.96
+MB20250771,2025-02-11 22:17:11,C1534,CanTho,NightMarket_Box,Organic Search,20.99,0.82,4.47,6,3,4,False,24.64,0.76
+MB20250755,2025-02-13 04:35:34,C1815,HoChiMinh,StreetSnacks_Box,Facebook Ads,19.16,2.0,4.05,3,2,4,False,21.21,0.0
+MB20250516,2025-02-13 08:44:14,C1295,Hanoi,TeaCeremony_Box,Referral,26.74,0.93,2.7800000000000002,4,3,4,False,28.59,5.07
+MB20250166,2025-02-15 05:01:14,C2038,DaNang,ForestForage_Box,Marketplace,22.91,0.83,4.32,5,2,5,False,26.4,2.59
+MB20250026,2025-02-15 06:26:04,C1622,HoChiMinh,ForestForage_Box,Instagram,22.93,2.3,3.14,6,3,4,False,23.77,2.9
+MB20250759,2025-02-16 00:11:53,C2368,HaiPhong,StreetSnacks_Box,Referral,17.25,0.87,3.52,5,3,4,False,19.9,0.17
+MB20250308,2025-02-16 15:12:55,C2086,DaNang,IndieMusic_Box,Facebook Ads,23.3,3.66,3.52,6,3,5,False,23.16,1.8
+MB20250425,2025-02-17 01:06:20,C1720,HaiPhong,IndieMusic_Box,Instagram,23.33,1.79,3.29,3,2,3,True,2.15,-7.28
+MB20250126,2025-02-17 07:58:00,C2252,HoChiMinh,StreetSnacks_Box,Instagram,17.73,1.83,3.68,5,4,3,True,1.59,-7.18
+MB20250888,2025-02-17 15:26:50,C2083,Hanoi,TeaCeremony_Box,Email,25.37,1.81,3.45,5,4,4,False,27.01,4.0
+MB20250557,2025-02-17 21:19:44,C1400,HaiPhong,StreetSnacks_Box,Organic Search,18.29,0.0,3.0,4,2,4,False,21.29,0.86
+MB20250602,2025-02-20 04:11:22,C1492,HoChiMinh,StreetSnacks_Box,Referral,18.74,1.62,3.52,3,4,3,False,20.64,0.31
+MB20250233,2025-02-20 19:05:04,C2347,Hanoi,IndieMusic_Box,Referral,19.53,0.74,2.62,4,3,5,True,1.88,-6.33
+MB20250281,2025-02-20 20:13:39,C1954,DaNang,TeaCeremony_Box,Facebook Ads,25.84,4.36,3.7,5,3,4,False,25.18,3.22
+MB20250277,2025-02-22 04:42:23,C1417,HoChiMinh,ForestForage_Box,Facebook Ads,23.99,2.42,3.21,4,2,3,False,24.78,3.11
+MB20250417,2025-02-23 00:43:47,C2303,BinhDuong,IndieMusic_Box,Organic Search,21.97,0.68,3.17,5,4,3,False,24.46,2.42
+MB20250474,2025-02-23 22:41:51,C1701,HoChiMinh,Handicraft_Box,Facebook Ads,26.36,3.15,3.04,3,4,3,True,2.32,-5.14
+MB20250290,2025-02-24 11:41:22,C2184,Hanoi,NightMarket_Box,Organic Search,18.65,0.05,2.83,5,3,4,False,21.43,1.39
+MB20250758,2025-02-25 04:20:52,C1556,HoChiMinh,TeaCeremony_Box,Organic Search,23.23,1.06,3.06,5,2,4,False,25.23,3.81
+MB20250148,2025-02-26 03:16:02,C2046,HoChiMinh,NightMarket_Box,Email,20.46,0.5,3.2800000000000002,4,1,4,False,23.24,1.42
+MB20250227,2025-02-27 04:11:31,C1827,CanTho,StreetSnacks_Box,Instagram,19.15,2.95,4.28,5,2,5,False,20.48,-0.33
+MB20250423,2025-02-28 22:33:23,C1127,BinhDuong,NightMarket_Box,Instagram,19.18,2.47,3.24,4,2,3,False,19.95,0.74
+MB20250008,2025-03-02 02:48:03,C1085,Hanoi,IndieMusic_Box,Email,20.46,1.47,2.56,7,4,4,False,21.55,2.21
+MB20250023,2025-03-02 05:27:39,C1110,BinhDuong,NightMarket_Box,Facebook Ads,18.45,1.64,0.0,3,4,2,True,1.68,-4.86
+MB20250757,2025-03-02 09:45:24,C1362,HaiPhong,ForestForage_Box,Email,23.4,1.19,3.31,5,5,3,False,25.52,3.23
+MB20250610,2025-03-02 11:56:44,C1545,BinhDuong,TeaCeremony_Box,Facebook Ads,25.13,3.09,4.01,6,3,4,False,26.05,3.2
+MB20250354,2025-03-03 04:38:46,C2414,HoChiMinh,IndieMusic_Box,Organic Search,19.67,0.06,3.46,6,5,2,False,23.07,1.82
+MB20250028,2025-03-05 17:11:52,C1747,HoChiMinh,Handicraft_Box,Instagram,27.24,3.75,3.09,4,2,4,False,26.58,5.37
+MB20250778,2025-03-06 20:57:25,C1355,HaiPhong,ForestForage_Box,Organic Search,24.17,0.23,3.21,7,2,5,False,27.15,3.77
+MB20250197,2025-03-06 22:25:40,C1046,Hanoi,ForestForage_Box,Instagram,25.76,2.32,2.52,5,2,5,False,25.96,4.05
+MB20250039,2025-03-06 22:30:03,C2312,HoChiMinh,TeaCeremony_Box,Facebook Ads,24.2,2.78,3.17,5,1,4,False,24.59,3.53
+MB20250677,2025-03-07 11:27:13,C1217,Hanoi,NightMarket_Box,Referral,21.81,1.12,4.05,5,3,5,False,24.74,1.12
+MB20250269,2025-03-07 16:44:49,C1936,BinhDuong,StreetSnacks_Box,Organic Search,17.47,0.0,3.82,4,3,4,False,21.29,0.2
+MB20250458,2025-03-07 18:51:42,C1587,CanTho,Handicraft_Box,Organic Search,28.33,1.41,5.93,5,3,3,True,2.69,-7.25
+MB20250609,2025-03-08 12:20:32,C2193,HoChiMinh,ForestForage_Box,Facebook Ads,23.05,3.48,3.42,3,1,5,True,1.96,-6.38
+MB20250694,2025-03-10 13:41:08,C1002,HaiPhong,IndieMusic_Box,Referral,22.05,1.27,3.2,4,2,4,False,23.98,2.28
+MB20250127,2025-03-10 17:03:10,C1269,BinhDuong,TeaCeremony_Box,Email,23.1,1.46,3.4,4,3,4,False,25.04,3.45
+MB20250567,2025-03-11 07:01:41,C1826,BinhDuong,IndieMusic_Box,Organic Search,22.06,0.66,3.59,5,3,4,False,24.99,2.2
+MB20250363,2025-03-11 20:49:43,C1760,CanTho,StreetSnacks_Box,Facebook Ads,19.3,3.11,5.0600000000000005,3,4,1,False,21.25,-0.8
+MB20250407,2025-03-13 00:56:09,C1260,BinhDuong,Handicraft_Box,Referral,28.85,1.85,3.16,4,1,4,True,2.7,-5.6
+MB20250272,2025-03-15 14:30:55,C1536,Hanoi,TeaCeremony_Box,Facebook Ads,24.31,3.49,2.79,5,2,4,False,23.61,3.58
+MB20250528,2025-03-16 03:09:13,C2458,CanTho,TeaCeremony_Box,Instagram,25.4,1.97,4.2,4,4,3,False,27.63,3.51
+MB20250800,2025-03-16 03:15:45,C1585,DaNang,NightMarket_Box,Facebook Ads,21.81,3.81,4.38,3,3,4,False,22.38,0.33
+MB20250498,2025-03-16 07:30:07,C1663,Hanoi,NightMarket_Box,Instagram,20.51,2.38,4.720000000000001,5,4,1,False,22.85,0.16
+MB20250854,2025-03-16 11:18:00,C1038,Hanoi,IndieMusic_Box,Instagram,21.69,1.83,2.94,4,1,5,False,22.8,2.2
+MB20250217,2025-03-17 18:55:27,C1345,Hanoi,ForestForage_Box,Email,23.73,2.46,0.0,4,2,5,False,21.27,4.96
+MB20250604,2025-03-18 08:55:45,C2131,BinhDuong,Handicraft_Box,Instagram,28.17,2.5,3.29,3,2,4,False,28.96,6.01
+MB20250380,2025-03-18 15:15:36,C1181,Hanoi,Handicraft_Box,Facebook Ads,29.45,5.02,2.7,4,5,3,False,27.13,5.93
+MB20250519,2025-03-19 10:07:56,C1060,HoChiMinh,IndieMusic_Box,Email,21.78,1.58,3.01,6,3,4,False,23.21,2.24
+MB20250288,2025-03-19 20:09:33,C2203,Hanoi,TeaCeremony_Box,Referral,24.79,2.32,2.9,4,1,5,False,25.37,4.0
+MB20250046,2025-03-20 16:42:48,C1842,HaiPhong,NightMarket_Box,Marketplace,20.2,1.3,3.19,5,3,5,False,22.09,1.25
+MB20250813,2025-03-20 19:43:05,C1483,DaNang,IndieMusic_Box,Instagram,21.35,1.61,3.82,3,2,4,True,1.97,-7.23
+MB20250554,2025-03-20 20:05:42,C1777,HoChiMinh,NightMarket_Box,Marketplace,20.81,2.11,3.2,3,2,3,False,21.9,1.19
+MB20250330,2025-03-20 21:44:36,C1589,DaNang,TeaCeremony_Box,Referral,25.37,2.94,3.96,3,1,5,False,26.39,3.35
+MB20250424,2025-03-21 00:38:39,C1735,BinhDuong,ForestForage_Box,Organic Search,22.04,0.65,3.81,6,4,3,False,25.2,2.7
+MB20250243,2025-03-21 01:04:18,C2052,HoChiMinh,StreetSnacks_Box,Email,17.66,0.57,3.37,3,1,5,False,20.46,0.4
+MB20250747,2025-03-22 20:22:24,C2285,CanTho,StreetSnacks_Box,Organic Search,18.34,0.53,4.17,4,5,2,False,21.98,0.06
+MB20250222,2025-03-22 23:47:28,C1140,DaNang,NightMarket_Box,Facebook Ads,18.82,1.65,4.52,5,1,5,False,21.69,0.07
+MB20250151,2025-03-24 20:46:57,C1992,CanTho,Handicraft_Box,Referral,28.58,1.54,4.29,4,1,5,False,31.33,5.89
+MB20250497,2025-03-24 22:19:07,C1622,HoChiMinh,StreetSnacks_Box,Marketplace,18.16,1.65,3.21,6,4,1,True,1.65,-7.06
+MB20250021,2025-03-25 13:23:07,C1110,HoChiMinh,ForestForage_Box,Organic Search,25.44,2.5,3.11,5,5,2,True,2.29,-6.77
+MB20250895,2025-03-25 17:27:45,C1198,HoChiMinh,IndieMusic_Box,Instagram,21.42,2.17,3.09,5,4,3,True,1.93,-6.7
+MB20250463,2025-03-26 00:46:28,C1730,Hanoi,NightMarket_Box,Email,19.48,1.15,2.94,6,4,4,False,21.27,1.27
+MB20250439,2025-03-26 11:31:34,C1665,HoChiMinh,StreetSnacks_Box,Referral,17.59,0.96,3.32,3,2,3,False,19.95,0.34
+MB20250202,2025-03-26 23:15:13,C1094,HoChiMinh,StreetSnacks_Box,Facebook Ads,17.55,2.54,3.4,5,1,4,False,18.41,-0.04
+MB20250480,2025-03-27 16:53:42,C1692,HaiPhong,IndieMusic_Box,Instagram,20.92,2.12,3.41,3,6,1,False,22.21,1.65
+MB20250796,2025-03-28 03:36:31,C2349,BinhDuong,ForestForage_Box,Facebook Ads,25.38,2.55,4.21,5,2,4,False,27.04,2.86
+MB20250172,2025-03-29 00:32:02,C1156,HoChiMinh,TeaCeremony_Box,Referral,26.43,3.54,3.3,3,2,4,False,26.19,3.89
+MB20250675,2025-03-29 06:20:02,C1225,HoChiMinh,ForestForage_Box,Instagram,23.52,2.61,3.25,5,2,4,False,24.16,2.9
+MB20250364,2025-03-29 12:18:53,C2262,DaNang,Handicraft_Box,Facebook Ads,24.91,2.76,4.02,4,0,5,False,26.17,4.34
+MB20250509,2025-03-30 01:05:04,C1364,HoChiMinh,ForestForage_Box,Referral,24.1,2.39,3.1,5,2,4,False,24.81,3.22
+MB20250114,2025-03-30 01:07:46,C1235,CanTho,StreetSnacks_Box,Organic Search,17.91,0.22,4.08,6,4,4,False,21.77,0.09
+MB20250285,2025-03-30 03:53:09,C2205,HoChiMinh,TeaCeremony_Box,Facebook Ads,25.76,2.62,3.2,5,6,2,True,2.31,-6.39
+MB20250538,2025-03-30 12:24:23,C1011,CanTho,StreetSnacks_Box,Facebook Ads,17.56,2.99,4.17,5,2,5,False,18.74,-0.59
+MB20250799,2025-03-30 17:30:54,C2478,CanTho,TeaCeremony_Box,Organic Search,24.75,0.44,4.22,4,2,4,False,28.53,3.76
+MB20250261,2025-03-30 18:43:46,C2454,HaiPhong,TeaCeremony_Box,Email,23.73,2.03,3.55,5,2,3,True,2.17,-6.39
+MB20250076,2025-03-30 21:31:57,C2049,BinhDuong,Handicraft_Box,Instagram,28.23,4.07,4.25,4,4,2,False,28.41,4.91
+MB20250558,2025-04-01 04:19:02,C1980,CanTho,StreetSnacks_Box,Facebook Ads,19.09,2.28,4.83,6,6,3,False,21.64,-0.54
+MB20250807,2025-04-01 13:15:21,C2245,CanTho,ForestForage_Box,Instagram,24.11,3.21,4.51,4,3,5,False,25.41,2.14
+MB20250138,2025-04-03 11:33:23,C1131,HaiPhong,ForestForage_Box,Instagram,23.38,2.71,4.52,5,2,4,False,25.19,2.08
+MB20250242,2025-04-03 21:38:33,C1050,HoChiMinh,StreetSnacks_Box,Referral,18.31,1.46,0.0,6,6,3,False,16.85,2.37
+MB20250079,2025-04-05 00:28:45,C2323,HaiPhong,ForestForage_Box,Facebook Ads,24.76,3.03,3.83,5,6,2,True,2.17,-7.0
+MB20250863,2025-04-05 18:30:32,C2107,Hanoi,ForestForage_Box,Facebook Ads,22.31,2.24,2.66,4,2,5,False,22.73,3.02
+MB20250510,2025-04-05 22:35:12,C1481,Hanoi,NightMarket_Box,Instagram,19.32,2.08,2.52,6,1,5,False,19.76,1.28
+MB20250492,2025-04-06 02:23:19,C1743,HaiPhong,Handicraft_Box,Facebook Ads,29.34,2.4,3.32,5,2,4,False,30.26,6.44
+MB20250158,2025-04-07 06:25:14,C1103,BinhDuong,StreetSnacks_Box,Facebook Ads,17.72,1.02,3.21,5,2,5,False,19.91,0.41
+MB20250900,2025-04-07 10:18:54,C1377,HoChiMinh,StreetSnacks_Box,Facebook Ads,16.81,2.55,0.0,4,5,1,False,14.26,1.85
+MB20250273,2025-04-07 17:25:14,C1074,BinhDuong,IndieMusic_Box,Facebook Ads,19.82,1.5,3.54,3,2,4,False,21.86,1.46
+MB20250022,2025-04-07 23:26:24,C1227,CanTho,StreetSnacks_Box,Referral,17.8,0.76,4.86,6,4,3,False,21.9,-0.51
+MB20250890,2025-04-08 11:52:18,C1984,Hanoi,TeaCeremony_Box,Email,22.97,0.1,3.01,3,2,4,False,25.88,4.05
+MB20250488,2025-04-09 00:25:27,C1675,HoChiMinh,IndieMusic_Box,Organic Search,21.25,1.29,3.11,3,3,4,False,23.07,2.12
+MB20250506,2025-04-09 14:46:02,C2490,BinhDuong,ForestForage_Box,Instagram,23.57,2.26,3.05,5,3,4,False,24.36,3.14
+MB20250362,2025-04-09 17:34:58,C2077,BinhDuong,TeaCeremony_Box,Marketplace,24.66,0.62,3.26,4,5,4,False,27.3,4.25
+MB20250328,2025-04-09 18:36:47,C1017,Hanoi,StreetSnacks_Box,Facebook Ads,18.49,2.08,4.25,6,3,4,False,20.66,-0.27
+MB20250650,2025-04-10 04:49:00,C2367,HoChiMinh,NightMarket_Box,Facebook Ads,19.17,2.95,3.56,4,1,5,False,19.78,0.43
+MB20250794,2025-04-11 02:47:38,C1674,DaNang,NightMarket_Box,Facebook Ads,19.28,2.16,4.03,5,5,3,True,1.71,-7.35
+MB20250715,2025-04-11 21:13:48,C1039,HoChiMinh,TeaCeremony_Box,Organic Search,24.1,1.12,4.1,4,2,5,False,27.08,3.43
+MB20250842,2025-04-11 21:33:48,C2056,HaiPhong,TeaCeremony_Box,Facebook Ads,25.03,2.59,0.0,5,3,3,True,2.24,-4.37
+MB20250833,2025-04-12 05:45:39,C1715,Hanoi,Handicraft_Box,Marketplace,27.91,0.36,3.41,3,2,5,False,30.96,6.59
+MB20250430,2025-04-12 10:05:43,C1551,Hanoi,IndieMusic_Box,Referral,22.36,1.56,2.7,4,2,5,False,23.5,2.58
+MB20250236,2025-04-12 13:31:38,C1126,HoChiMinh,StreetSnacks_Box,Email,17.7,1.33,3.41,7,6,3,False,19.78,0.22
+MB20250229,2025-04-12 14:19:01,C2483,HaiPhong,Handicraft_Box,Instagram,28.62,1.96,3.61,5,3,4,False,30.27,6.16
+MB20250097,2025-04-13 11:12:07,C1901,HoChiMinh,TeaCeremony_Box,Organic Search,23.49,1.43,3.87,5,3,4,False,25.93,3.3
+MB20250818,2025-04-14 18:23:48,C2040,Hanoi,IndieMusic_Box,Organic Search,23.55,0.9,2.66,5,3,5,False,25.31,3.06
+MB20250815,2025-04-14 19:56:43,C2347,HoChiMinh,NightMarket_Box,Instagram,20.47,1.28,3.57,5,3,5,True,1.92,-7.56
+MB20250680,2025-04-15 01:04:13,C1505,CanTho,TeaCeremony_Box,Email,25.15,1.29,4.04,5,3,4,False,27.9,3.74
+MB20250643,2025-04-15 02:45:22,C1292,HoChiMinh,ForestForage_Box,Facebook Ads,23.7,2.41,3.43,3,0,4,False,24.72,2.9
+MB20250235,2025-04-16 14:30:19,C1887,Hanoi,NightMarket_Box,Organic Search,19.67,0.7,2.69,3,4,3,False,21.66,1.56
+MB20250157,2025-04-16 14:44:13,C1820,HoChiMinh,NightMarket_Box,Facebook Ads,18.85,2.42,3.84,4,2,5,False,20.27,0.31
+MB20250260,2025-04-16 19:40:25,C1660,DaNang,StreetSnacks_Box,Referral,18.31,1.69,3.61,3,2,4,False,20.23,0.15
+MB20250513,2025-04-17 03:42:35,C2473,BinhDuong,TeaCeremony_Box,Organic Search,22.69,1.02,3.07,4,3,5,False,24.74,3.66
+MB20250237,2025-04-18 05:34:07,C2129,HoChiMinh,ForestForage_Box,Organic Search,25.8,0.7,3.98,4,1,5,False,29.08,3.64
+MB20250266,2025-04-18 21:04:56,C2459,Hanoi,NightMarket_Box,Marketplace,20.07,1.84,2.7,5,4,3,False,20.93,1.39
+MB20250003,2025-04-19 05:22:01,C1027,HoChiMinh,TeaCeremony_Box,Organic Search,26.99,1.66,3.24,4,1,5,False,28.57,4.66
+MB20250514,2025-04-19 09:23:40,C1072,Hanoi,NightMarket_Box,Facebook Ads,20.92,2.9,2.82,4,3,3,False,20.84,1.27
+MB20250316,2025-04-19 14:57:54,C1951,HaiPhong,Handicraft_Box,Instagram,29.56,3.44,3.27,3,1,5,False,29.39,6.18
+MB20250592,2025-04-20 23:35:20,C1363,HoChiMinh,StreetSnacks_Box,Organic Search,18.01,0.0,3.33,4,2,4,False,21.34,0.6
+MB20250822,2025-04-22 14:36:26,C1885,HaiPhong,ForestForage_Box,Organic Search,22.89,0.0,3.02,4,3,3,False,25.91,3.6
+MB20250152,2025-04-22 18:04:40,C1664,Hanoi,TeaCeremony_Box,Email,24.77,1.23,0.0,5,3,5,False,23.54,6.06
+MB20250174,2025-04-22 20:34:13,C2464,Hanoi,ForestForage_Box,Facebook Ads,24.51,1.58,2.72,6,3,5,False,25.65,3.79
+MB20250225,2025-04-22 23:17:43,C1984,HoChiMinh,StreetSnacks_Box,Referral,18.07,1.77,3.94,3,2,4,False,20.24,-0.1
+MB20250522,2025-04-24 00:27:02,C1024,HoChiMinh,StreetSnacks_Box,Facebook Ads,17.6,1.79,3.2800000000000002,5,4,3,False,19.09,0.19
+MB20250783,2025-04-24 03:10:03,C2069,DaNang,NightMarket_Box,Organic Search,18.95,0.51,3.51,5,3,4,False,21.95,0.95
+MB20250041,2025-04-24 04:24:38,C1661,Hanoi,Handicraft_Box,Email,30.15,2.26,2.75,4,2,5,False,30.64,7.11
+MB20250390,2025-04-24 14:24:07,C2108,BinhDuong,Handicraft_Box,Email,26.41,1.44,3.01,3,3,4,True,2.5,-5.31
+MB20250082,2025-04-24 15:51:10,C2141,DaNang,StreetSnacks_Box,Referral,16.6,2.49,3.69,5,4,3,False,17.8,-0.39
+MB20250441,2025-04-26 06:07:04,C1028,HaiPhong,NightMarket_Box,Facebook Ads,21.05,3.0,3.22,5,5,3,True,1.8,-7.08
+MB20250077,2025-04-26 16:27:02,C2458,HoChiMinh,Handicraft_Box,Organic Search,28.79,0.01,4.09,4,2,4,False,32.87,6.62
+MB20250295,2025-04-26 23:36:13,C1661,HoChiMinh,StreetSnacks_Box,Facebook Ads,18.47,2.6,3.13,4,2,4,False,19.0,0.29
+MB20250342,2025-04-27 05:45:41,C2287,CanTho,ForestForage_Box,Facebook Ads,26.19,4.46,5.22,4,2,4,False,26.95,1.95
+MB20250147,2025-04-27 14:37:46,C1421,HaiPhong,NightMarket_Box,Facebook Ads,20.48,3.86,0.0,6,3,4,False,16.62,2.66
+MB20250074,2025-04-28 15:08:14,C1714,BinhDuong,NightMarket_Box,Instagram,20.82,2.73,3.08,4,5,2,True,1.81,-7.01
+MB20250228,2025-04-29 00:20:21,C1682,HaiPhong,ForestForage_Box,Marketplace,25.31,2.16,3.09,5,5,1,True,2.31,-6.79
+MB20250361,2025-04-29 00:26:33,C1327,DaNang,TeaCeremony_Box,Referral,25.09,1.86,4.23,5,5,4,False,27.46,3.43
+MB20250754,2025-04-30 08:32:52,C1570,BinhDuong,IndieMusic_Box,Referral,20.04,1.4,3.08,5,2,4,False,21.72,1.81
+MB20250745,2025-04-30 23:48:50,C1039,Hanoi,StreetSnacks_Box,Instagram,17.91,1.78,2.54,4,4,2,False,18.67,0.71
+MB20250137,2025-05-01 01:14:07,C1573,HoChiMinh,NightMarket_Box,Facebook Ads,21.15,2.17,3.21,4,3,4,False,22.19,1.25
+MB20250728,2025-05-01 17:25:24,C1453,HoChiMinh,IndieMusic_Box,Email,22.5,1.15,3.07,3,2,5,False,24.42,2.5
+MB20250652,2025-05-01 18:39:36,C2163,DaNang,NightMarket_Box,Email,19.72,0.51,3.95,5,8,3,False,23.16,0.86
+MB20250672,2025-05-02 00:01:14,C2389,CanTho,TeaCeremony_Box,Organic Search,26.04,0.8,4.61,6,2,4,False,29.85,3.8
+MB20250142,2025-05-02 01:34:06,C1401,HoChiMinh,Handicraft_Box,Facebook Ads,26.81,3.32,3.03,5,3,5,False,26.52,5.4
+MB20250341,2025-05-03 05:21:56,C1830,CanTho,StreetSnacks_Box,Email,16.45,0.66,4.33,4,5,4,False,20.12,-0.44
+MB20250084,2025-05-03 19:25:11,C1723,HoChiMinh,ForestForage_Box,Facebook Ads,24.71,3.34,3.22,5,2,4,False,24.59,3.05
+MB20250579,2025-05-05 00:38:17,C2182,BinhDuong,IndieMusic_Box,Email,20.66,2.05,3.13,4,7,3,False,21.74,1.77
+MB20250523,2025-05-06 21:57:36,C2062,HaiPhong,Handicraft_Box,Organic Search,27.69,1.76,3.38,3,3,3,True,2.59,-5.62
+MB20250583,2025-05-07 00:40:43,C1187,DaNang,StreetSnacks_Box,Instagram,17.52,1.41,0.0,6,1,5,False,16.11,2.22
+MB20250333,2025-05-07 00:43:14,C2009,HoChiMinh,StreetSnacks_Box,Facebook Ads,18.53,1.94,3.5,3,2,4,False,20.09,0.22
+MB20250589,2025-05-07 04:59:32,C1985,HoChiMinh,StreetSnacks_Box,Referral,17.82,1.02,3.21,4,5,4,False,20.01,0.43
+MB20250104,2025-05-07 23:02:51,C2191,HoChiMinh,TeaCeremony_Box,Instagram,26.56,2.69,3.21,3,5,4,False,27.08,4.23
+MB20250772,2025-05-10 03:01:51,C1425,BinhDuong,TeaCeremony_Box,Marketplace,24.27,0.75,3.9,7,4,3,False,27.42,3.72
+MB20250058,2025-05-11 10:55:31,C1919,CanTho,Handicraft_Box,Marketplace,26.21,2.66,5.5600000000000005,4,2,4,False,29.11,3.9
+MB20250532,2025-05-11 22:40:03,C1274,Hanoi,ForestForage_Box,Referral,24.52,3.8,2.86,4,3,5,False,23.58,3.08
+MB20250194,2025-05-12 15:54:14,C2180,CanTho,Handicraft_Box,Referral,27.64,1.93,4.07,5,2,3,True,2.57,-6.01
+MB20250315,2025-05-13 03:36:26,C1434,HoChiMinh,TeaCeremony_Box,Marketplace,25.76,1.65,3.15,5,4,4,False,27.26,4.34
+MB20250170,2025-05-13 09:18:04,C1922,HoChiMinh,Handicraft_Box,Facebook Ads,27.12,2.44,0.0,5,4,3,True,2.47,-3.47
+MB20250351,2025-05-13 13:05:00,C1054,BinhDuong,StreetSnacks_Box,Marketplace,18.97,1.02,3.01,4,2,5,False,20.96,0.78
+MB20250211,2025-05-13 23:08:45,C1871,CanTho,StreetSnacks_Box,Referral,18.59,1.69,4.52,3,4,3,False,21.42,-0.33
+MB20250607,2025-05-14 09:11:21,C1310,HoChiMinh,IndieMusic_Box,Facebook Ads,21.63,3.02,4.0,7,4,3,False,22.61,1.25
+MB20250608,2025-05-14 14:10:51,C1738,HaiPhong,ForestForage_Box,Facebook Ads,22.79,3.94,3.08,5,4,2,True,1.88,-6.05
+MB20250746,2025-05-15 00:59:42,C2312,HaiPhong,ForestForage_Box,Facebook Ads,24.5,2.22,3.29,5,5,2,False,25.57,3.27
+MB20250521,2025-05-16 08:55:13,C1041,HoChiMinh,ForestForage_Box,Instagram,23.08,1.72,4.12,5,3,4,False,25.48,2.51
+MB20250881,2025-05-16 09:58:49,C2186,HoChiMinh,StreetSnacks_Box,Facebook Ads,19.71,1.49,3.43,6,4,2,False,21.65,0.58
+MB20250555,2025-05-16 13:01:49,C2039,HoChiMinh,StreetSnacks_Box,Organic Search,17.74,0.52,3.42,5,4,3,False,20.64,0.39
+MB20250099,2025-05-18 16:34:42,C1009,HoChiMinh,ForestForage_Box,Facebook Ads,24.15,3.08,3.32,6,3,4,False,24.39,2.91
+MB20250871,2025-05-18 17:15:15,C1020,BinhDuong,StreetSnacks_Box,Organic Search,18.03,1.23,3.22,6,1,4,False,20.02,0.43
+MB20250445,2025-05-20 14:08:57,C1074,Hanoi,StreetSnacks_Box,Instagram,20.3,2.22,3.58,6,5,4,False,21.66,0.47
+MB20250659,2025-05-20 15:32:11,C2463,HoChiMinh,StreetSnacks_Box,Instagram,16.94,1.7,0.0,5,6,2,True,1.52,-4.81
+MB20250645,2025-05-21 01:14:37,C1704,Hanoi,NightMarket_Box,Email,17.79,1.66,2.64,4,3,4,False,18.77,0.97
+MB20250599,2025-05-22 04:50:01,C1721,Hanoi,NightMarket_Box,Referral,22.1,1.63,2.85,4,5,4,False,23.32,1.79
+MB20250835,2025-05-22 11:09:55,C2250,BinhDuong,TeaCeremony_Box,Facebook Ads,23.29,1.94,3.14,4,0,4,True,2.13,-6.09
+MB20250688,2025-05-22 14:35:54,C1418,HoChiMinh,StreetSnacks_Box,Email,17.94,0.0,3.58,5,2,5,False,21.52,0.44
+MB20250309,2025-05-22 18:50:39,C2383,HoChiMinh,ForestForage_Box,Facebook Ads,24.58,2.36,3.03,3,2,4,False,25.25,3.4
+MB20250038,2025-05-22 22:33:33,C2400,Hanoi,TeaCeremony_Box,Facebook Ads,25.14,1.74,2.67,4,1,4,False,26.07,4.42
+MB20250789,2025-05-23 03:35:11,C1865,Hanoi,Handicraft_Box,Facebook Ads,29.68,3.83,2.53,5,3,4,False,28.38,6.53
+MB20250088,2025-05-23 05:37:48,C1139,Hanoi,StreetSnacks_Box,Facebook Ads,17.56,1.74,2.74,3,1,4,False,18.56,0.52
+MB20250712,2025-05-23 23:27:08,C1169,Hanoi,Handicraft_Box,Referral,28.28,1.9,2.82,4,1,4,False,29.2,6.54
+MB20250657,2025-05-24 18:09:01,C1709,Hanoi,StreetSnacks_Box,Email,19.03,0.92,3.43,4,1,5,True,1.81,-7.59
+MB20250594,2025-05-25 01:58:12,C1496,HoChiMinh,StreetSnacks_Box,Email,17.34,0.72,3.43,5,5,2,False,20.05,0.26
+MB20250303,2025-05-25 02:06:24,C2384,DaNang,IndieMusic_Box,Facebook Ads,22.84,2.65,3.85,6,3,3,False,24.04,1.74
+MB20250862,2025-05-26 12:10:02,C1973,Hanoi,StreetSnacks_Box,Organic Search,18.56,0.22,2.95,5,4,4,False,21.29,0.9
+MB20250112,2025-05-27 04:53:41,C2118,BinhDuong,StreetSnacks_Box,Organic Search,17.18,0.78,3.24,6,4,1,False,19.64,0.34
+MB20250767,2025-05-27 16:49:48,C1556,HoChiMinh,StreetSnacks_Box,Instagram,17.98,2.82,3.07,4,3,4,False,18.23,0.19
+MB20250668,2025-05-28 20:33:48,C1771,BinhDuong,ForestForage_Box,Facebook Ads,24.52,2.98,0.0,6,2,4,False,21.54,5.03
+MB20250025,2025-05-28 22:13:41,C1033,Hanoi,Handicraft_Box,Marketplace,28.35,3.08,4.0600000000000005,5,8,4,False,29.33,5.4
+MB20250195,2025-05-29 15:06:42,C2284,HoChiMinh,StreetSnacks_Box,Organic Search,19.23,0.09,3.12,5,2,3,False,22.26,0.96
+MB20250479,2025-05-29 18:48:04,C1818,BinhDuong,NightMarket_Box,Referral,20.22,1.67,3.88,4,1,4,False,22.43,0.75
+MB20250030,2025-05-29 19:58:18,C1424,Hanoi,TeaCeremony_Box,Organic Search,24.39,1.13,2.51,6,2,4,False,25.77,4.47
+MB20250666,2025-05-29 21:10:04,C2176,HoChiMinh,TeaCeremony_Box,Email,24.22,2.18,3.39,3,2,4,False,25.43,3.58
+MB20250654,2025-05-30 13:34:58,C1060,HaiPhong,NightMarket_Box,Marketplace,18.83,1.29,3.12,4,2,3,False,20.66,0.99
+MB20250125,2025-05-31 12:27:06,C1872,HoChiMinh,ForestForage_Box,Instagram,24.16,2.52,3.12,4,3,5,False,24.76,3.19
+MB20250165,2025-05-31 14:19:36,C2471,Hanoi,TeaCeremony_Box,Organic Search,25.33,0.18,3.18,4,2,5,False,28.33,4.63
+MB20250287,2025-06-01 04:30:26,C1024,Hanoi,StreetSnacks_Box,Referral,17.85,2.27,2.51,4,2,3,False,18.09,0.61
+MB20250685,2025-06-01 10:12:18,C1688,DaNang,Handicraft_Box,Instagram,28.09,1.74,4.48,4,3,4,False,30.83,5.53
+MB20250018,2025-06-02 00:51:49,C1232,HoChiMinh,IndieMusic_Box,Referral,22.0,1.27,3.07,6,7,2,False,23.8,2.34
+MB20250662,2025-06-02 12:48:55,C2367,HoChiMinh,IndieMusic_Box,Marketplace,20.51,0.55,3.04,5,2,3,False,23.0,2.17
+MB20250032,2025-06-03 02:57:02,C1691,DaNang,IndieMusic_Box,Email,21.32,2.6,4.23,7,6,4,False,22.95,1.14
+MB20250534,2025-06-03 04:22:12,C1816,HoChiMinh,StreetSnacks_Box,Email,18.81,0.74,3.16,4,3,5,False,21.23,0.71
+MB20250350,2025-06-04 06:57:36,C1086,Hanoi,NightMarket_Box,Instagram,20.71,2.79,2.55,3,2,5,False,20.47,1.41
+MB20250846,2025-06-05 20:09:56,C1458,HoChiMinh,TeaCeremony_Box,Instagram,27.18,2.26,3.4,6,6,3,True,2.49,-6.77
+MB20250192,2025-06-07 09:56:03,C1947,BinhDuong,IndieMusic_Box,Organic Search,20.27,0.35,3.15,5,4,3,False,23.07,2.09
+MB20250872,2025-06-07 14:41:04,C1302,HaiPhong,Handicraft_Box,Facebook Ads,26.54,2.4,3.07,3,1,4,False,27.21,5.61
+MB20250389,2025-06-08 05:46:40,C1150,Hanoi,ForestForage_Box,Email,24.78,1.32,2.92,4,2,4,False,26.38,3.82
+MB20250209,2025-06-08 20:35:12,C1010,CanTho,TeaCeremony_Box,Marketplace,25.92,1.68,4.43,4,3,4,False,28.67,3.61
+MB20250617,2025-06-09 06:58:57,C2062,BinhDuong,TeaCeremony_Box,Facebook Ads,23.86,2.63,4.01,3,1,5,False,25.24,2.96
+MB20250563,2025-06-09 23:27:36,C1628,HaiPhong,NightMarket_Box,Facebook Ads,21.24,3.24,3.39,3,1,4,False,21.39,0.93
+MB20250422,2025-06-10 12:53:02,C1058,HoChiMinh,NightMarket_Box,Facebook Ads,21.01,2.93,4.88,4,1,4,False,22.96,0.05
+MB20250885,2025-06-11 18:13:43,C2294,DaNang,TeaCeremony_Box,Facebook Ads,24.73,1.29,4.4,5,3,4,False,27.84,3.39
+MB20250124,2025-06-12 07:12:38,C2372,BinhDuong,ForestForage_Box,Facebook Ads,23.82,2.85,4.6899999999999995,6,6,3,False,25.66,2.06
+MB20250683,2025-06-12 12:31:49,C2070,DaNang,IndieMusic_Box,Organic Search,23.09,1.56,3.85,4,4,3,True,2.15,-7.62
+MB20250646,2025-06-12 16:22:17,C1948,DaNang,StreetSnacks_Box,Facebook Ads,18.99,2.81,4.07,3,1,4,False,20.25,-0.2
+MB20250648,2025-06-13 09:50:19,C1398,DaNang,StreetSnacks_Box,Organic Search,18.01,0.59,3.9699999999999998,6,4,3,False,21.39,0.1
+MB20250223,2025-06-14 13:47:42,C1957,HaiPhong,NightMarket_Box,Marketplace,21.35,1.22,3.05,5,4,4,False,23.18,1.6
+MB20250467,2025-06-15 04:39:12,C1820,BinhDuong,NightMarket_Box,Referral,17.97,2.25,3.32,5,2,4,False,19.04,0.47
+MB20250182,2025-06-15 18:12:59,C1195,HoChiMinh,TeaCeremony_Box,Email,26.61,0.0,3.33,5,4,4,False,29.94,4.98
+MB20250748,2025-06-16 06:32:15,C1215,BinhDuong,NightMarket_Box,Organic Search,19.18,0.0,0.0,3,3,5,True,1.92,-5.41
+MB20250332,2025-06-16 10:57:07,C2198,HoChiMinh,Handicraft_Box,Facebook Ads,26.99,2.84,3.17,3,0,5,False,27.32,5.55
+MB20250068,2025-06-16 15:16:41,C1503,DaNang,Handicraft_Box,Instagram,28.68,2.68,5.49,4,2,4,False,31.49,4.81
+MB20250375,2025-06-17 00:43:12,C2143,BinhDuong,TeaCeremony_Box,Email,25.79,1.76,3.71,4,3,4,False,27.74,3.98
+MB20250306,2025-06-17 04:16:13,C1341,HoChiMinh,Handicraft_Box,Facebook Ads,29.36,2.66,0.0,4,4,4,False,26.7,8.34
+MB20250437,2025-06-17 09:52:52,C1493,BinhDuong,TeaCeremony_Box,Email,25.93,0.83,3.03,5,5,3,False,28.13,4.71
+MB20250238,2025-06-17 11:56:12,C2008,HoChiMinh,IndieMusic_Box,Referral,21.48,1.18,3.55,6,4,1,False,23.85,1.95
+MB20250013,2025-06-18 01:34:44,C1144,HaiPhong,TeaCeremony_Box,Facebook Ads,28.01,1.59,3.19,4,1,4,False,29.61,5.02
+MB20250883,2025-06-18 04:02:30,C1792,Hanoi,IndieMusic_Box,Email,23.25,0.65,3.26,4,3,4,False,25.86,2.69
+MB20250252,2025-06-20 11:28:39,C1419,DaNang,NightMarket_Box,Instagram,20.03,1.32,3.59,3,1,4,False,22.3,0.97
+MB20250658,2025-06-21 02:44:08,C1806,BinhDuong,ForestForage_Box,Facebook Ads,21.92,2.02,3.31,7,4,1,False,23.21,2.58
+MB20250698,2025-06-21 07:54:33,C1892,HoChiMinh,IndieMusic_Box,Marketplace,22.43,1.42,3.83,5,2,4,False,24.84,1.95
+MB20250587,2025-06-21 08:41:56,C2194,CanTho,IndieMusic_Box,Instagram,19.39,1.62,4.09,4,1,4,False,21.86,0.99
+MB20250318,2025-06-21 22:42:53,C2341,CanTho,ForestForage_Box,Organic Search,24.27,0.0,0.0,4,1,4,False,24.27,5.8
+MB20250845,2025-06-22 03:27:14,C1946,DaNang,IndieMusic_Box,Facebook Ads,20.29,1.87,3.71,3,4,3,False,22.13,1.37
+MB20250433,2025-06-24 13:57:13,C2382,BinhDuong,Handicraft_Box,Organic Search,29.45,0.83,3.4699999999999998,5,3,4,False,32.09,6.94
+MB20250110,2025-06-24 19:33:56,C1910,HoChiMinh,NightMarket_Box,Referral,20.51,0.78,3.4699999999999998,3,5,3,False,23.2,1.26
+MB20250830,2025-06-24 23:18:34,C1703,BinhDuong,ForestForage_Box,Facebook Ads,23.64,3.42,3.86,5,1,5,False,24.08,2.34
+MB20250436,2025-06-27 11:15:48,C2258,Hanoi,IndieMusic_Box,Referral,23.19,1.81,2.63,4,3,4,False,24.01,2.77
+MB20250527,2025-06-28 02:41:13,C1171,HoChiMinh,TeaCeremony_Box,Instagram,26.5,3.68,4.12,5,2,3,False,26.94,3.38
+MB20250629,2025-06-28 14:30:22,C1376,DaNang,IndieMusic_Box,Referral,21.45,1.81,3.66,5,3,3,False,23.3,1.71
+MB20250183,2025-06-28 16:49:27,C1597,DaNang,TeaCeremony_Box,Organic Search,24.79,0.47,3.62,5,2,4,False,27.94,4.13
+MB20250734,2025-06-30 18:10:56,C1592,HoChiMinh,IndieMusic_Box,Email,22.84,2.11,3.83,5,2,5,False,24.56,1.88
+MB20250348,2025-06-30 18:52:14,C1161,HoChiMinh,TeaCeremony_Box,Instagram,23.35,2.6,3.41,4,5,2,False,24.16,3.17
+MB20250271,2025-06-30 19:33:56,C1243,BinhDuong,IndieMusic_Box,Facebook Ads,22.7,2.44,3.04,4,3,4,False,23.3,2.24
+MB20250130,2025-06-30 20:50:49,C1724,HoChiMinh,TeaCeremony_Box,Email,25.82,1.64,3.38,4,3,5,False,27.56,4.22
+MB20250310,2025-06-30 22:30:31,C1560,HaiPhong,IndieMusic_Box,Facebook Ads,21.23,2.67,3.9,5,2,5,True,1.86,-7.05
+MB20250262,2025-07-01 03:52:38,C1968,HaiPhong,Handicraft_Box,Facebook Ads,29.31,2.8,3.49,4,3,3,False,30.0,6.19
+MB20250429,2025-07-02 00:45:06,C1520,HoChiMinh,NightMarket_Box,Facebook Ads,19.08,2.35,3.12,4,2,5,False,19.85,0.81
+MB20250653,2025-07-02 23:35:02,C1186,Hanoi,Handicraft_Box,Facebook Ads,29.92,4.5,3.17,7,5,4,False,28.59,6.0
+MB20250795,2025-07-03 02:34:26,C2007,Hanoi,TeaCeremony_Box,Organic Search,26.06,1.18,4.52,5,5,2,False,29.4,3.75
+MB20250393,2025-07-04 15:33:42,C1914,BinhDuong,ForestForage_Box,Instagram,25.4,2.72,3.85,6,1,4,False,26.53,3.04
+MB20250769,2025-07-05 18:34:37,C1760,BinhDuong,IndieMusic_Box,Organic Search,21.68,1.1,3.24,6,4,4,False,23.82,2.2
+MB20250896,2025-07-06 17:55:05,C1386,HoChiMinh,Handicraft_Box,Marketplace,29.44,3.03,3.62,4,2,3,False,30.03,6.07
+MB20250358,2025-07-07 10:29:44,C1312,Hanoi,IndieMusic_Box,Organic Search,21.98,0.73,2.93,5,4,2,False,24.18,2.55
+MB20250704,2025-07-08 14:38:27,C1951,DaNang,NightMarket_Box,Marketplace,19.21,1.52,3.63,7,6,1,True,1.77,-7.25
+MB20250020,2025-07-08 14:46:23,C2169,DaNang,StreetSnacks_Box,Organic Search,17.54,0.0,4.7,5,3,5,False,22.24,-0.31
+MB20250882,2025-07-08 21:16:11,C2008,Hanoi,NightMarket_Box,Facebook Ads,19.39,3.3,2.98,3,1,5,False,19.07,0.75
+MB20250547,2025-07-09 02:26:07,C2223,Hanoi,TeaCeremony_Box,Email,24.78,0.52,2.86,6,5,1,False,27.12,4.56
+MB20250678,2025-07-09 09:13:18,C1936,DaNang,Handicraft_Box,Facebook Ads,25.94,2.85,4.3100000000000005,4,2,3,False,27.4,4.49
+MB20250029,2025-07-10 01:34:40,C1594,BinhDuong,StreetSnacks_Box,Referral,19.1,1.95,3.96,5,5,3,False,21.11,0.05
+MB20250834,2025-07-11 08:31:35,C1762,HoChiMinh,StreetSnacks_Box,Email,18.2,1.7,4.05,5,5,1,True,1.65,-7.56
+MB20250717,2025-07-12 22:53:48,C2418,DaNang,IndieMusic_Box,Referral,23.47,1.57,4.0,5,1,4,False,25.9,2.07
+MB20250475,2025-07-12 23:46:28,C1633,Hanoi,StreetSnacks_Box,Organic Search,19.28,0.3,2.9,6,3,3,False,21.88,1.06
+MB20250595,2025-07-13 08:30:33,C2372,DaNang,NightMarket_Box,Referral,21.01,1.75,3.71,6,7,1,False,22.97,1.01
+MB20250144,2025-07-13 11:55:15,C2318,Hanoi,ForestForage_Box,Organic Search,23.92,0.57,2.81,5,2,4,False,26.16,3.85
+MB20250372,2025-07-13 15:01:45,C2111,HoChiMinh,IndieMusic_Box,Referral,22.0,2.25,3.56,5,2,5,False,23.31,1.8
+MB20250027,2025-07-14 14:00:11,C2392,Hanoi,Handicraft_Box,Facebook Ads,26.86,2.23,3.48,4,2,5,False,28.11,5.53
+MB20250300,2025-07-15 04:51:08,C1966,Hanoi,IndieMusic_Box,Organic Search,22.67,1.06,3.41,5,5,4,False,25.02,2.35
+MB20250234,2025-07-15 16:52:24,C2156,DaNang,NightMarket_Box,Facebook Ads,21.26,3.32,3.52,4,1,5,False,21.46,0.84
+MB20250483,2025-07-15 18:11:16,C1793,CanTho,Handicraft_Box,Organic Search,27.75,0.94,4.36,3,3,5,False,31.17,5.76
+MB20250664,2025-07-15 22:49:41,C2085,BinhDuong,ForestForage_Box,Referral,24.41,2.48,3.21,4,3,4,False,25.14,3.21
+MB20250352,2025-07-15 23:03:48,C2499,Hanoi,NightMarket_Box,Facebook Ads,20.33,2.99,4.16,4,2,4,False,21.5,0.31
+MB20250408,2025-07-16 02:26:13,C1804,DaNang,Handicraft_Box,Email,31.87,1.09,3.7,4,2,4,False,34.48,7.55
+MB20250117,2025-07-17 01:22:21,C2482,Hanoi,StreetSnacks_Box,Organic Search,18.38,0.0,3.71,4,1,4,False,22.09,0.45
+MB20250809,2025-07-18 03:43:12,C1988,HoChiMinh,IndieMusic_Box,Instagram,21.05,2.24,0.0,3,1,4,False,18.81,3.7
+MB20250320,2025-07-18 04:53:57,C1669,CanTho,NightMarket_Box,Facebook Ads,18.17,2.3,4.42,4,3,4,False,20.29,-0.16
+MB20250831,2025-07-19 10:23:11,C1686,HaiPhong,TeaCeremony_Box,Instagram,25.03,2.64,3.14,4,4,1,False,25.53,3.84
+MB20250337,2025-07-19 19:51:07,C2136,Hanoi,NightMarket_Box,Organic Search,20.9,0.0,2.67,4,4,3,False,23.57,2.0
+MB20250669,2025-07-20 08:49:50,C2333,DaNang,IndieMusic_Box,Organic Search,22.68,0.24,3.64,4,1,4,False,26.08,2.43
+MB20250258,2025-07-20 22:39:26,C1370,DaNang,ForestForage_Box,Facebook Ads,23.91,2.31,4.22,4,4,2,False,25.82,2.52
+MB20250742,2025-07-21 05:29:48,C1697,HaiPhong,Handicraft_Box,Facebook Ads,27.02,3.54,3.38,4,3,4,False,26.86,5.19
+MB20250115,2025-07-22 00:01:40,C1333,CanTho,StreetSnacks_Box,Instagram,18.13,0.95,4.18,3,1,5,False,21.36,-0.07
+MB20250891,2025-07-22 06:24:06,C2332,BinhDuong,IndieMusic_Box,Organic Search,22.32,0.97,3.19,4,3,5,False,24.54,2.43
+MB20250098,2025-07-23 21:16:18,C1689,HoChiMinh,NightMarket_Box,Email,19.76,1.29,3.11,5,3,4,False,21.58,1.19
+MB20250155,2025-07-24 00:35:31,C2006,HaiPhong,NightMarket_Box,Email,19.97,0.89,3.42,5,3,4,False,22.5,1.15
+MB20250615,2025-07-24 04:14:33,C2297,DaNang,Handicraft_Box,Organic Search,28.15,1.17,3.81,5,3,3,False,30.79,6.15
+MB20250011,2025-07-24 04:48:02,C1811,DaNang,NightMarket_Box,Referral,19.4,1.6,3.68,3,1,5,False,21.48,0.71
+MB20250220,2025-07-24 23:52:23,C1395,BinhDuong,TeaCeremony_Box,Organic Search,24.13,0.05,3.96,4,0,4,False,28.04,3.84
+MB20250214,2025-07-25 04:17:29,C1711,Hanoi,NightMarket_Box,Marketplace,17.34,0.95,2.56,5,3,4,False,18.95,1.07
+MB20250786,2025-07-25 04:21:49,C1016,DaNang,StreetSnacks_Box,Marketplace,17.45,1.27,4.41,3,1,5,True,1.62,-7.69
+MB20250651,2025-07-25 12:52:14,C1963,HaiPhong,NightMarket_Box,Email,19.0,0.45,3.03,5,5,2,False,21.58,1.26
+MB20250590,2025-07-27 11:01:42,C1182,BinhDuong,ForestForage_Box,Instagram,24.23,2.7,3.2800000000000002,5,2,4,False,24.81,3.06
+MB20250611,2025-07-28 18:54:29,C1413,HaiPhong,ForestForage_Box,Facebook Ads,22.66,2.37,3.44,6,5,2,False,23.73,2.62
+MB20250059,2025-07-29 01:15:29,C2246,HaiPhong,TeaCeremony_Box,Organic Search,24.86,0.5,4.54,4,2,4,False,28.9,3.59
+MB20250075,2025-07-29 08:54:31,C2415,Hanoi,ForestForage_Box,Email,25.04,1.5,3.8899999999999997,5,4,4,False,27.43,3.26
+MB20250085,2025-07-29 16:53:00,C1224,BinhDuong,IndieMusic_Box,Email,20.79,1.09,3.08,5,5,4,False,22.78,2.07
+MB20250719,2025-07-30 10:37:38,C2249,HoChiMinh,NightMarket_Box,Referral,19.89,1.13,3.03,5,3,3,False,21.79,1.31
+MB20250525,2025-07-30 19:39:08,C2252,BinhDuong,IndieMusic_Box,Organic Search,21.17,0.52,3.25,5,2,3,False,23.9,2.21
+MB20250897,2025-07-30 19:42:29,C1348,HaiPhong,TeaCeremony_Box,Organic Search,23.67,0.66,3.1,4,1,5,False,26.11,4.04
+MB20250045,2025-07-31 19:22:33,C2373,CanTho,ForestForage_Box,Facebook Ads,24.61,3.78,0.0,4,2,5,False,20.83,4.83
+MB20250102,2025-08-02 13:45:29,C1897,BinhDuong,TeaCeremony_Box,Marketplace,25.89,1.97,3.06,4,2,4,False,26.98,4.34
+MB20250428,2025-08-02 19:03:57,C1525,Hanoi,NightMarket_Box,Email,19.6,0.62,3.98,5,3,4,False,22.96,0.79
+MB20250180,2025-08-04 11:29:54,C1288,CanTho,NightMarket_Box,Facebook Ads,18.21,2.39,4.17,5,4,2,True,1.58,-7.14
+MB20250349,2025-08-04 16:59:14,C2403,Hanoi,Handicraft_Box,Facebook Ads,26.87,3.36,2.86,5,2,4,False,26.37,5.51
+MB20250686,2025-08-06 14:22:07,C2122,CanTho,StreetSnacks_Box,Instagram,17.68,1.68,4.93,4,6,3,False,20.93,-0.76
+MB20250159,2025-08-08 04:43:37,C2062,HaiPhong,TeaCeremony_Box,Organic Search,25.2,0.69,3.2800000000000002,3,1,5,False,27.79,4.38
+MB20250788,2025-08-08 07:55:38,C2246,Hanoi,IndieMusic_Box,Marketplace,22.37,0.0,4.36,4,2,5,False,26.73,1.97
+MB20250697,2025-08-08 14:34:01,C2143,DaNang,StreetSnacks_Box,Instagram,19.13,1.9,3.68,4,1,5,False,20.91,0.24
+MB20250851,2025-08-08 19:29:24,C1515,HoChiMinh,Handicraft_Box,Organic Search,26.61,0.0,3.1,5,1,4,False,29.71,6.45
+MB20250699,2025-08-12 03:40:43,C2112,Hanoi,StreetSnacks_Box,Marketplace,19.4,1.39,2.67,3,3,3,False,20.68,1.0
+MB20250707,2025-08-12 23:55:33,C1987,BinhDuong,StreetSnacks_Box,Referral,18.47,1.53,4.23,4,2,5,False,21.17,-0.15
+MB20250140,2025-08-13 06:40:38,C2065,BinhDuong,ForestForage_Box,Facebook Ads,23.24,2.5,3.45,4,3,4,False,24.19,2.74
+MB20250597,2025-08-14 02:12:54,C1920,HoChiMinh,NightMarket_Box,Email,20.55,0.91,3.14,5,5,4,False,22.78,1.44
+MB20250530,2025-08-14 15:04:18,C1865,HoChiMinh,IndieMusic_Box,Facebook Ads,21.09,2.66,4.3100000000000005,3,3,4,False,22.74,1.02
+MB20250185,2025-08-15 01:05:57,C1864,CanTho,TeaCeremony_Box,Marketplace,24.53,1.04,4.63,4,3,4,False,28.12,3.27
+MB20250729,2025-08-16 23:40:38,C1036,HoChiMinh,NightMarket_Box,Organic Search,19.53,1.19,4.3100000000000005,4,1,5,False,22.65,0.44
+MB20250175,2025-08-17 06:01:43,C2120,Hanoi,NightMarket_Box,Referral,18.44,1.41,3.0,5,2,4,False,20.03,0.95
+MB20250693,2025-08-17 18:19:07,C1215,HoChiMinh,IndieMusic_Box,Facebook Ads,21.96,2.37,3.26,4,3,3,False,22.85,1.94
+MB20250468,2025-08-17 21:48:45,C1454,Hanoi,ForestForage_Box,Facebook Ads,24.97,3.28,2.74,5,2,4,False,24.43,3.43
+MB20250343,2025-08-19 01:26:58,C1924,BinhDuong,TeaCeremony_Box,Instagram,26.15,2.4,3.4699999999999998,4,1,5,False,27.22,4.04
+MB20250119,2025-08-19 03:03:28,C1587,BinhDuong,Handicraft_Box,Organic Search,25.56,0.57,3.33,7,3,5,False,28.32,5.75
+MB20250552,2025-08-19 06:32:06,C1046,BinhDuong,StreetSnacks_Box,Facebook Ads,17.47,1.34,4.7,5,2,5,False,20.83,-0.59
+MB20250464,2025-08-19 08:33:25,C1167,HaiPhong,Handicraft_Box,Referral,31.03,2.71,3.8,4,1,5,False,32.12,6.63
+MB20250052,2025-08-19 23:10:52,C1898,Hanoi,TeaCeremony_Box,Instagram,25.67,1.7,2.9,3,2,5,False,26.87,4.45
+MB20250403,2025-08-20 07:02:45,C1706,HoChiMinh,IndieMusic_Box,Instagram,20.57,1.11,4.42,5,4,3,False,23.88,1.21
+MB20250268,2025-08-21 07:42:40,C1116,CanTho,NightMarket_Box,Referral,19.73,3.11,4.11,5,1,5,False,20.73,0.19
+MB20250572,2025-08-21 17:48:59,C1371,Hanoi,Handicraft_Box,Referral,30.71,0.65,2.88,4,0,5,False,32.94,7.79
+MB20250724,2025-08-22 12:42:31,C1327,HoChiMinh,Handicraft_Box,Organic Search,28.28,0.65,3.35,4,2,4,False,30.98,6.66
+MB20250111,2025-08-22 15:55:14,C2442,DaNang,TeaCeremony_Box,Facebook Ads,25.22,2.92,3.64,4,9,3,False,25.94,3.51
+MB20250511,2025-08-22 20:12:23,C1200,DaNang,ForestForage_Box,Organic Search,25.2,1.66,3.51,5,3,5,False,27.05,3.48
+MB20250502,2025-08-23 04:52:50,C2335,DaNang,Handicraft_Box,Instagram,30.09,3.77,3.81,4,3,5,False,30.13,5.92
+MB20250496,2025-08-24 03:52:16,C1054,HoChiMinh,NightMarket_Box,Facebook Ads,19.22,3.23,4.41,4,4,3,False,20.4,-0.13
+MB20250484,2025-08-24 12:36:03,C1028,DaNang,NightMarket_Box,Organic Search,19.51,0.84,3.67,4,3,4,False,22.34,0.91
+MB20250033,2025-08-24 13:49:15,C2305,CanTho,IndieMusic_Box,Instagram,22.36,3.7,5.37,3,1,5,False,24.03,0.44
+MB20250782,2025-08-24 22:52:33,C2247,Hanoi,NightMarket_Box,Facebook Ads,20.01,2.76,3.83,4,1,4,False,21.08,0.5
+MB20250275,2025-08-25 01:55:20,C2233,Hanoi,StreetSnacks_Box,Facebook Ads,18.61,1.8,2.66,4,4,4,False,19.47,0.76
+MB20250299,2025-08-26 01:00:18,C2072,DaNang,StreetSnacks_Box,Instagram,17.72,2.23,3.56,6,3,4,False,19.05,-0.04
+MB20250792,2025-08-26 13:25:40,C1855,BinhDuong,TeaCeremony_Box,Facebook Ads,24.47,2.86,3.52,3,2,5,False,25.13,3.37
+MB20250578,2025-08-26 17:24:34,C2296,Hanoi,TeaCeremony_Box,Email,25.29,2.04,2.96,4,3,4,True,2.33,-6.26
+MB20250582,2025-08-27 02:31:16,C1619,BinhDuong,ForestForage_Box,Email,23.34,0.66,3.36,4,4,3,False,26.04,3.33
+MB20250690,2025-08-29 06:15:43,C1849,HoChiMinh,StreetSnacks_Box,Instagram,19.91,1.37,3.03,4,3,5,False,21.57,0.89
+MB20250452,2025-08-29 08:46:16,C1933,BinhDuong,StreetSnacks_Box,Marketplace,16.86,1.89,3.35,5,6,3,False,18.32,-0.02

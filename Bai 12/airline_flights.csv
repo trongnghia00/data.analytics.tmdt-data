@@ -1,0 +1,41 @@
+FlightID,Origin,Destination,Airline,BasePrice
+FLT0001,Hanoi,Ho Chi Minh City,Vietnam Airlines,103
+FLT0002,Hanoi,Ho Chi Minh City,VietJet,154
+FLT0003,Hanoi,Ho Chi Minh City,VietJet,195
+FLT0004,Hanoi,Ho Chi Minh City,AirAsia,233
+FLT0005,Hanoi,Ho Chi Minh City,Vietnam Airlines,156
+FLT0006,Da Nang,Hanoi,AirAsia,51
+FLT0007,Da Nang,Hanoi,Bamboo Airways,242
+FLT0008,Da Nang,Hanoi,AirAsia,268
+FLT0009,Da Nang,Hanoi,Bamboo Airways,72
+FLT0010,Da Nang,Hanoi,Vietnam Airlines,225
+FLT0011,Ho Chi Minh City,Singapore,Bamboo Airways,204
+FLT0012,Ho Chi Minh City,Singapore,Bamboo Airways,294
+FLT0013,Ho Chi Minh City,Singapore,VietJet,237
+FLT0014,Ho Chi Minh City,Singapore,VietJet,255
+FLT0015,Ho Chi Minh City,Singapore,Bamboo Airways,100
+FLT0016,Hanoi,Bangkok,Vietnam Airlines,268
+FLT0017,Hanoi,Bangkok,Bamboo Airways,279
+FLT0018,Hanoi,Bangkok,AirAsia,242
+FLT0019,Hanoi,Bangkok,Bamboo Airways,85
+FLT0020,Hanoi,Bangkok,Vietnam Airlines,72
+FLT0021,Da Nang,Seoul,VietJet,193
+FLT0022,Da Nang,Seoul,VietJet,111
+FLT0023,Da Nang,Seoul,Vietnam Airlines,110
+FLT0024,Da Nang,Seoul,Bamboo Airways,100
+FLT0025,Da Nang,Seoul,Vietnam Airlines,292
+FLT0026,Ho Chi Minh City,Tokyo,AirAsia,293
+FLT0027,Ho Chi Minh City,Tokyo,Vietnam Airlines,135
+FLT0028,Ho Chi Minh City,Tokyo,AirAsia,153
+FLT0029,Ho Chi Minh City,Tokyo,VietJet,63
+FLT0030,Ho Chi Minh City,Tokyo,AirAsia,163
+FLT0031,Hanoi,Phuket,Bamboo Airways,218
+FLT0032,Hanoi,Phuket,AirAsia,102
+FLT0033,Hanoi,Phuket,AirAsia,96
+FLT0034,Hanoi,Phuket,Bamboo Airways,261
+FLT0035,Hanoi,Phuket,AirAsia,129
+FLT0036,Hanoi,Kuala Lumpur,Vietnam Airlines,162
+FLT0037,Hanoi,Kuala Lumpur,Bamboo Airways,129
+FLT0038,Hanoi,Kuala Lumpur,Vietnam Airlines,152
+FLT0039,Hanoi,Kuala Lumpur,Bamboo Airways,245
+FLT0040,Hanoi,Kuala Lumpur,Vietnam Airlines,221

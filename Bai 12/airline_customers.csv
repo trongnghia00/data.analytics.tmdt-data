@@ -1,0 +1,201 @@
+CustomerID,CustomerName,Region,Segment,JoinDate
+CUST0001,Customer_1,North,New Customer,2023-06-13
+CUST0002,Customer_2,North,Business,2023-07-09
+CUST0003,Customer_3,South,New Customer,2023-04-03
+CUST0004,Customer_4,South,Leisure,2022-09-28
+CUST0005,Customer_5,North,New Customer,2022-10-12
+CUST0006,Customer_6,South,Frequent Flyer,2023-05-30
+CUST0007,Customer_7,West,Business,2022-10-31
+CUST0008,Customer_8,West,Leisure,2021-10-11
+CUST0009,Customer_9,South,Leisure,2021-09-04
+CUST0010,Customer_10,West,New Customer,2021-12-28
+CUST0011,Customer_11,North,Frequent Flyer,2022-04-04
+CUST0012,Customer_12,South,New Customer,2021-12-14
+CUST0013,Customer_13,South,Business,2023-04-08
+CUST0014,Customer_14,North,Business,2022-03-02
+CUST0015,Customer_15,North,Frequent Flyer,2023-01-12
+CUST0016,Customer_16,North,Leisure,2021-06-24
+CUST0017,Customer_17,South,Frequent Flyer,2023-08-25
+CUST0018,Customer_18,East,Frequent Flyer,2021-06-19
+CUST0019,Customer_19,West,Leisure,2022-10-29
+CUST0020,Customer_20,West,Frequent Flyer,2022-03-10
+CUST0021,Customer_21,South,New Customer,2021-06-01
+CUST0022,Customer_22,West,Business,2021-03-16
+CUST0023,Customer_23,North,Frequent Flyer,2021-06-01
+CUST0024,Customer_24,East,Leisure,2023-12-05
+CUST0025,Customer_25,East,Leisure,2022-09-09
+CUST0026,Customer_26,East,Business,2021-08-22
+CUST0027,Customer_27,East,Frequent Flyer,2021-06-05
+CUST0028,Customer_28,West,New Customer,2023-01-11
+CUST0029,Customer_29,East,Leisure,2023-12-28
+CUST0030,Customer_30,South,New Customer,2021-03-27
+CUST0031,Customer_31,East,Business,2021-10-08
+CUST0032,Customer_32,South,Business,2021-06-08
+CUST0033,Customer_33,West,Business,2023-10-31
+CUST0034,Customer_34,East,Frequent Flyer,2021-10-20
+CUST0035,Customer_35,North,Leisure,2021-04-10
+CUST0036,Customer_36,West,Business,2022-10-24
+CUST0037,Customer_37,North,Leisure,2023-10-08
+CUST0038,Customer_38,South,Frequent Flyer,2023-08-18
+CUST0039,Customer_39,North,New Customer,2021-03-22
+CUST0040,Customer_40,South,Leisure,2022-10-05
+CUST0041,Customer_41,West,Leisure,2021-09-16
+CUST0042,Customer_42,North,Business,2023-06-04
+CUST0043,Customer_43,North,Frequent Flyer,2023-02-16
+CUST0044,Customer_44,West,Leisure,2022-03-25
+CUST0045,Customer_45,East,Business,2021-08-07
+CUST0046,Customer_46,West,New Customer,2022-05-05
+CUST0047,Customer_47,East,Leisure,2023-03-28
+CUST0048,Customer_48,West,Leisure,2022-04-21
+CUST0049,Customer_49,North,Frequent Flyer,2021-08-29
+CUST0050,Customer_50,North,New Customer,2023-05-23
+CUST0051,Customer_51,South,Leisure,2022-04-18
+CUST0052,Customer_52,West,Leisure,2021-12-23
+CUST0053,Customer_53,South,Leisure,2023-12-23
+CUST0054,Customer_54,West,Business,2023-07-14
+CUST0055,Customer_55,North,Business,2021-11-11
+CUST0056,Customer_56,East,Frequent Flyer,2022-01-15
+CUST0057,Customer_57,East,New Customer,2022-04-03
+CUST0058,Customer_58,East,Business,2023-06-17
+CUST0059,Customer_59,North,Business,2022-08-23
+CUST0060,Customer_60,South,Frequent Flyer,2021-09-21
+CUST0061,Customer_61,South,Frequent Flyer,2021-10-13
+CUST0062,Customer_62,West,New Customer,2021-09-04
+CUST0063,Customer_63,South,Business,2022-12-12
+CUST0064,Customer_64,East,New Customer,2022-05-05
+CUST0065,Customer_65,South,Business,2022-01-06
+CUST0066,Customer_66,East,Frequent Flyer,2021-11-01
+CUST0067,Customer_67,East,New Customer,2021-12-11
+CUST0068,Customer_68,West,Leisure,2022-04-09
+CUST0069,Customer_69,West,Leisure,2023-01-08
+CUST0070,Customer_70,North,Frequent Flyer,2023-02-28
+CUST0071,Customer_71,North,Frequent Flyer,2023-10-19
+CUST0072,Customer_72,South,New Customer,2021-08-16
+CUST0073,Customer_73,East,Business,2021-12-29
+CUST0074,Customer_74,West,Business,2021-12-27
+CUST0075,Customer_75,East,Frequent Flyer,2023-05-10
+CUST0076,Customer_76,North,Frequent Flyer,2022-01-09
+CUST0077,Customer_77,West,Leisure,2022-07-25
+CUST0078,Customer_78,West,Business,2022-09-08
+CUST0079,Customer_79,South,Leisure,2023-09-05
+CUST0080,Customer_80,East,Frequent Flyer,2022-05-21
+CUST0081,Customer_81,West,Leisure,2022-09-01
+CUST0082,Customer_82,East,Frequent Flyer,2023-02-23
+CUST0083,Customer_83,North,Leisure,2021-05-14
+CUST0084,Customer_84,North,New Customer,2023-08-11
+CUST0085,Customer_85,East,Frequent Flyer,2023-08-31
+CUST0086,Customer_86,North,Leisure,2021-09-02
+CUST0087,Customer_87,North,New Customer,2022-02-12
+CUST0088,Customer_88,East,Leisure,2023-12-12
+CUST0089,Customer_89,North,Leisure,2022-07-21
+CUST0090,Customer_90,West,Leisure,2021-02-23
+CUST0091,Customer_91,West,Leisure,2022-02-22
+CUST0092,Customer_92,North,Leisure,2021-05-18
+CUST0093,Customer_93,West,New Customer,2022-04-03
+CUST0094,Customer_94,South,Leisure,2021-08-09
+CUST0095,Customer_95,West,Leisure,2023-03-24
+CUST0096,Customer_96,West,Business,2022-08-27
+CUST0097,Customer_97,West,Leisure,2022-04-21
+CUST0098,Customer_98,East,Leisure,2022-09-20
+CUST0099,Customer_99,North,New Customer,2021-01-17
+CUST0100,Customer_100,West,Business,2021-05-14
+CUST0101,Customer_101,East,Business,2022-03-05
+CUST0102,Customer_102,North,Leisure,2021-01-24
+CUST0103,Customer_103,East,Leisure,2023-06-25
+CUST0104,Customer_104,West,Frequent Flyer,2022-05-10
+CUST0105,Customer_105,North,Business,2022-12-26
+CUST0106,Customer_106,East,New Customer,2021-10-01
+CUST0107,Customer_107,West,Frequent Flyer,2021-07-27
+CUST0108,Customer_108,West,Business,2023-11-12
+CUST0109,Customer_109,North,Business,2021-04-08
+CUST0110,Customer_110,West,Frequent Flyer,2023-10-25
+CUST0111,Customer_111,North,Frequent Flyer,2022-02-16
+CUST0112,Customer_112,North,Leisure,2021-08-07
+CUST0113,Customer_113,East,Leisure,2022-11-13
+CUST0114,Customer_114,North,Leisure,2021-08-02
+CUST0115,Customer_115,East,Leisure,2022-12-27
+CUST0116,Customer_116,East,Business,2022-07-08
+CUST0117,Customer_117,North,Leisure,2023-02-02
+CUST0118,Customer_118,West,Business,2023-04-15
+CUST0119,Customer_119,North,Frequent Flyer,2021-12-29
+CUST0120,Customer_120,West,Frequent Flyer,2021-01-29
+CUST0121,Customer_121,North,Business,2023-08-08
+CUST0122,Customer_122,West,Leisure,2021-04-13
+CUST0123,Customer_123,East,Business,2021-09-01
+CUST0124,Customer_124,West,Leisure,2023-01-19
+CUST0125,Customer_125,West,New Customer,2023-09-12
+CUST0126,Customer_126,North,Business,2021-10-26
+CUST0127,Customer_127,South,New Customer,2021-01-31
+CUST0128,Customer_128,West,Leisure,2021-07-30
+CUST0129,Customer_129,East,Leisure,2021-04-15
+CUST0130,Customer_130,South,Frequent Flyer,2022-07-05
+CUST0131,Customer_131,West,Leisure,2021-08-18
+CUST0132,Customer_132,East,Leisure,2022-01-24
+CUST0133,Customer_133,West,Frequent Flyer,2021-08-01
+CUST0134,Customer_134,West,Business,2023-06-26
+CUST0135,Customer_135,North,Business,2021-04-27
+CUST0136,Customer_136,West,Business,2022-05-27
+CUST0137,Customer_137,South,Business,2021-06-18
+CUST0138,Customer_138,East,Leisure,2022-03-22
+CUST0139,Customer_139,East,Leisure,2022-05-27
+CUST0140,Customer_140,East,Frequent Flyer,2023-10-21
+CUST0141,Customer_141,South,Leisure,2021-06-03
+CUST0142,Customer_142,West,Frequent Flyer,2021-03-23
+CUST0143,Customer_143,East,Business,2021-08-04
+CUST0144,Customer_144,West,Leisure,2021-07-22
+CUST0145,Customer_145,West,Leisure,2023-02-15
+CUST0146,Customer_146,East,Leisure,2022-12-23
+CUST0147,Customer_147,East,Frequent Flyer,2022-12-21
+CUST0148,Customer_148,West,New Customer,2023-04-04
+CUST0149,Customer_149,West,Business,2021-12-22
+CUST0150,Customer_150,North,Business,2022-06-02
+CUST0151,Customer_151,North,Leisure,2021-01-02
+CUST0152,Customer_152,South,Leisure,2022-10-23
+CUST0153,Customer_153,East,Frequent Flyer,2023-08-18
+CUST0154,Customer_154,South,Frequent Flyer,2023-02-18
+CUST0155,Customer_155,South,Frequent Flyer,2023-06-28
+CUST0156,Customer_156,West,Business,2022-03-28
+CUST0157,Customer_157,West,Leisure,2023-05-01
+CUST0158,Customer_158,South,New Customer,2022-04-28
+CUST0159,Customer_159,East,Leisure,2023-05-30
+CUST0160,Customer_160,East,New Customer,2023-08-22
+CUST0161,Customer_161,West,Leisure,2022-04-05
+CUST0162,Customer_162,North,Leisure,2023-05-15
+CUST0163,Customer_163,North,Business,2022-06-02
+CUST0164,Customer_164,North,Frequent Flyer,2023-02-03
+CUST0165,Customer_165,South,Business,2021-06-05
+CUST0166,Customer_166,South,Leisure,2023-07-20
+CUST0167,Customer_167,North,Business,2021-01-31
+CUST0168,Customer_168,West,Leisure,2023-05-21
+CUST0169,Customer_169,North,New Customer,2023-12-17
+CUST0170,Customer_170,South,Frequent Flyer,2022-01-09
+CUST0171,Customer_171,South,Business,2023-09-16
+CUST0172,Customer_172,South,Frequent Flyer,2022-08-20
+CUST0173,Customer_173,East,New Customer,2022-02-26
+CUST0174,Customer_174,East,New Customer,2022-11-23
+CUST0175,Customer_175,North,Frequent Flyer,2023-04-02
+CUST0176,Customer_176,North,Business,2021-07-26
+CUST0177,Customer_177,East,New Customer,2023-08-19
+CUST0178,Customer_178,North,Frequent Flyer,2022-07-11
+CUST0179,Customer_179,South,Leisure,2022-08-17
+CUST0180,Customer_180,North,Leisure,2022-05-25
+CUST0181,Customer_181,West,Frequent Flyer,2023-01-22
+CUST0182,Customer_182,South,Leisure,2022-08-25
+CUST0183,Customer_183,South,New Customer,2023-12-24
+CUST0184,Customer_184,East,Business,2021-03-03
+CUST0185,Customer_185,South,Leisure,2021-07-14
+CUST0186,Customer_186,North,Leisure,2021-08-10
+CUST0187,Customer_187,East,Business,2023-04-25
+CUST0188,Customer_188,West,Frequent Flyer,2023-06-10
+CUST0189,Customer_189,West,Business,2022-10-03
+CUST0190,Customer_190,South,Leisure,2023-07-20
+CUST0191,Customer_191,South,Frequent Flyer,2021-09-10
+CUST0192,Customer_192,South,Frequent Flyer,2023-02-21
+CUST0193,Customer_193,South,Business,2021-03-05
+CUST0194,Customer_194,West,Business,2021-01-16
+CUST0195,Customer_195,East,Leisure,2022-03-07
+CUST0196,Customer_196,South,Frequent Flyer,2021-12-27
+CUST0197,Customer_197,East,Leisure,2023-06-28
+CUST0198,Customer_198,West,Leisure,2021-05-15
+CUST0199,Customer_199,North,Leisure,2022-07-19
+CUST0200,Customer_200,North,Business,2023-03-23
